@@ -2,7 +2,7 @@
 
 The numbered rulebook for mochi. Each rule is checkable on a rendered page. When two rules pull apart, the earlier group wins: accessibility first, then colour, type, layout, components, motion, content.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## 1. Non-negotiables (accessibility and honesty)
 
@@ -75,7 +75,7 @@ The numbered rulebook for mochi. Each rule is checkable on a rendered page. When
 
 ## 6. Motion rules
 
-1. State changes run in 200ms; enter transitions in 520ms.
+1. State changes run in 200ms; enter transitions in 420ms.
 2. Default curve is ease-out for state, cubic-bezier(.22,1.2,.36,1) for enter.
 3. Motion explains where something came from; it never delays reading.
 4. No element animates more than 400ms; loops like marquees pause on hover and under reduced motion.
@@ -107,22 +107,22 @@ The numbered rulebook for mochi. Each rule is checkable on a rendered page. When
 
 ## 9. Style-specific prohibitions
 
-1. turn the product into a cartoon: no mascots blocking content, no comic sans, no clip art
-2. use more than six accent hues on one screen
-3. add emoji to headings, buttons or bullets
-4. use cold greys or white page grounds
+1. turn the product into a cartoon: no mascots, no clip art, no comic lettering, no emoji bullets
+2. use ink outlines, hard offset shadows, tilted stickers, confetti or wiggle animations
+3. use more than four tint hues on one screen or make pastel fills carry white text
+4. use cold greys or a pure white page ground
 5. use sharp 0 to 4px corners on buttons or cards
-6. set body text in the display face
-7. animate every element on scroll
+6. set body text in the display face or justify paragraphs
+7. animate more than the hover lift and the hero aura; never animate on scroll
 8. let any animation ignore prefers-reduced-motion
 
 ## 10. Style-specific obligations
 
-1. use a large rounded display headline with one keyword highlighted by a yuzu underline, not a different font
-2. place pastel blobs behind the hero, never behind body copy
-3. use sticker badges and chunky cards with hard ink shadows for features and pricing
-4. give the primary button berry fill and a squish on press
-5. fire a short confetti burst on a real win action only (first invoice sent, plan chosen)
-6. use fruit accents to code sections: mint for success, yuzu for highlight, blush for soft callouts
-7. keep a consistent ink outline and rounded geometry on every surface
+1. open with a large rounded display headline on cream, one keyword in berry with a soft yuzu highlight bar behind its lower third
+2. place two or three blurred tint auras behind the hero only, never behind body copy
+3. use mc-card for features with one tinted card per three (yuzu, mint, blush) and mc-lift on hover
+4. use mc-chip pills for small facts and metadata; tint them, keep them flat and straight
+5. give the primary button berry fill, white label and a soft hover brighten; secondary is white with a hairline border that warms to yuzu tint
+6. use mc-band for the closing call to action, with a yuzu button on the dark plum ground
+7. keep one mc-aura field per page and one cooler mc-ticker strip if you need a logo or promise row
 

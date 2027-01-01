@@ -1,6 +1,6 @@
 ---
 name: syahi-mochi
-description: Build interfaces in the mochi style: colour and bounce on a warm cream page, still a real product site. Use when the user asks for a mochi look, or a brief matches colour and bounce on a warm cream page. Covers tokens, 27 reference files, 13 full example pages, and verify scripts.
+description: Build interfaces in the mochi style: soft, warm and alive on a cream page, still a real product site. Use when the user asks for a mochi look, or a brief matches soft. Covers tokens, 27 reference files, 13 full example pages, and verify scripts.
 version: 4.0.0
 tier: pro
 license: MIT
@@ -8,39 +8,39 @@ license: MIT
 
 # mochi · a complete UI style skill
 
-**Tier:** pro · **Use it when:** consumer apps, creative tools, communities, playful brands, friendly SaaS and product sites.
+**Tier:** pro · **Use it when:** consumer apps, creative tools, communities, wellness and food brands, friendly SaaS and product sites.
 
-> colour and bounce on a warm cream page, still a real product site. Every value in this skill comes from one token sheet, components read only semantic tokens, and every page ships with a contrast check and a screenshot pass. Built after reading docs from 1,092 public design-skill repositories (1,939 analysable files), distilled into rules you can check on a rendered page.
+> soft, warm and alive on a cream page, still a real product site. Every value in this skill comes from one token sheet, components read only semantic tokens, and every page ships with a contrast check and a screenshot pass. Built after reading docs from 1,092 public design-skill repositories (1,939 analysable files), distilled into rules you can check on a rendered page.
 
 ## 1. What this style is
 
-- warm cream ground #fff9f2 and white cards; ink is purple-brown #241b2f, never grey.
-- a fruit palette: berry #c41f45 is the action, yuzu #ffc93c, matcha #2fb67a, sky #3d8bff, grape #8b5cf6 and mint are supporting colours.
-- colour carries joy but not everything at once: one dominating fruit colour per section, ink for type.
-- chunky geometry: 14px controls, 24px cards, 2px ink outlines and a hard offset shadow on hero/card elements.
-- Bricolage Grotesque display with DM Sans body; JetBrains Mono only for prices and ids.
-- animation is part of the design: bouncy springs, floating blobs, sticker tilt, squish on hover, confetti on a win.
-- the page still has to work as a product site: clear headline, real screens, real prices, fast comprehension.
-- stickers and badges are rotated a few degrees; everything else stays aligned to the grid.
-- small copy is friendly, short and concrete; no baby talk, no emoji in body text.
-- motion is always under the reduced-motion guard; nothing essential depends on it.
+- warm cream ground #fffbf5, white cards and tinted #fff4d6 / #e7f9f2 / #ffe9ee / #e8f2ff panels; ink is warm plum #1f1633, never grey.
+- one action colour: berry #e11d48 for primary buttons and #c21a3d for berry text on cream; yuzu #ffc53d is a highlight, never a button fill with white text.
+- hapy is a tone, not a style: colour comes from soft tints and small accents, not from outlines, stickers or confetti.
+- geometry is soft: 14px controls, 22px cards, 1px warm hairline borders, layered soft shadows; no 2px ink outlines, no hard offset shadows, no rotated elements.
+- Bricolage Grotesque 700 display with DM Sans body; JetBrains Mono only for prices, ids and dates.
+- motion is a gentle spring: straight-up 3px lift on hover, soft press scale, slow drift on blurred tint auras; nothing bounces, wiggles or confetti-fires.
+- the page still works as a product site: one plain headline, real invoice screens, real prices, fast comprehension, one primary action per screen.
+- tints code meaning: yuzu for highlight, mint for success and calm, blush for warm callouts, sky for neutral info; ink stays on every tinted fill.
+- copy is friendly, short and concrete: the warmth lives in the words and the palette, not in cartoon graphics.
+- the palette is warm at every tier: cream page, light mode only; motion always sits behind the reduced-motion guard.
 
 ### What it is not
 
-- not turn the product into a cartoon: no mascots blocking content, no comic sans, no clip art.
-- not use more than six accent hues on one screen.
-- not add emoji to headings, buttons or bullets.
-- not use cold greys or white page grounds.
+- not turn the product into a cartoon: no mascots, no clip art, no comic lettering, no emoji bullets.
+- not use ink outlines, hard offset shadows, tilted stickers, confetti or wiggle animations.
+- not use more than four tint hues on one screen or make pastel fills carry white text.
+- not use cold greys or a pure white page ground.
 - not use sharp 0 to 4px corners on buttons or cards.
-- not set body text in the display face.
-- not animate every element on scroll.
+- not set body text in the display face or justify paragraphs.
+- not animate more than the hover lift and the hero aura; never animate on scroll.
 - not let any animation ignore prefers-reduced-motion.
 
 ## 2. When to reach for it
 
 | brief looks like | use this skill | closer alternative |
 |---|---|---|
-| consumer apps, creative tools, communities, playful brands, friendly SaaS and product sites | yes: mochi | apple-ui for a calmer consumer app, editorial for a print-like article |
+| consumer apps, creative tools, communities, wellness and food brands, friendly SaaS and product sites | yes: mochi | apple-ui for a calmer consumer app, vizi for a data-dense SaaS tool |
 | a brand with its own tokens and components | use this style's roles mapped onto theirs | do not paste a second token sheet |
 | an internal tool for one team | fine if density matters more than marketing | keep the existing library if one exists |
 
@@ -51,8 +51,8 @@ Every job starts by writing these four lines in the reply, in this order. They t
 ```
 colour   ground --mc-cream · surface --mc-white · accent --mc-berry (one action rule)
 type     display "Bricolage Grotesque" / body "DM Sans" · scale from tokens.css
-layout   12 columns, 70rem container, 24px gap, 112px sections
-signature display is Bricolage Grotesque 700 with -0.03em tracking; body is DM Sans 16 to 17px at 1.55
+layout   12 columns, 70rem container, 24px gap, 104px sections
+signature display is Bricolage Grotesque 700 with -0.03em tracking; body is DM Sans 16 to 17px at 1.6
 ```
 
 Then build top to bottom: nav, hero (the one bold moment), proof, body sections, closing action, footer. Spend the boldness on the hero and keep the rest quiet.
@@ -75,14 +75,14 @@ Open only what the job needs. A single settings card does not need the pages doc
 
 | role | variable | style value |
 |---|---|---|
-| ground | `--bg` | `--mc-cream` → `#fff9f2` |
+| ground | `--bg` | `--mc-cream` → `#fffbf5` |
 | panel | `--bg-2` | `--mc-paper` |
 | raised surface | `--surface` | `--mc-white` |
 | text | `--fg` | `--mc-ink` |
 | secondary text | `--fg-2` | `--mc-ink-2` |
 | muted | `--muted` | `--mc-mute` |
 | lines | `--line`, `--line-2` | `--mc-line`, `--mc-line-strong` |
-| accent | `--accent` | `--mc-berry` → `#c41f45` |
+| accent | `--accent` | `--mc-berry` → `#c21a3d` |
 | text on accent | `--accent-fg` | `--mc-on-berry` |
 | link | `--link` | `--mc-berry` |
 | status | `--ok`, `--warn`, `--danger` | `#17804f`, `#a1550a`, `#c9243f` |
@@ -93,30 +93,30 @@ Typography, space, radii, shadows, motion durations, z-index and control sizes a
 
 The shared library builds ordinary pages. These parts make a page unmistakably this style; use one per screen:
 
-- `.berry-underline`
-- `.blob`
-- `.blob--1`
-- `.blob--2`
-- `.blob--3`
-- `.blob-field`
-- `.chunky-card`
-- `.chunky-card--blush`
-- `.chunky-card--mint`
-- `.chunky-card--sky`
-- `.chunky-card--yellow`
-- `.chunky-hover`
-- `.confetti-piece`
-- `.hero-pop`
-- `.marquee`
-- `.mc-pill-tab`
-- `.mochi-dots`
-- `.pop-in`
-- `.squish`
-- `.sticker`
-- `.sticker--mint`
-- `.sticker--pink`
-- `.sticker-row`
-- `.wiggle`
+- `.mc-aura`
+- `.mc-aura--a`
+- `.mc-aura--b`
+- `.mc-aura--c`
+- `.mc-band`
+- `.mc-card`
+- `.mc-card--blush`
+- `.mc-card--mint`
+- `.mc-card--sky`
+- `.mc-card--yuzu`
+- `.mc-chip`
+- `.mc-chip--blush`
+- `.mc-chip--mint`
+- `.mc-chip--sky`
+- `.mc-chip--yuzu`
+- `.mc-chip-row`
+- `.mc-dots`
+- `.mc-hero`
+- `.mc-lift`
+- `.mc-mark`
+- `.mc-note`
+- `.mc-tab`
+- `.mc-tabs`
+- `.mc-ticker`
 
 The exact markup is in `references/components.md` (section on signature classes), `references/patterns.html` and the landing example.
 
@@ -175,7 +175,7 @@ More in `references/voice.md`.
 
 ## 10. Motion
 
-- state change 200ms · enter 520ms · press 140ms
+- state change 200ms · enter 420ms · press 140ms
 - curves: ease-out (state), cubic-bezier(.22,1.2,.36,1) (enter)
 - everything sits inside `@media (prefers-reduced-motion: no-preference)` or is switched off by it
 - hover lift is 2px at most; no parallax on product UI; no animation on page load except one entrance for the hero
@@ -184,11 +184,11 @@ Patterns and code in `references/motion.md`.
 
 ## 11. Accessibility floor
 
-- berry ink #c41f45 on cream is 5.53:1 and on panel #fff3e6 is 5.29:1; the fill #e11d48 carries white at 4.70:1
-- on pastel yellow or mint, text is ink #241b2f (over 10:1), never white or grey
-- never put white text on yuzu; use ink
-- focus ring is 3px berry at 3px offset; on berry buttons the ring is ink
-- hover and rotation are never required to operate anything; all controls have rest states
+- berry text #c21a3d on cream #fffbf5 is 5.80:1; ink #1f1633 on cream is 16.68:1; muted #6f6482 on cream is 5.33:1
+- white on the berry fill #e11d48 is 4.70:1 and passes for buttons; use 16px semibold or larger for small button labels
+- on any tint, text is ink #1f1633 or ink-2 #5b4d70: 7 or more to 1; never white on yuzu or mint
+- focus ring is 3px berry #c21a3d at 3px offset; on berry buttons the ring is ink
+- warmth never depends on colour alone: pair every status tint with a word or dot
 - focus ring: `outline: var(--focus-w) solid var(--accent); outline-offset: var(--focus-offset)` on `:focus-visible`
 - targets at least 44px on mobile; labels always above inputs; errors wired with aria-describedby
 
@@ -211,13 +211,13 @@ Copy this loop for every page:
 
 ## 13. Never ship
 
-- turn the product into a cartoon: no mascots blocking content, no comic sans, no clip art
-- use more than six accent hues on one screen
-- add emoji to headings, buttons or bullets
-- use cold greys or white page grounds
+- turn the product into a cartoon: no mascots, no clip art, no comic lettering, no emoji bullets
+- use ink outlines, hard offset shadows, tilted stickers, confetti or wiggle animations
+- use more than four tint hues on one screen or make pastel fills carry white text
+- use cold greys or a pure white page ground
 - use sharp 0 to 4px corners on buttons or cards
-- set body text in the display face
-- animate every element on scroll
+- set body text in the display face or justify paragraphs
+- animate more than the hover lift and the hero aura; never animate on scroll
 - let any animation ignore prefers-reduced-motion
 - lorem ipsum, John Doe, Acme, fake logos, invented testimonials or telemetry
 - purple-to-pink gradients on buttons or text, emoji as bullet icons

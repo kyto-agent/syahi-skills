@@ -2,7 +2,7 @@
 
 Real strings for every screen in mochi, so pages never fall back to placeholder text. Names, numbers and dates are a consistent sample workspace: Priya Fernandes, Studio Oak, Northline Coffee, Mara Feld, Hollis & Grey, Juniper Press.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## Voice in one line
 

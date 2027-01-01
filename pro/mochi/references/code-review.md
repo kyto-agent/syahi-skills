@@ -2,7 +2,7 @@
 
 How to review a pull request that adds or changes a mochi page. Findings are written as rule number, file and line, then the concrete fix. Reviews cover correctness, accessibility, style adherence and evidence.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## Review order
 
@@ -58,19 +58,19 @@ Use the pass table from `audit.md`. Every row has evidence from the file or the 
 
 Style-specific checks for mochi:
 
-- [ ] use a large rounded display headline with one keyword highlighted by a yuzu underline, not a different font
-- [ ] place pastel blobs behind the hero, never behind body copy
-- [ ] use sticker badges and chunky cards with hard ink shadows for features and pricing
-- [ ] give the primary button berry fill and a squish on press
-- [ ] fire a short confetti burst on a real win action only (first invoice sent, plan chosen)
-- [ ] use fruit accents to code sections: mint for success, yuzu for highlight, blush for soft callouts
-- [ ] keep a consistent ink outline and rounded geometry on every surface
-- [ ] avoided: turn the product into a cartoon: no mascots blocking content, no comic sans, no clip art
-- [ ] avoided: use more than six accent hues on one screen
-- [ ] avoided: add emoji to headings, buttons or bullets
-- [ ] avoided: use cold greys or white page grounds
+- [ ] open with a large rounded display headline on cream, one keyword in berry with a soft yuzu highlight bar behind its lower third
+- [ ] place two or three blurred tint auras behind the hero only, never behind body copy
+- [ ] use mc-card for features with one tinted card per three (yuzu, mint, blush) and mc-lift on hover
+- [ ] use mc-chip pills for small facts and metadata; tint them, keep them flat and straight
+- [ ] give the primary button berry fill, white label and a soft hover brighten; secondary is white with a hairline border that warms to yuzu tint
+- [ ] use mc-band for the closing call to action, with a yuzu button on the dark plum ground
+- [ ] keep one mc-aura field per page and one cooler mc-ticker strip if you need a logo or promise row
+- [ ] avoided: turn the product into a cartoon: no mascots, no clip art, no comic lettering, no emoji bullets
+- [ ] avoided: use ink outlines, hard offset shadows, tilted stickers, confetti or wiggle animations
+- [ ] avoided: use more than four tint hues on one screen or make pastel fills carry white text
+- [ ] avoided: use cold greys or a pure white page ground
 - [ ] avoided: use sharp 0 to 4px corners on buttons or cards
-- [ ] avoided: set body text in the display face
-- [ ] avoided: animate every element on scroll
+- [ ] avoided: set body text in the display face or justify paragraphs
+- [ ] avoided: animate more than the hover lift and the hero aura; never animate on scroll
 - [ ] avoided: let any animation ignore prefers-reduced-motion
 

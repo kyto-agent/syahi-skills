@@ -17,10 +17,10 @@ This playbook is opinionated. Every recommendation comes from a pattern that alr
 
 | # | guide | snippets | signature part used |
 |---|---|---|---|
-| A1 | First-run onboarding | 9 | `.sticker`, `.blob-field`, `.chunky-card--mint` |
-| A2 | Community and UGC | 10 | `.chunky-card`, `.avatar-group`, `.mc-pill-tab` |
-| A3 | Kids and parent products | 8 | `.sticker--pink`, `.mochi-dots`, `.pop-in` |
-| A4 | Ecommerce product page | 10 | `.chunky-hover`, `.squish`, `.marquee` |
+| A1 | First-run onboarding | 9 | `.mc-chip`, `.mc-aura`, `.mc-card--mint` |
+| A2 | Community and UGC | 10 | `.mc-card`, `.avatar-group`, `.mc-tab` |
+| A3 | Kids and parent products | 8 | `.mc-chip--blush`, `.mc-dots`, `.pop-in` |
+| A4 | Ecommerce product page | 10 | `.mc-lift`, `.spring press`, `.mc-ticker` |
 
 ---
 
@@ -49,17 +49,17 @@ Never place screen four. If the setup needs five answers, ask three, then ask th
 
 ### A1.2 Screen anatomy, marked up
 
-The welcome screen in mochi style leans on `hero-pop` for the headline, one blob field for colour, and a single primary button. Keep the screenshot real: a cropped piece of the dashboard with real numbers, not an abstract illustration.
+The welcome screen in mochi style leans on `mc-hero` for the headline, one aura field for colour, and a single primary button. Keep the screenshot real: a cropped piece of the dashboard with real numbers, not an abstract illustration.
 
 ```html
-<section class="hero-pop" aria-labelledby="ob-title">
-  <div class="blob-field" aria-hidden="true">
-    <span class="blob blob--1"></span>
-    <span class="blob blob--2"></span>
-    <span class="blob blob--3"></span>
+<section class="mc-hero" aria-labelledby="ob-title">
+  <div class="mc-aura" aria-hidden="true">
+    <span class="aura mc-aura--a"></span>
+    <span class="aura mc-aura--b"></span>
+    <span class="aura mc-aura--c"></span>
   </div>
   <div class="container" style="position:relative;max-width:44rem;text-align:center">
-    <span class="sticker sticker--mint">about forty seconds</span>
+    <span class="mc-chip mc-chip--mint">about forty seconds</span>
     <h1 id="ob-title" class="t-display" style="margin:16px auto 0;max-width:14ch">
       dinner, decided by four o'clock.
     </h1>
@@ -67,7 +67,7 @@ The welcome screen in mochi style leans on `hero-pop` for the headline, one blob
       Three questions, then a week of meals your household will actually eat.
     </p>
     <div class="btn-row" style="justify-content:center;margin-top:22px">
-      <a class="btn btn--primary btn--lg squish" href="#step-1">Let's set it up</a>
+      <a class="btn btn--primary btn--lg spring press" href="#step-1">Let's set it up</a>
     </div>
     <p class="t-sm t-muted" style="margin-top:16px">
       <a class="t-link" href="signin.html">I already have an account</a>
@@ -94,21 +94,21 @@ The second screen asks exactly one thing. Use a radio group laid out as three wi
   <fieldset style="margin-top:22px">
     <legend class="sr-only">Household size</legend>
     <div class="stack">
-      <label class="chunky-card chunky-hover" style="display:flex;gap:14px;align-items:center;cursor:pointer">
+      <label class="mc-card mc-lift" style="display:flex;gap:14px;align-items:center;cursor:pointer">
         <input type="radio" name="household" id="house-1" value="one" checked>
         <span>
           <strong>Just me</strong>
           <span class="t-sm t-muted" style="display:block">one portion, two nights of leftovers</span>
         </span>
       </label>
-      <label class="chunky-card chunky-hover" style="display:flex;gap:14px;align-items:center;cursor:pointer">
+      <label class="mc-card mc-lift" style="display:flex;gap:14px;align-items:center;cursor:pointer">
         <input type="radio" name="household" id="house-2" value="two">
         <span>
           <strong>Two of us</strong>
           <span class="t-sm t-muted" style="display:block">one pan, two plates</span>
         </span>
       </label>
-      <label class="chunky-card chunky-hover" style="display:flex;gap:14px;align-items:center;cursor:pointer">
+      <label class="mc-card mc-lift" style="display:flex;gap:14px;align-items:center;cursor:pointer">
         <input type="radio" name="household" id="house-3" value="family">
         <span>
           <strong>A family, three or more</strong>
@@ -160,17 +160,17 @@ The third screen is the one that pays for the first two. Put one true number, on
   <p class="t-label">step 3 of 3 · one more thing</p>
   <h2 id="step2-h" class="t-h2">how many nights should we plan?</h2>
   <div class="grid grid-3" style="margin-top:20px">
-    <label class="chunky-card chunky-hover chunky-card--yellow" style="text-align:center;cursor:pointer">
+    <label class="mc-card mc-lift mc-card--yuzu" style="text-align:center;cursor:pointer">
       <input type="radio" name="nights" id="nights-3" value="3">
       <span class="t-display" style="font-size:2.2rem;display:block">3</span>
       <span class="t-sm">nights</span>
     </label>
-    <label class="chunky-card chunky-hover chunky-card--mint" style="text-align:center;cursor:pointer">
+    <label class="mc-card mc-lift mc-card--mint" style="text-align:center;cursor:pointer">
       <input type="radio" name="nights" id="nights-5" value="5" checked>
       <span class="t-display" style="font-size:2.2rem;display:block">5</span>
       <span class="t-sm">nights</span>
     </label>
-    <label class="chunky-card chunky-hover chunky-card--blush" style="text-align:center;cursor:pointer">
+    <label class="mc-card mc-lift mc-card--blush" style="text-align:center;cursor:pointer">
       <input type="radio" name="nights" id="nights-7" value="7">
       <span class="t-display" style="font-size:2.2rem;display:block">7</span>
       <span class="t-sm">nights</span>
@@ -201,7 +201,7 @@ Numbers must be numbers you could defend. If the product has twelve users, say "
 
 ### A1.6 What "done" looks like
 
-The last screen is the product itself, not a confetti page. Pre-fill the first real task so it is one tap away from finished:
+The last screen is the product itself, not a celebration ripple page. Pre-fill the first real task so it is one tap away from finished:
 
 | pre-fill | why |
 |---|---|
@@ -210,7 +210,7 @@ The last screen is the product itself, not a confetti page. Pre-fill the first r
 | one slot left empty with a "pick one" button | invites a second session without forcing one |
 | a single line "you can change any of this" | removes the fear of commitment |
 
-If you do celebrate, one `pop-in` on the card and nothing else. A full-screen confetti burst before any value has been delivered reads as a trick.
+If you do celebrate, one `pop-in` on the card and nothing else. A full-screen celebration ripple before any value has been delivered reads as a trick.
 
 ### A1.7 The returning-user path
 
@@ -279,7 +279,7 @@ A community feed is four repeating parts: a composer, a post, a thread, and a wa
 
 ### A2.2 The post card
 
-Mochi posts use a plain `card` — not `chunky-card` — because a feed of chunky cards with hard shadows is exhausting to scroll. Reserve `chunky-card` for the composer and for pinned posts, which are the exceptions. That keeps the hard shadow meaningful.
+Mochi posts use a plain `card` — not `mc-card` — because a feed of chunky cards with soft layered shadows is exhausting to scroll. Reserve `mc-card` for the composer and for pinned posts, which are the exceptions. That keeps the soft layered shadow meaningful.
 
 ```html
 <article class="card" aria-labelledby="post-812-h">
@@ -310,9 +310,9 @@ Mochi posts use a plain `card` — not `chunky-card` — because a feed of chunk
   </div>
 
   <div class="cluster" style="gap:8px">
-    <button class="mc-pill-tab" type="button" aria-pressed="false">Useful <span class="mono">14</span></button>
-    <button class="mc-pill-tab" type="button" aria-pressed="false">Reply</button>
-    <a class="mc-pill-tab" href="#thread-812">6 replies</a>
+    <button class="mc-tab" type="button" aria-pressed="false">Useful <span class="mono">14</span></button>
+    <button class="mc-tab" type="button" aria-pressed="false">Reply</button>
+    <a class="mc-tab" href="#thread-812">6 replies</a>
   </div>
 </article>
 ```
@@ -327,7 +327,7 @@ Two decisions worth defending:
 A composer that looks like a form gets used less than one that looks like the first line of a post. Put a real prompt inside, and one visible reason people should post.
 
 ```html
-<section class="chunky-card chunky-card--yellow chunky-hover" aria-labelledby="composer-h">
+<section class="mc-card mc-card--yuzu mc-lift" aria-labelledby="composer-h">
   <div class="cluster">
     <span class="avatar" aria-hidden="true">JS</span>
     <h2 id="composer-h" class="t-h3">what did you make this week?</h2>
@@ -346,7 +346,7 @@ A composer that looks like a form gets used less than one that looks like the fi
         </button>
         <span class="t-xs muted">photos help — posts with one get 3× the replies</span>
       </div>
-      <button class="btn btn--primary squish" type="submit">Post to sourdough</button>
+      <button class="btn btn--primary spring press" type="submit">Post to sourdough</button>
     </div>
   </form>
 </section>
@@ -428,7 +428,7 @@ The worst empty state in a community is "No posts yet" with a blank page beneath
   </div>
   <h3>Sourdough is waiting for its first post</h3>
   <p>This room is for loaves, starters and the ones that went flat. Start with what you baked this week.</p>
-  <button class="btn btn--primary squish" type="button">Write the first post</button>
+  <button class="btn btn--primary spring press" type="button">Write the first post</button>
   <p class="t-xs muted">Posts stay editable for thirty minutes after sending.</p>
 </div>
 ```
@@ -466,7 +466,7 @@ A held post belongs in the author's view with a visible badge, not out of sight.
 One short profile card sells a person better than three metrics. Give them a line in their own words, one link, and a follow action whose label changes.
 
 ```html
-<article class="chunky-card chunky-card--mint chunky-hover" aria-labelledby="member-h">
+<article class="mc-card mc-card--mint mc-lift" aria-labelledby="member-h">
   <div class="cluster">
     <span class="avatar avatar--lg" aria-hidden="true">PN</span>
     <div>
@@ -606,23 +606,23 @@ The playable unit should be a large target with a picture, a word, and a state. 
       <p class="t-label">today's three</p>
       <h1 id="play-h" class="t-h2">pick something to practise</h1>
     </div>
-    <span class="sticker sticker--mint">4 day streak</span>
+    <span class="mc-chip mc-chip--mint">4 day streak</span>
   </div>
 
   <div class="grid grid-3" style="margin-top:22px">
-    <a class="chunky-card chunky-card--yellow chunky-hover squish" href="lesson.html" style="text-decoration:none;color:var(--fg);display:block">
+    <a class="mc-card mc-card--yuzu mc-lift spring press" href="lesson.html" style="text-decoration:none;color:var(--fg);display:block">
       <span class="t-label">sounds</span>
       <p class="t-h2" style="margin-top:6px">the sh and ch sounds</p>
       <p class="t-sm" style="margin-top:6px">12 picture cards, about four minutes</p>
       <span class="badge" style="margin-top:14px">New today</span>
     </a>
-    <a class="chunky-card chunky-card--mint chunky-hover squish" href="lesson.html" style="text-decoration:none;color:var(--fg);display:block">
+    <a class="mc-card mc-card--mint mc-lift spring press" href="lesson.html" style="text-decoration:none;color:var(--fg);display:block">
       <span class="t-label">words</span>
       <p class="t-h2" style="margin-top:6px">words that mean two things</p>
       <p class="t-sm" style="margin-top:6px">match the picture to the sentence</p>
       <span class="badge badge--ok" style="margin-top:14px">Practised once</span>
     </a>
-    <a class="chunky-card chunky-card--blush chunky-hover squish" href="lesson.html" style="text-decoration:none;color:var(--fg);display:block">
+    <a class="mc-card mc-card--blush mc-lift spring press" href="lesson.html" style="text-decoration:none;color:var(--fg);display:block">
       <span class="t-label">story</span>
       <p class="t-h2" style="margin-top:6px">the lighthouse keeper</p>
       <p class="t-sm" style="margin-top:6px">read along, tap the tricky words</p>
@@ -645,7 +645,7 @@ A streak is motivating until it breaks, and then it is a reason to quit. Three r
       <h2 id="streak-h" class="t-label">this week</h2>
       <p class="t-h3" style="margin-top:4px">four days practised</p>
     </div>
-    <span class="mochi-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="mc-dots" aria-hidden="true"><i></i><i></i><i></i></span>
   </div>
   <ol class="week-dots" role="list" aria-label="Days practised this week">
     <li class="is-done"><span class="sr-only">Monday, done</span></li>
@@ -803,13 +803,13 @@ Gallery on the left, decision block on the right, one sticky bar on mobile. The 
       <fieldset>
         <legend class="field__label">Size</legend>
         <div class="cluster" style="margin-top:6px">
-          <label class="mc-pill-tab" style="cursor:pointer">
+          <label class="mc-tab" style="cursor:pointer">
             <input type="radio" name="size" id="size-s" value="s"> <span>S</span>
           </label>
-          <label class="mc-pill-tab" style="cursor:pointer">
+          <label class="mc-tab" style="cursor:pointer">
             <input type="radio" name="size" id="size-m" value="m" checked> <span>M</span>
           </label>
-          <label class="mc-pill-tab" style="cursor:pointer">
+          <label class="mc-tab" style="cursor:pointer">
             <input type="radio" name="size" id="size-l" value="l"> <span>L</span>
           </label>
           <button class="btn btn--quiet btn--sm" type="button">Size guide</button>
@@ -826,7 +826,7 @@ Gallery on the left, decision block on the right, one sticky bar on mobile. The 
       </fieldset>
 
       <div class="btn-row">
-        <button class="btn btn--primary btn--lg squish" type="button" data-bag-add>Add to bag</button>
+        <button class="btn btn--primary btn--lg spring press" type="button" data-bag-add>Add to bag</button>
         <a class="btn btn--secondary btn--lg" href="checkout.html">Buy now</a>
       </div>
 
@@ -900,7 +900,7 @@ Sold-out sizes stay in the grid with the word "sold out", not hidden. A missing 
 Pressing "Add to bag" must change something visible within a moment: the button text, a toast, and the bag count. All three, so a person looking at any one of them sees the result.
 
 ```html
-<button class="btn btn--primary btn--lg squish" type="button" data-bag-add>Add to bag</button>
+<button class="btn btn--primary btn--lg spring press" type="button" data-bag-add>Add to bag</button>
 <div class="toasts" aria-live="polite" aria-atomic="false"></div>
 <script>
   (function () {
@@ -936,7 +936,7 @@ On a phone the buy button leaves the screen the moment someone scrolls to the si
       <p class="t-sm" style="font-weight:600">The cotton cardigan</p>
       <p class="t-xs t-muted mono">$130 · oat, M</p>
     </div>
-    <button class="btn btn--primary squish" type="button" data-bag-add>Add to bag</button>
+    <button class="btn btn--primary spring press" type="button" data-bag-add>Add to bag</button>
   </div>
 </div>
 <style>
@@ -1004,7 +1004,7 @@ Returns are where the trust is won. Put the whole rule in three lines with the d
 
 ```html
 <section class="section container">
-  <div class="chunky-card chunky-card--sky" style="padding:28px">
+  <div class="mc-card mc-card--sky" style="padding:28px">
     <div class="grid grid-3" style="align-items:start">
       <div>
         <h2 class="t-h3">30 days, no questions</h2>

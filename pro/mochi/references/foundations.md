@@ -1,21 +1,21 @@
 # Foundations · mochi
 
-**Style:** colour and bounce on a warm cream page, still a real product site.
+**Style:** soft, warm and alive on a cream page, still a real product site.
 
-**Tier:** pro · **Use it when:** consumer apps, creative tools, communities, playful brands, friendly SaaS and product sites.
+**Tier:** pro · **Use it when:** consumer apps, creative tools, communities, wellness and food brands, friendly SaaS and product sites.
 
 ## 1. What this style is
 
-- warm cream ground #fff9f2 and white cards; ink is purple-brown #241b2f, never grey.
-- a fruit palette: berry #c41f45 is the action, yuzu #ffc93c, matcha #2fb67a, sky #3d8bff, grape #8b5cf6 and mint are supporting colours.
-- colour carries joy but not everything at once: one dominating fruit colour per section, ink for type.
-- chunky geometry: 14px controls, 24px cards, 2px ink outlines and a hard offset shadow on hero/card elements.
-- Bricolage Grotesque display with DM Sans body; JetBrains Mono only for prices and ids.
-- animation is part of the design: bouncy springs, floating blobs, sticker tilt, squish on hover, confetti on a win.
-- the page still has to work as a product site: clear headline, real screens, real prices, fast comprehension.
-- stickers and badges are rotated a few degrees; everything else stays aligned to the grid.
-- small copy is friendly, short and concrete; no baby talk, no emoji in body text.
-- motion is always under the reduced-motion guard; nothing essential depends on it.
+- warm cream ground #fffbf5, white cards and tinted #fff4d6 / #e7f9f2 / #ffe9ee / #e8f2ff panels; ink is warm plum #1f1633, never grey.
+- one action colour: berry #e11d48 for primary buttons and #c21a3d for berry text on cream; yuzu #ffc53d is a highlight, never a button fill with white text.
+- hapy is a tone, not a style: colour comes from soft tints and small accents, not from outlines, stickers or confetti.
+- geometry is soft: 14px controls, 22px cards, 1px warm hairline borders, layered soft shadows; no 2px ink outlines, no hard offset shadows, no rotated elements.
+- Bricolage Grotesque 700 display with DM Sans body; JetBrains Mono only for prices, ids and dates.
+- motion is a gentle spring: straight-up 3px lift on hover, soft press scale, slow drift on blurred tint auras; nothing bounces, wiggles or confetti-fires.
+- the page still works as a product site: one plain headline, real invoice screens, real prices, fast comprehension, one primary action per screen.
+- tints code meaning: yuzu for highlight, mint for success and calm, blush for warm callouts, sky for neutral info; ink stays on every tinted fill.
+- copy is friendly, short and concrete: the warmth lives in the words and the palette, not in cartoon graphics.
+- the palette is warm at every tier: cream page, light mode only; motion always sits behind the reduced-motion guard.
 
 ## 2. What makes it different
 
@@ -25,10 +25,10 @@
 | display face | `"Bricolage Grotesque", "DM Sans", system-ui, sans-serif` |
 | body face | `"DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif` |
 | label rule | uppercase, .08em tracking |
-| primary action | var(--mc-berry) fill |
-| corners | controls 14px, panels 24px |
-| structure | 112px sections, 12 columns |
-| motion | 200ms state, 520ms enter, cubic-bezier(.22,1.2,.36,1) |
+| primary action | var(--mc-berry-fill) fill |
+| corners | controls 14px, panels 22px |
+| structure | 104px sections, 12 columns |
+| motion | 200ms state, 420ms enter, cubic-bezier(.22,1.2,.36,1) |
 
 ## 3. Decision framework when the brief is vague
 

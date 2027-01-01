@@ -1,0 +1,52 @@
+{
+ "name": "lexo",
+ "hexAllow": [
+  "#08090a",
+  "#0b0c0e",
+  "#101113",
+  "#16171a",
+  "#1c1d21",
+  "#f7f8f8",
+  "#b4b8c0",
+  "#8a8f98",
+  "#5e6ad2",
+  "#7c85e6",
+  "#3f49a8",
+  "#ffffff",
+  "#8b93ff",
+  "#4cb782",
+  "#f2c94c",
+  "#eb5757"
+ ],
+ "banned": [
+  {
+   "id": "light-ground",
+   "pattern": "(?<![-\\w])background(?:-color)?:\\s*(?:#fff(?:fff)?|:\\s*white)\\b",
+   "why": "lexo ground is graphite #08090a; white is text or a primary label only"
+  },
+  {
+   "id": "bright-accent",
+   "pattern": "#(?:7c3aed|8b5cf6|a855f7|6366f1|3b82f6|2563eb|10b981|f43f5e)\\b",
+   "why": "one accent only: the indigo ramp #5e6ad2; status colours are small dots and pills"
+  },
+  {
+   "id": "rounded-large",
+   "pattern": "border-radius:\\s*(?:1[4-9]|[2-9]\\d|\\d{3,})px",
+   "why": "radius is 8px controls, 12px cards; pills only for status badges"
+  },
+  {
+   "id": "emoji-bullet",
+   "pattern": "(?:^|\\n)\\s*[-*]\\s*[\\u{1F300}-\\u{1FAFF}\\u{2700}-\\u{27BF}]",
+   "why": "emoji as a bullet marker; use pills, keycaps and dots"
+  },
+  {
+   "id": "slogan-copy",
+   "pattern": "(?:empower your|supercharge|get started today|built for the modern|fast\\. secure\\. simple|unlock your potential)",
+   "why": "slogan copy"
+  }
+ ],
+ "requires": {
+  "reducedMotion": "prefers-reduced-motion",
+  "focusVisible": ":focus-visible"
+ }
+}

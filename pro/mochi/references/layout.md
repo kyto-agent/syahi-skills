@@ -1,6 +1,6 @@
 # Layout and space · mochi
 
-Colour and bounce on a warm cream page, still a real product site. Layout decides whether the style is recognisable before a single colour or font loads. This file gives the grid, container, spacing scale, breakpoint behaviour, page anatomy and the overflow rules every build must pass.
+Soft, warm and alive on a cream page, still a real product site. Layout decides whether the style is recognisable before a single colour or font loads. This file gives the grid, container, spacing scale, breakpoint behaviour, page anatomy and the overflow rules every build must pass.
 
 ## 1. Canvas and grid
 
@@ -11,17 +11,17 @@ Colour and bounce on a warm cream page, still a real product site. Layout decide
 | grid gap | `24px` | `--grid-gap` |
 | side gutter | 24px desktop, 16 to 20px phone | `--gutter-x` |
 | nav height | `72px` | `--nav-h` |
-| section rhythm | `112px` desktop, `64px` phone | `--space-section` |
+| section rhythm | `104px` desktop, `64px` phone | `--space-section` |
 
 Layout rules for this style:
 
 - container 1120px, 12-column grid, 24px gap, 20px side padding on phones.
-- hero left-aligned content in 6 columns with visual stickers or chips in the other 6.
-- sections 112px apart, alternating cream, white and one full colour band (yuzu or mint).
-- 3-up chunky cards, then a split section with a tilted screenshot card.
-- phone: single column, stickers stack under the CTA, no overflow from rotations.
-- rotate only accents (stickers, badges, small cards) and keep text blocks straight.
-- marquee band between hero and features, paused on hover and reduced motion.
+- hero left-aligned content in 7 columns with a white product card in the other 5, or centred with the card below.
+- sections 104px apart on cream; use the paper tone #fff5ea as a band alternative instead of a loud colour block.
+- three-up mc-cards with one tinted cell, then a split section with a white product card and soft shadow.
+- phone: single column, chips wrap under the CTA, product cards go full width, auras are clipped by overflow hidden.
+- keep every card straight; the only transform is a vertical lift.
+- one mc-ticker strip between hero and features, paused on hover and reduced motion.
 
 Grid usage:
 
@@ -48,7 +48,7 @@ Use the token, never a raw pixel value. The 4px base keeps every gap on the same
 | `--sp-9` | 96px | marketing section spacing (style dependent) |
 | `--sp-10` | 128px | the largest pause on a page |
 
-This style's section rhythm is `--space-section` `112px` on desktop and `--space-section-sm` `64px` on phones. Do not subtract a section's padding by hand; use `.section` and `.section--tight`.
+This style's section rhythm is `--space-section` `104px` on desktop and `--space-section-sm` `64px` on phones. Do not subtract a section's padding by hand; use `.section` and `.section--tight`.
 
 ### Rules of spacing
 
@@ -87,33 +87,33 @@ The skeleton of a marketing page in this style. Sections are optional; the order
 7. FAQ: 3 to 5 real questions in native `<details>` rows.
 8. Closing call to action, then `.footer` with product name, links and legal line.
 
-### pop hero
+### soft hero
 
 ```text
 +--------------------------------------------------------------+
 |  wordmark        product  pricing  faq        [ Start free ] |
 |                                                              |
-|   (blob)   big rounded headline with one                         |
-|            yuzu-underlined keyword                               |
-|            warm lede line                                        |
-|            [ berry squish button ]  ( outlined )                 |
-|            stickers: (3 clients free) (no card)                  |
-|   +---------------------------+   (mint blob)                 |
-|   | chunky screenshot card    |                               |
-|   | 2px ink border, hard shadow|                              |
-|   +---------------------------+                               |
+|           big rounded headline, one berry keyword               |
+|           warm lede line, max 15ch wide block                   |
+|           chips: (3 clients free) (no card) (stops on payment)   |
+|           [ berry button ]   ( hairline white button )          |
+|                                                              |
+|     +--------------------------------------------+            |
+|     | white product card, 22px radius,          |            |
+|     | hairline warm border, layered soft shadow |            |
+|     +--------------------------------------------+            |
 +--------------------------------------------------------------+
-(marquee band in yuzu below the hero)
+(two blurred tint auras behind the hero only)
 ```
 
-### chunky feature cards
+### tinted feature cards
 
 ```text
 +-------------------+  +-------------------+  +-------------------+
-| yellow card       |  | mint card         |  | blush card        |
-| 24px radius       |  | 24px radius       |  | 24px radius       |
-| 2px ink border    |  | 2px ink border    |  | 2px ink border    |
-| hard ink shadow   |  | hard ink shadow   |  | hard ink shadow   |
+| white mc-card     |  | yuzu tint card    |  | white card, mint  |
+| 22px radius       |  | 22px radius       |  | chip inside       |
+| 1px hairline      |  | 1px hairline      |  | soft shadow       |
+| soft shadow       |  | lifts 3px on hover|  | lifts 3px on hover|
 +-------------------+  +-------------------+  +-------------------+
 ```
 
@@ -121,9 +121,9 @@ The skeleton of a marketing page in this style. Sections are optional; the order
 
 ```text
 +----------------+  +----------------+  +----------------+
-| white card     |  | YUZU card, 1deg twist,  | white card     |
-| $0             |  | featured ribbon        | $29            |
-| ( Start free ) |  | $12  (berry button)    | ( Talk to us ) |
+| white card     |  | yuzu tint card |  | white card     |
+| $0             |  | berry chip     |  | $29            |
+| ( Start free ) |  | $12 ( berry )  |  | ( Talk to us ) |
 +----------------+  +----------------+  +----------------+
 ```
 

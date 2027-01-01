@@ -1,0 +1,47 @@
+{
+ "name": "stage",
+ "hexAllow": [
+  "#140f2b",
+  "#1d1640",
+  "#261d52",
+  "#2e2462",
+  "#f7f4ff",
+  "#c9c0ea",
+  "#9a8fc4",
+  "#7c3aed",
+  "#a78bfa",
+  "#ffffff",
+  "#c4b5fd",
+  "#e9d5ff",
+  "#67e8f9",
+  "#4ade80",
+  "#fbbf24",
+  "#fb7185"
+ ],
+ "banned": [
+  {
+   "id": "cream-ground",
+   "pattern": "--st-bg:#(?:f|fff)",
+   "why": "stage is a dark violet theatre; light grounds break the style"
+  },
+  {
+   "id": "rounded-large",
+   "pattern": "border-radius:\\s*(?:3[0-9]|[4-9]\\d|\\d{3,})px",
+   "why": "radius stops at 12px controls, 20px cards"
+  },
+  {
+   "id": "emoji-bullet",
+   "pattern": "(?:^|\\n)\\s*[-*]\\s*[\\u{1F300}-\\u{1FAFF}\\u{2700}-\\u{27BF}]",
+   "why": "emoji as a bullet marker"
+  },
+  {
+   "id": "slogan-copy",
+   "pattern": "(?:empower your|supercharge|get started today|built for the modern|fast\\. secure\\. simple|unlock your potential)",
+   "why": "slogan copy"
+  }
+ ],
+ "requires": {
+  "reducedMotion": "prefers-reduced-motion",
+  "focusVisible": ":focus-visible"
+ }
+}

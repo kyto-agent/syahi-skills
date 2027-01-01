@@ -13,9 +13,9 @@ Every keyframe worth having in this style, with the class that uses it, the dura
 | # | name | used on | duration | curve |
 |---|---|---|---|---|
 | 1 | `mc-pop` | hero, first card | 480ms | spring |
-| 2 | `mc-float` | blobs | 9s alternate | spring-soft |
-| 3 | `mc-marquee` | word band | 26s linear | linear |
-| 4 | `mc-wiggle` | a sticker on hover | 420ms | spring-soft |
+| 2 | `mc-float` | auras | 9s alternate | spring-soft |
+| 3 | `mc-mc-ticker` | word band | 26s linear | linear |
+| 4 | `mc-micro-lift` | a mc-chip on hover | 420ms | spring-soft |
 | 5 | `mc-bounce` | three dots | 1.2s | spring |
 | 6 | `mc-spin` | busy button | 600ms | linear |
 | 7 | `mc-press` | button down | 140ms | ease-out |
@@ -26,9 +26,9 @@ Every keyframe worth having in this style, with the class that uses it, the dura
 | 12 | `mc-dialog-in` | dialog | 220ms | spring-soft |
 | 13 | `mc-dialog-out` | dialog closing | 140ms | ease-out |
 | 14 | `mc-fade-up` | section heading | 320ms | ease-out |
-| 15 | `mc-confetti` | win burst | 1.1s | spring-soft |
-| 16 | `mc-underline` | `.berry-underline` hover | 240ms | spring |
-| 17 | `mc-lift` | `.chunky-hover` | 240ms | spring |
+| 15 | `mc-celebration ripple` | win burst | 1.1s | spring-soft |
+| 16 | `mc-underline` | `.mc-mark` hover | 240ms | spring |
+| 17 | `mc-lift` | `.mc-lift` | 240ms | spring |
 | 18 | `mc-count` | a number rolling up | 700ms | ease-out |
 | 19 | `mc-check` | a tick drawing in | 380ms | ease-out |
 | 20 | `mc-typing` | typing dots | 1.4s | ease-out |
@@ -40,8 +40,8 @@ Every keyframe worth having in this style, with the class that uses it, the dura
 | 26 | `mc-skel` | skeleton shimmer | 1.4s | linear |
 | 27 | `mc-progress` | bar filling | 600ms | ease-out |
 | 28 | `mc-badge-in` | a new badge | 480ms | spring |
-| 29 | `mc-sticker-pin` | a sticker landing | 380ms | spring |
-| 30 | `mc-tilt-in` | a card arriving rotated | 360ms | spring |
+| 29 | `mc-mc-chip-pin` | a mc-chip landing | 380ms | spring |
+| 30 | `mc-tilt-in` | a card arriving flat | 360ms | spring |
 | 31 | `mc-drop` | a dropped item landing | 420ms | spring |
 | 32 | `mc-reflow` | a column reflowing | 260ms | ease-out |
 | 33 | `mc-focus-pulse` | a required field | 500ms once | ease-out |
@@ -76,15 +76,15 @@ Shipped in `components.css` as `.pop-in`. The one entrance allowed per page, on 
 
 ---
 
-## 2 · `mc-float` — blobs drifting
+## 2 · `mc-float` — auras drifting
 
-Shipped on `.blob`. Two blobs get a negative delay so the three do not bob in sync.
+Shipped on `.aura`. Two auras get a negative delay so the three do not bob in sync.
 
 ```css
 @media (prefers-reduced-motion:no-preference){
-  .blob{animation:mc-float 9s var(--mc-spring-soft) infinite alternate}
-  .blob--2{animation-delay:-3s}
-  .blob--3{animation-delay:-5s}
+  .aura{animation:mc-float 9s var(--mc-spring-soft) infinite alternate}
+  .mc-aura--b{animation-delay:-3s}
+  .mc-aura--c{animation-delay:-5s}
   @keyframes mc-float{
     from{transform:translate3d(0,0,0) rotate(0deg)}
     to{transform:translate3d(10px,-18px,0) rotate(12deg)}
@@ -92,22 +92,22 @@ Shipped on `.blob`. Two blobs get a negative delay so the three do not bob in sy
 }
 ```
 
-**Backup:** the blobs are `aria-hidden` decoration, so nothing is lost.
-**Reduced motion:** blobs sit still at their declared position. Never exceed 20px of travel or the text above them starts to fight the movement.
+**Backup:** the auras are `aria-hidden` decoration, so nothing is lost.
+**Reduced motion:** auras sit still at their declared position. Never exceed 20px of travel or the text above them starts to fight the movement.
 
 ---
 
-## 3 · `mc-marquee` — the word band
+## 3 · `mc-mc-ticker` — the word band
 
-Shipped on `.marquee__track`. The track holds two identical spans and translates exactly −50%, so the loop is seamless.
+Shipped on `.mc-ticker__track`. The track holds two identical spans and translates exactly −50%, so the loop is seamless.
 
 ```css
 @media (prefers-reduced-motion:no-preference){
-  .marquee__track{animation:mc-marquee 26s linear infinite}
-  @keyframes mc-marquee{to{transform:translateX(-50%)}}
+  .mc-ticker__track{animation:mc-mc-ticker 26s linear infinite}
+  @keyframes mc-mc-ticker{to{transform:translateX(-50%)}}
 }
 @media (prefers-reduced-motion:reduce){
-  .marquee__track{animation:none;transform:none;flex-wrap:wrap;white-space:normal}
+  .mc-ticker__track{animation:none;transform:none;flex-wrap:wrap;white-space:normal}
 }
 ```
 
@@ -116,14 +116,14 @@ Shipped on `.marquee__track`. The track holds two identical spans and translates
 
 ---
 
-## 4 · `mc-wiggle` — a sticker saying hello
+## 4 · `mc-micro-lift` — a mc-chip saying hello
 
-Shipped as `.wiggle:hover`. One waggle on hover, no loop.
+Shipped as `.micro-lift:hover`. One waggle on hover, no loop.
 
 ```css
 @media (prefers-reduced-motion:no-preference){
-  .wiggle:hover{animation:mc-wiggle 420ms var(--mc-spring-soft)}
-  @keyframes mc-wiggle{
+  .micro-lift:hover{animation:mc-micro-lift 420ms var(--mc-spring-soft)}
+  @keyframes mc-micro-lift{
     0%,100%{transform:rotate(0)}
     25%{transform:rotate(-3deg)}
     75%{transform:rotate(3deg)}
@@ -131,20 +131,20 @@ Shipped as `.wiggle:hover`. One waggle on hover, no loop.
 }
 ```
 
-**Backup:** the sticker's text is already visible; the wiggle adds nothing semantic.
+**Backup:** the mc-chip's text is already visible; the micro-lift adds nothing semantic.
 **Reduced motion:** hover does nothing. Because the animation is on hover only, a touch device never triggers it.
 
 ---
 
 ## 5 · `mc-bounce` — the three dots
 
-Shipped as `.mochi-dots i`. Staggered by 120ms; used for "working on it" states, never longer than about six seconds before a message appears.
+Shipped as `.mc-dots i`. Staggered by 120ms; used for "working on it" states, never longer than about six seconds before a message appears.
 
 ```css
 @media (prefers-reduced-motion:no-preference){
-  .mochi-dots i{animation:mc-bounce 1.2s var(--mc-spring) infinite}
-  .mochi-dots i:nth-child(2){animation-delay:.12s}
-  .mochi-dots i:nth-child(3){animation-delay:.24s}
+  .mc-dots i{animation:mc-bounce 1.2s var(--mc-spring) infinite}
+  .mc-dots i:nth-child(2){animation-delay:.12s}
+  .mc-dots i:nth-child(3){animation-delay:.24s}
   @keyframes mc-bounce{
     0%,100%{transform:translateY(0)}
     40%{transform:translateY(-6px)}
@@ -327,38 +327,38 @@ For a sub-section that arrives as you scroll, once. Not a scroll-reveal library:
 
 ---
 
-## 15 · `mc-confetti` — the win burst
+## 15 · `mc-celebration ripple` — the win burst
 
-Shipped on `.confetti-piece`. Pieces are created by script, given `--dx`, `--dy` and `--rot` inline, then removed.
+Shipped on `.celebration ripple-piece`. Pieces are created by script, given `--dx`, `--dy` and `--rot` inline, then removed.
 
 ```css
-.confetti-piece{
+.celebration ripple-piece{
   position:fixed;width:10px;height:14px;border-radius:3px;pointer-events:none;z-index:999;
-  animation:mc-confetti 1.1s var(--mc-spring-soft) forwards;
+  animation:mc-celebration ripple 1.1s var(--mc-spring-soft) forwards;
 }
-@keyframes mc-confetti{
+@keyframes mc-celebration ripple{
   to{transform:translate(var(--dx,0),var(--dy,-160px)) rotate(var(--rot,360deg));opacity:0}
 }
-@media (prefers-reduced-motion:reduce){.confetti-piece{display:none}}
+@media (prefers-reduced-motion:reduce){.celebration ripple-piece{display:none}}
 ```
 
-**Backup:** the heading says the result — "Invoice sent" — before the confetti fires. A burst alone is not a confirmation.
+**Backup:** the heading says the result — "Invoice sent" — before the celebration ripple fires. A burst alone is not a confirmation.
 **Reduced motion:** no pieces are created at all; guard the creation call as well as the CSS.
 
 ---
 
 ## 16 · `mc-underline` — the berry underline growing
 
-Shipped as `.berry-underline`. Height goes from 10px to 16px on hover in 240ms with spring overshoot.
+Shipped as `.mc-mark`. Height goes from 10px to 16px on hover in 240ms with spring overshoot.
 
 ```css
-.berry-underline::after{
+.mc-mark::after{
   content:"";position:absolute;left:-2px;right:-2px;bottom:2px;height:10px;
   border-radius:99px;background:var(--mc-yuzu);z-index:-1;
   transition:height 240ms var(--mc-spring);
 }
-.berry-underline:hover::after{height:16px}
-@media (prefers-reduced-motion:reduce){.berry-underline::after{transition:none}}
+.mc-mark:hover::after{height:16px}
+@media (prefers-reduced-motion:reduce){.mc-mark::after{transition:none}}
 ```
 
 **Backup:** the underline is decoration on a word that already reads fine without it.
@@ -368,18 +368,18 @@ Shipped as `.berry-underline`. Height goes from 10px to 16px on hover in 240ms w
 
 ## 17 · `mc-lift` — the chunky hover
 
-Shipped as `.chunky-hover`. Two directions: up 4px with a 10px shadow on hover, down 3px with a 2px shadow on press.
+Shipped as `.mc-lift`. Two directions: up 4px with a 10px shadow on hover, down 3px with a 2px shadow on press.
 
 ```css
-.chunky-hover{transition:transform 240ms var(--mc-spring),box-shadow 240ms var(--mc-spring)}
+.mc-lift{transition:transform 240ms var(--mc-spring),box-shadow 240ms var(--mc-spring)}
 @media (hover:hover){
-  .chunky-hover:hover{transform:translate(-2px,-4px) rotate(-.6deg);box-shadow:0 10px 0 var(--mc-ink)}
+  .mc-lift:hover{transform:translate(-2px,-4px) rotate(-.6deg);box-shadow:0 10px 0 var(--mc-ink)}
 }
-.chunky-hover:active{transform:translate(2px,3px);box-shadow:0 2px 0 var(--mc-ink)}
-@media (prefers-reduced-motion:reduce){.chunky-hover:hover,.chunky-hover:active{transform:none}}
+.mc-lift:active{transform:translate(2px,3px);box-shadow:0 2px 0 var(--mc-ink)}
+@media (prefers-reduced-motion:reduce){.mc-lift:hover,.mc-lift:active{transform:none}}
 ```
 
-**Backup:** the card has a 2px ink border and a 6px hard shadow at rest, so it is a card even with the motion off.
+**Backup:** the card has a 1px hairline border and a 6px soft layered shadow at rest, so it is a card even with the motion off.
 **Reduced motion:** the transform goes; the shadow change may stay because a shadow change is not motion. If in doubt, turn both off and rely on the border.
 
 ---
@@ -595,7 +595,7 @@ A transition on the `width` of `.progress__bar`. Widths come from inline styles 
 
 ## 28 · `mc-badge-in` — a badge earned
 
-One pop-in on a new badge, plus a sticker-style rotation at rest. Do not bounce it twice.
+One pop-in on a new badge, plus a mc-chip-style rotation at rest. Do not bounce it twice.
 
 ```css
 @media (prefers-reduced-motion:no-preference){
@@ -613,22 +613,22 @@ One pop-in on a new badge, plus a sticker-style rotation at rest. Do not bounce 
 
 ---
 
-## 29 · `mc-sticker-pin` — a sticker landing
+## 29 · `mc-mc-chip-pin` — a mc-chip landing
 
-A sticker placed once, landing with a small bounce, as on a results screen.
+A mc-chip placed once, landing with a small bounce, as on a results screen.
 
 ```css
 @media (prefers-reduced-motion:no-preference){
-  .sticker--pinned{animation:mc-sticker-pin 380ms var(--mc-spring) both}
-  @keyframes mc-sticker-pin{
+  .mc-chip--pinned{animation:mc-mc-chip-pin 380ms var(--mc-spring) both}
+  @keyframes mc-mc-chip-pin{
     0%{transform:translateY(-14px) rotate(-8deg) scale(.9);opacity:0}
     100%{transform:translateY(0) rotate(-2deg) scale(1);opacity:1}
   }
 }
 ```
 
-**Backup:** the sticker's own text.
-**Reduced motion:** the sticker sits at `rotate(-2deg)`, which is its rest rotation.
+**Backup:** the mc-chip's own text.
+**Reduced motion:** the mc-chip sits at `rotate(-2deg)`, which is its rest rotation.
 
 ---
 
@@ -860,7 +860,7 @@ For a step change inside a wizard: the current step fades up and out before the 
 }
 ```
 
-That block stops motion but does not undo a transformation that is *declared inside a keyframe*. If an animation's resting state is defined only in keyframes (as in `mc-sticker-pin`), restate the rest state in the base rule so the element looks right when the animation never runs.
+That block stops motion but does not undo a transformation that is *declared inside a keyframe*. If an animation's resting state is defined only in keyframes (as in `mc-mc-chip-pin`), restate the rest state in the base rule so the element looks right when the animation never runs.
 
 ## Appendix · choosing between two animations
 
@@ -869,9 +869,9 @@ That block stops motion but does not undo a transformation that is *declared ins
 | is something arriving? | `mc-pop` once, or `mc-fade-up` for a sub-section |
 | is something leaving? | `mc-toast-out`, `mc-row-out`, `mc-exit-up` — all under 220ms |
 | is it a press? | `mc-press` + `mc-settle` |
-| is it a hover on a card? | `mc-lift` (chunky) or `mc-wiggle` (sticker) |
+| is it a hover on a card? | `mc-lift` (chunky) or `mc-micro-lift` (mc-chip) |
 | does it mean "working"? | `mc-bounce` or `mc-spin` under 2s, then a sentence |
-| did something succeed? | `mc-check`, `mc-badge-in`, `mc-confetti` — one of the three, never all |
+| did something succeed? | `mc-check`, `mc-badge-in`, `mc-celebration ripple` — one of the three, never all |
 | did something fail? | `mc-shake` + a visible error, or nothing at all |
-| is it decoration? | `mc-float`, `mc-marquee` — both `aria-hidden` |
+| is it decoration? | `mc-float`, `mc-mc-ticker` — both `aria-hidden` |
 | is it a number? | `mc-count`, and it must land on the true value |

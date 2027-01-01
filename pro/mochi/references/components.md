@@ -2,7 +2,7 @@
 
 Every component in `components.css`, what it is for, the markup to copy and the rules that keep it on-style. Each snippet is complete enough to paste into an example page that already links `tokens.css` and `components.css`.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## How to read this page
 
@@ -313,7 +313,7 @@ Rules:
 - When a reminder fires, replace the whole status text, not just the dot class.
 - Dots are decorative; the container is not given role=status unless it updates live.
 
-In mochi: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button.
+In mochi: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button.
 
 ## 14. Avatar
 
@@ -579,7 +579,7 @@ Rules:
 - The toast repeats what happened, never offers the only route to undo something destructive.
 - One toast at a time; a new one replaces the old.
 
-In mochi: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button.
+In mochi: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button.
 
 ## 27. Dialog
 
@@ -666,7 +666,7 @@ Rules:
 - One action only; do not stack tutorials in the empty state.
 - The icon is decorative and hidden from assistive tech.
 
-In mochi: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button.
+In mochi: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button.
 
 ## 31. Skeleton and spinner
 

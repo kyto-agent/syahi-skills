@@ -2,7 +2,7 @@
 
 Twelve drop-in HTML sections for mochi. Each is complete HTML that relies on `tokens.css` and `components.css`; paste inside a page that links both directly (paths `../references/...` from `examples/`).
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 Every recipe follows the same container, heading and spacing tokens as the example pages. Swap the copy; keep the class structure.
 
@@ -36,7 +36,7 @@ Two columns: headline, lede and actions on the left; a card with three real fact
 </section>
 ```
 
-Notes for mochi: one highlighted keyword per headline gets a yuzu underline, never a separate colour word Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
+Notes for mochi: one highlighted keyword per headline: berry text with a yuzu bar under it, never a different font Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
 
 ## 2. Logo-free trust strip
 
@@ -52,7 +52,7 @@ A facts strip of three numbers instead of borrowed logos.
 </section>
 ```
 
-Notes for mochi: numbers in prices and counts use JetBrains Mono 500 tabular Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
+Notes for mochi: prices, counts and invoice ids use JetBrains Mono 500 tabular Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
 
 ## 3. Feature grid
 
@@ -86,7 +86,7 @@ A three-step explanation of the product in plain verbs.
 </section>
 ```
 
-Notes for mochi: curly quotes and ellipsis characters in copy Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
+Notes for mochi: curly quotes and the ellipsis character in copy Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
 
 ## 5. Invoice table
 
@@ -109,7 +109,7 @@ A table of five invoices inside a flush card with one action.
 </section>
 ```
 
-Notes for mochi: text-wrap: balance on display lines; max 14ch on hero h1 Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
+Notes for mochi: text-wrap: balance on display lines; hero h1 capped at 15ch Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
 
 ## 6. Quote card
 
@@ -125,7 +125,7 @@ One client quote with a name and a result.
 </div></section>
 ```
 
-Notes for mochi: labels are 12px DM Sans 600 uppercase .08em, coloured only when they are badges Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
+Notes for mochi: labels are 12px DM Sans 600 uppercase .08em in muted plum; pills are sentence case in 13px Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
 
 ## 7. Pricing summary
 
@@ -142,7 +142,7 @@ Three plans with one featured and the same list length.
 </section>
 ```
 
-Notes for mochi: never justify; keep paragraphs under 4 lines on mobile Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
+Notes for mochi: never justify; keep paragraphs under four lines on mobile Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
 
 ## 8. FAQ
 
@@ -159,7 +159,7 @@ Four questions as native accordion items.
 </section>
 ```
 
-Notes for mochi: display is Bricolage Grotesque 700 with -0.03em tracking; body is DM Sans 16 to 17px at 1.55 Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
+Notes for mochi: display is Bricolage Grotesque 700 with -0.03em tracking; body is DM Sans 16 to 17px at 1.6 Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
 
 ## 9. Call to action band
 
@@ -175,7 +175,7 @@ Closing band with one primary action.
 </section>
 ```
 
-Notes for mochi: one highlighted keyword per headline gets a yuzu underline, never a separate colour word Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
+Notes for mochi: one highlighted keyword per headline: berry text with a yuzu bar under it, never a different font Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
 
 ## 10. Settings form
 
@@ -194,7 +194,7 @@ Priya Fernandes · Studio Oak</textarea><p class="field__hint">Plain text only.<
 </form>
 ```
 
-Notes for mochi: numbers in prices and counts use JetBrains Mono 500 tabular Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
+Notes for mochi: prices, counts and invoice ids use JetBrains Mono 500 tabular Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
 
 ## 11. Empty state
 
@@ -219,5 +219,5 @@ A wide closing band above the footer.
 </div></section>
 ```
 
-Notes for mochi: curly quotes and ellipsis characters in copy Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
+Notes for mochi: curly quotes and the ellipsis character in copy Keep the spacing tokens from the snippet; do not tighten the section padding to fit more.
 

@@ -24,11 +24,11 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **In this style**
 
-- cream hero with blobs, big rounded headline, one highlighted word, sticker row.
-- marquee band in yuzu between hero and features.
-- three chunky cards (yellow, mint, blush).
-- white pricing cards with hard shadows.
-- dark ink closing band with berry button.
+- cream hero with two tint auras, big rounded headline with one berry keyword, chip row.
+- mc-ticker strip on paper between hero and features.
+- three mc-cards, one tinted yuzu, one mint, one white.
+- white pricing cards with hairline borders and one tinted featured card.
+- dark plum mc-band closing with a yuzu button.
 
 **Copy job**
 
@@ -36,10 +36,10 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **Pitfalls**
 
-- six sections all saying 'fast, simple, secure' (mochi: too many fruit colours fighting in one section).
-- hero without a single real product pixel (mochi: too many fruit colours fighting in one section).
-- invented customer logos (mochi: too many fruit colours fighting in one section).
-- three equal rounded cards used for every feature (mochi: too many fruit colours fighting in one section).
+- six sections all saying 'fast, simple, secure' (mochi: too many tint colours fighting in one section).
+- hero without a single real product pixel (mochi: too many tint colours fighting in one section).
+- invented customer logos (mochi: too many tint colours fighting in one section).
+- three equal rounded cards used for every feature (mochi: too many tint colours fighting in one section).
 
 ## Pricing page
 
@@ -55,9 +55,9 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **In this style**
 
-- three white chunky cards, featured one tilted 1deg with yuzu background.
-- monthly/yearly pill toggle with berry active state.
-- feature rows with matcha check marks.
+- three mc-cards, featured one tinted yuzu with a berry chip instead of a tilted ribbon.
+- monthly/yearly pill tabs with a white selected state.
+- feature rows with small berry checks on cream.
 
 **Copy job**
 
@@ -65,10 +65,10 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **Pitfalls**
 
-- a fake monthly/yearly toggle that does not change prices (mochi: too many fruit colours fighting in one section).
-- a plan priced as 'Contact us' in the middle of three self-serve tiers (mochi: too many fruit colours fighting in one section).
-- missing limits footnote (mochi: too many fruit colours fighting in one section).
-- a highlighted plan that is not the one you want most people to pick (mochi: too many fruit colours fighting in one section).
+- a fake monthly/yearly toggle that does not change prices (mochi: too many tint colours fighting in one section).
+- a plan priced as 'Contact us' in the middle of three self-serve tiers (mochi: too many tint colours fighting in one section).
+- missing limits footnote (mochi: too many tint colours fighting in one section).
+- a highlighted plan that is not the one you want most people to pick (mochi: too many tint colours fighting in one section).
 
 ## App dashboard
 
@@ -84,9 +84,9 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **In this style**
 
-- cream app background with white 24px cards and ink labels.
-- friendly empty states with a sticker.
-- status chips in soft tints with ink text, never colour alone.
+- cream app ground with white 22px cards and hairline borders.
+- empty states as white cards with one tint chip and a plain sentence.
+- status as a tint pill with ink text and a dot, never colour alone.
 
 **Copy job**
 
@@ -94,10 +94,10 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **Pitfalls**
 
-- a row of four vanity counters with no context (mochi: too many fruit colours fighting in one section).
-- empty tables with no empty state (mochi: too many fruit colours fighting in one section).
-- actions hidden behind hover only (mochi: too many fruit colours fighting in one section).
-- numbers not aligned in a column (mochi: too many fruit colours fighting in one section).
+- a row of four vanity counters with no context (mochi: too many tint colours fighting in one section).
+- empty tables with no empty state (mochi: too many tint colours fighting in one section).
+- actions hidden behind hover only (mochi: too many tint colours fighting in one section).
+- numbers not aligned in a column (mochi: too many tint colours fighting in one section).
 
 ## Docs page
 
@@ -113,9 +113,9 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **In this style**
 
-- left rail with white active pill and ink text.
-- content column 60rem, code blocks in yuzu-tinted panels.
-- friendly callout cards in mint or blush.
+- left rail on cream with a white active pill.
+- content column 60rem, code blocks on white cards with hairline borders.
+- callouts as mc-note in yuzu tint or a mint panel.
 
 **Copy job**
 
@@ -123,10 +123,10 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **Pitfalls**
 
-- a wall of code with no expected output (mochi: too many fruit colours fighting in one section).
-- navigation that hides the current page (mochi: too many fruit colours fighting in one section).
-- copy buttons that do not confirm (mochi: too many fruit colours fighting in one section).
-- tables of parameters wider than the column with no wrap (mochi: too many fruit colours fighting in one section).
+- a wall of code with no expected output (mochi: too many tint colours fighting in one section).
+- navigation that hides the current page (mochi: too many tint colours fighting in one section).
+- copy buttons that do not confirm (mochi: too many tint colours fighting in one section).
+- tables of parameters wider than the column with no wrap (mochi: too many tint colours fighting in one section).
 
 ## Longform article
 
@@ -142,9 +142,9 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **In this style**
 
-- 50rem centred reading column, 17px body.
-- pull quote in Bricolage with a yuzu underline.
-- figures as tilted chunky cards with a 2px ink border.
+- 50rem centred reading column, 17px body on cream.
+- pull quote in Bricolage with a soft yuzu bar under one phrase.
+- figures in white mc-cards with a 1px hairline and soft shadow.
 
 **Copy job**
 
@@ -152,10 +152,10 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **Pitfalls**
 
-- five equal-size pull quotes (mochi: too many fruit colours fighting in one section).
-- image captions that restate the image (mochi: too many fruit colours fighting in one section).
-- headings that tease rather than name (mochi: too many fruit colours fighting in one section).
-- reading time invented (mochi: too many fruit colours fighting in one section).
+- five equal-size pull quotes (mochi: too many tint colours fighting in one section).
+- image captions that restate the image (mochi: too many tint colours fighting in one section).
+- headings that tease rather than name (mochi: too many tint colours fighting in one section).
+- reading time invented (mochi: too many tint colours fighting in one section).
 
 ## Sign-in or single form
 
@@ -171,9 +171,9 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **In this style**
 
-- a single white chunky card with a 2px ink border and hard shadow.
-- 48px rounded inputs with 2px borders.
-- berry primary button with squish; error in danger with icon.
+- one white mc-card with a hairline border and layered soft shadow.
+- 44px inputs rounded 14px with a warm border that darkens on focus.
+- berry primary button; error text in danger with a plain sentence fix.
 
 **Copy job**
 
@@ -181,10 +181,10 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **Pitfalls**
 
-- placeholder-only labels (mochi: too many fruit colours fighting in one section).
-- error message that just says 'invalid' (mochi: too many fruit colours fighting in one section).
-- a single huge page with no grouping (mochi: too many fruit colours fighting in one section).
-- autofocus stealing scroll on mobile (mochi: too many fruit colours fighting in one section).
+- placeholder-only labels (mochi: too many tint colours fighting in one section).
+- error message that just says 'invalid' (mochi: too many tint colours fighting in one section).
+- a single huge page with no grouping (mochi: too many tint colours fighting in one section).
+- autofocus stealing scroll on mobile (mochi: too many tint colours fighting in one section).
 
 ## Settings
 
@@ -203,10 +203,10 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **Pitfalls**
 
-- save buttons that do not say what changed (mochi: too many fruit colours fighting in one section).
-- destructive actions with no confirmation and no undo (mochi: too many fruit colours fighting in one section).
-- toggles that save instantly with no feedback (mochi: too many fruit colours fighting in one section).
-- settings mixed with account billing (mochi: too many fruit colours fighting in one section).
+- save buttons that do not say what changed (mochi: too many tint colours fighting in one section).
+- destructive actions with no confirmation and no undo (mochi: too many tint colours fighting in one section).
+- toggles that save instantly with no feedback (mochi: too many tint colours fighting in one section).
+- settings mixed with account billing (mochi: too many tint colours fighting in one section).
 
 ## States gallery
 
@@ -223,10 +223,10 @@ Recipes tell you how to compose whole pages in this style without stamping the s
 
 **Pitfalls**
 
-- skeletons that do not match the final layout (mochi: too many fruit colours fighting in one section).
-- empty states with no action (mochi: too many fruit colours fighting in one section).
-- error states that expose stack traces (mochi: too many fruit colours fighting in one section).
-- loading spinners on top of each other (mochi: too many fruit colours fighting in one section).
+- skeletons that do not match the final layout (mochi: too many tint colours fighting in one section).
+- empty states with no action (mochi: too many tint colours fighting in one section).
+- error states that expose stack traces (mochi: too many tint colours fighting in one section).
+- loading spinners on top of each other (mochi: too many tint colours fighting in one section).
 
 ## Page assembly snippet
 

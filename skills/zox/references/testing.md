@@ -22,7 +22,7 @@ Run from the skill folder. `validate.mjs` takes a file or directory and exits 1 
 | states | click, hold, hover, tab, disable | every state in `states.md` visible and correct |
 | forms | submit empty, wrong, right | summary, field errors linked, focus moved, success confirmed |
 | dialogs | open, Escape, Tab | focus trapped then returned, Escape closes |
-| reduced motion | emulate reduce | no loops, no confetti, content all visible |
+| reduced motion | emulate reduce | no loops, content all visible |
 | slow network | Slow 3G throttle | skeletons match final layout, no jump, buttons not double-submittable |
 | links | click every nav and CTA | real destination or a working anchor, no dead # |
 | copy | read aloud | no filler, no slogan, no invented data |

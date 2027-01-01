@@ -1,6 +1,6 @@
 # Typography · mochi
 
-Colour and bounce on a warm cream page, still a real product site. Type does most of the work in this style, so this file defines the faces, the exact scale, the rules for text at every size, and the mistakes that make a page look generated.
+Soft, warm and alive on a cream page, still a real product site. Type does most of the work in this style, so this file defines the faces, the exact scale, the rules for text at every size, and the mistakes that make a page look generated.
 
 ## 1. The faces and their jobs
 
@@ -68,13 +68,13 @@ Copy these exact element and class combinations; they already carry the right to
 
 Rendered as `h1` with `.t-display`. The display role is the single loudest thing on a screen. Keep one per page.
 
-### sticker
+### chip
 
 ```html
-<span class="sticker">3 clients free</span>
+<span class="mc-chip mc-chip--yuzu"><b>3 clients</b> free</span>
 ```
 
-Rendered as `span` with `.t-label`. Stickers are accents: rotated a couple of degrees, never used for body text or form labels.
+Rendered as `span` with `.t-label`. Use the class as shown; do not restyle it inline.
 
 ### section head
 
@@ -96,14 +96,14 @@ Rendered as `div` with `.t-mono`. Prices use the display face with the small suf
 
 These rules are small and they are the difference between a designed page and a generated one. Apply all of them on every page.
 
-- display is Bricolage Grotesque 700 with -0.03em tracking; body is DM Sans 16 to 17px at 1.55.
-- one highlighted keyword per headline gets a yuzu underline, never a separate colour word.
-- numbers in prices and counts use JetBrains Mono 500 tabular.
+- display is Bricolage Grotesque 700 with -0.03em tracking; body is DM Sans 16 to 17px at 1.6.
+- one highlighted keyword per headline: berry text with a yuzu bar under it, never a different font.
+- prices, counts and invoice ids use JetBrains Mono 500 tabular.
 - currency before the number, no space: $4,800.
-- curly quotes and ellipsis characters in copy.
-- text-wrap: balance on display lines; max 14ch on hero h1.
-- labels are 12px DM Sans 600 uppercase .08em, coloured only when they are badges.
-- never justify; keep paragraphs under 4 lines on mobile.
+- curly quotes and the ellipsis character in copy.
+- text-wrap: balance on display lines; hero h1 capped at 15ch.
+- labels are 12px DM Sans 600 uppercase .08em in muted plum; pills are sentence case in 13px.
+- never justify; keep paragraphs under four lines on mobile.
 - Use a real minus sign (U+2212) for negative numbers in tables, not a hyphen.
 - Times are 24-hour with a colon; dates are one format per page, never mixed.
 - Use `font-variant-numeric: tabular-nums` on every number that can change or align in a column; never on prose.
@@ -115,7 +115,7 @@ These rules are small and they are the difference between a designed page and a 
 
 | content | max width | line-height | notes |
 |---|---|---|---|
-| hero headline | 14ch | 1.06 | `text-wrap: balance`, no more than three lines on phones |
+| hero headline | 15ch | 1.06 | `text-wrap: balance`, no more than three lines on phones |
 | lede | 46 to 52ch | 1.45 to 1.55 | one or two sentences, accent-free |
 | body prose | 60 to 70ch | 1.6 | never wider than 75ch, never justified |
 | cards and panels | 36 to 50ch | 1.5 to 1.6 | short blocks, one idea each |
@@ -147,23 +147,23 @@ Vertical rhythm: a heading sits 8 to 16px above its own text and 24 to 48px belo
 
 **Do**
 
-- use a large rounded display headline with one keyword highlighted by a yuzu underline, not a different font.
-- place pastel blobs behind the hero, never behind body copy.
-- use sticker badges and chunky cards with hard ink shadows for features and pricing.
-- give the primary button berry fill and a squish on press.
-- fire a short confetti burst on a real win action only (first invoice sent, plan chosen).
-- use fruit accents to code sections: mint for success, yuzu for highlight, blush for soft callouts.
-- keep a consistent ink outline and rounded geometry on every surface.
+- open with a large rounded display headline on cream, one keyword in berry with a soft yuzu highlight bar behind its lower third.
+- place two or three blurred tint auras behind the hero only, never behind body copy.
+- use mc-card for features with one tinted card per three (yuzu, mint, blush) and mc-lift on hover.
+- use mc-chip pills for small facts and metadata; tint them, keep them flat and straight.
+- give the primary button berry fill, white label and a soft hover brighten; secondary is white with a hairline border that warms to yuzu tint.
+- use mc-band for the closing call to action, with a yuzu button on the dark plum ground.
+- keep one mc-aura field per page and one cooler mc-ticker strip if you need a logo or promise row.
 
 **Do not**
 
-- turn the product into a cartoon: no mascots blocking content, no comic sans, no clip art.
-- use more than six accent hues on one screen.
-- add emoji to headings, buttons or bullets.
-- use cold greys or white page grounds.
+- turn the product into a cartoon: no mascots, no clip art, no comic lettering, no emoji bullets.
+- use ink outlines, hard offset shadows, tilted stickers, confetti or wiggle animations.
+- use more than four tint hues on one screen or make pastel fills carry white text.
+- use cold greys or a pure white page ground.
 - use sharp 0 to 4px corners on buttons or cards.
-- set body text in the display face.
-- animate every element on scroll.
+- set body text in the display face or justify paragraphs.
+- animate more than the hover lift and the hero aura; never animate on scroll.
 - let any animation ignore prefers-reduced-motion.
 
 ## 9. Checklist

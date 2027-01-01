@@ -2,7 +2,7 @@
 
 Every interactive part of a mochi page, how it behaves with a keyboard, and what a screen reader announces. Use it to test a page with the keyboard only.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## Global order
 

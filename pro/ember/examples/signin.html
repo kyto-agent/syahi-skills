@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in · raseed</title>
+<meta name="description" content="a warm paper planner with razor grid lines, ember-orange marks and a calendar that shows the day">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../references/tokens.css">
+<link rel="stylesheet" href="../references/components.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="nav__inner container"><a class="nav__brand" href="landing.html">raseed<b>.</b></a><a class="btn btn--quiet btn--sm" href="landing.html">Back</a></div></header>
+<main id="main" class="container section" style="max-width:26rem">
+  <div class="card card--pad-lg">
+    <h1 class="t-h2" style="font-size:1.75rem">sign in to raseed</h1>
+    <p class="t-sm t-muted" style="margin-top:8px">Use the email your clients already know. No password needed.</p>
+    <form class="form" style="margin-top:20px" novalidate>
+      <div class="field">
+        <label class="field__label" for="email">Work email</label>
+        <input class="input" id="email" name="email" type="email" autocomplete="email" placeholder="you@studio.com" required>
+        <p class="field__hint">We send a one-time sign-in link. It expires in ten minutes.</p>
+      </div>
+      <div class="field">
+        <label class="field__label" for="pw">Password <span class="t-xs t-muted">(optional if you use a link)</span></label>
+        <input class="input is-invalid" id="pw" name="password" type="password" autocomplete="current-password" aria-describedby="pw-err">
+        <p class="field__error" id="pw-err">That password is shorter than the 8 characters this account needs.</p>
+      </div>
+      <label class="check"><input type="checkbox" checked> <span class="check__text">Keep me signed in on this device</span></label>
+      <button class="btn btn--primary btn--block" type="submit">Send sign-in link</button>
+      <button class="btn btn--secondary btn--block" type="button">Continue with Google</button>
+    </form>
+    <hr class="divider-label" style="margin:22px 0">
+    <p class="t-sm t-muted">New here? <a href="signin.html">Create an account</a> and get three clients free.</p>
+  </div>
+  <p class="t-xs t-muted" style="text-align:center;margin-top:16px">Protected by a one-time link. If this is not your device, close this tab.</p>
+</main>
+
+</body>
+</html>

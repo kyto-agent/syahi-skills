@@ -2,7 +2,7 @@
 
 Tables carry most of the working screens in mochi: invoices, clients, plans, comparisons. These rules keep them readable at every width.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## Structure
 

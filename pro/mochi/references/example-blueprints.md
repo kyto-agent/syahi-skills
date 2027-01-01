@@ -84,7 +84,7 @@ Reduced-motion block to paste before `</body>` on every page:
 ## 1. `pawline-adopt.html` — pet adoption match page
 
 **Job:** get a visitor to answer four questions and see three plausible dogs. **Palette anchor:**
-`chunky-card--sky` for the match card, `sticker--yellow` on the "Foster first" note. **Script:** a
+`mc-card--sky` for the match card, `mc-chip--yuzu` on the "Foster first" note. **Script:** a
 four-field form that swaps the results list to a pre-written set for the chosen energy level.
 
 **Copy that must appear**
@@ -99,14 +99,14 @@ four-field form that swaps the results list to a pre-written set for the chosen 
 
 | # | Section | Classes | Notes |
 |---|---|---|---|
-| 1 | Hero | `hero-pop`, `chunky-card chunky-card--sky`, `sticker--yellow` | H1, sub, `btn-row` with primary "Start the match" and quiet "See this week's dogs". |
+| 1 | Hero | `mc-hero`, `mc-card mc-card--sky`, `mc-chip--yuzu` | H1, sub, `btn-row` with primary "Start the match" and quiet "See this week's dogs". |
 | 2 | Match form | `panel`, `field`, `select`, `check`, `btn--primary` | Energy level, home type, kids, other pets. |
-| 3 | Result cards | `grid grid-3`, `card`, `badge`, `chunky-hover` | Starts with all three dogs visible so the page is useful without JS. |
+| 3 | Result cards | `grid grid-3`, `card`, `badge`, `mc-lift` | Starts with all three dogs visible so the page is useful without JS. |
 | 4 | Stats | `stats`, `fact` | Four numbers above. |
-| 5 | Shelter strip | `marquee`, `sticker--mint` | Nine shelter names in a slow scroll. |
+| 5 | Shelter strip | `mc-ticker`, `mc-chip--mint` | Nine shelter names in a slow scroll. |
 | 6 | Quote | `quote` | Adopter line about the trial weekend. |
 | 7 | FAQ | `acc` | `<details>` items, no JS needed. |
-| 8 | Closing band | `section-sm`, `chunky-card--mint` | "Sunday walks start at 10." |
+| 8 | Closing band | `section-sm`, `mc-card--mint` | "Sunday walks start at 10." |
 
 **Script behaviour**
 
@@ -138,7 +138,7 @@ four-field form that swaps the results list to a pre-written set for the chosen 
 ## 2. `lingoleap-play.html` — language learning game
 
 **Job:** show one playable round of a Spanish vocabulary game and let a visitor answer it.
-**Palette anchor:** `chunky-card--yellow` for the prompt card, `mint` for correct, `blush` for a miss.
+**Palette anchor:** `mc-card--yuzu` for the prompt card, `mint` for correct, `blush` for a miss.
 **Script:** answer buttons reveal correctness and advance the streak counter.
 
 **Copy that must appear**
@@ -154,12 +154,12 @@ four-field form that swaps the results list to a pre-written set for the chosen 
 
 | # | Section | Classes | Notes |
 |---|---|---|---|
-| 1 | Hero | `hero-pop`, `chunky-card chunky-card--yellow`, `blob-field` | H1, sub, primary "Play the demo round". |
-| 2 | Game board | `panel`, `grid grid-2`, `progress`, `mc-pill-tab` | Prompt card left, options right; progress bar at 40%. |
-| 3 | Feedback | `alert`, `sticker--mint`, `sticker--pink` | Hidden initially; shown by the script. |
+| 1 | Hero | `mc-hero`, `mc-card mc-card--yuzu`, `mc-aura` | H1, sub, primary "Play the demo round". |
+| 2 | Game board | `panel`, `grid grid-2`, `progress`, `mc-tab` | Prompt card left, options right; progress bar at 40%. |
+| 3 | Feedback | `alert`, `mc-chip--mint`, `mc-chip--blush` | Hidden initially; shown by the script. |
 | 4 | How recall works | `grid grid-3`, `card` | First look, quick review, long gap. |
 | 5 | Plans | `pricing`, `grid grid-3`, `plan` | Three tiers above. |
-| 6 | Classroom strip | `chunky-card--mint`, `stats` | 28 students per class, 14 languages, 5-minute sessions. |
+| 6 | Classroom strip | `mc-card--mint`, `stats` | 28 students per class, 14 languages, 5-minute sessions. |
 | 7 | Quote | `quote` | Teacher, room 12B. |
 | 8 | Footer CTA | `section-sm`, `btn-row` | "Try ten cards free". |
 
@@ -194,7 +194,7 @@ marking the wrong option with only colour — the text must say "Not this time".
 ## 3. `loom-kiln-market.html` — craft marketplace
 
 **Job:** sell handmade objects from eleven makers and persuade a visitor to browse by craft.
-**Palette anchor:** `chunky-card--blush` hero, `sticker--sky` on free-shipping note. **Script:**
+**Palette anchor:** `mc-card--blush` hero, `mc-chip--sky` on free-shipping note. **Script:**
 category pill filters that show and hide product cards.
 
 **Copy that must appear**
@@ -210,12 +210,12 @@ category pill filters that show and hide product cards.
 
 | # | Section | Classes | Notes |
 |---|---|---|---|
-| 1 | Hero | `hero-pop`, `chunky-card chunky-card--blush`, `berry-underline` | H1 with underlined phrase, sub. |
-| 2 | Filter row | `btn-row`, `mc-pill-tab`, `aria-pressed` | Pills for the five categories. |
-| 3 | Product grid | `grid grid-3`, `card`, `chunky-hover`, `badge`, `status` | Six cards, each with maker name, price, "3 left". |
+| 1 | Hero | `mc-hero`, `mc-card mc-card--blush`, `mc-mark` | H1 with underlined phrase, sub. |
+| 2 | Filter row | `btn-row`, `mc-tab`, `aria-pressed` | Pills for the five categories. |
+| 3 | Product grid | `grid grid-3`, `card`, `mc-lift`, `badge`, `status` | Six cards, each with maker name, price, "3 left". |
 | 4 | How packing works | `steps`, `panel` | Choose, maker packs, tracking. |
 | 5 | Makers | `grid grid-2`, `fact` | Short studio profiles. |
-| 6 | Shipping facts | `dl`, `chunky-card--sky` | Threshold, cut-off, returns. |
+| 6 | Shipping facts | `dl`, `mc-card--sky` | Threshold, cut-off, returns. |
 | 7 | Empty filter state | `empty` | Hidden; shown when a filter matches nothing. |
 | 8 | Closing | `section-sm`, `btn-row` | "Browse this week's drop". |
 
@@ -249,7 +249,7 @@ category pill filters that show and hide product cards.
 ## 4. `tallow-podcast.html` — podcast app landing page
 
 **Job:** introduce a four-season interview show and get a visitor to play the trailer.
-**Palette anchor:** `chunky-card--pink` hero, `sticker--mint` on the season tag. **Script:** a fake
+**Palette anchor:** `mc-card--blush` hero, `mc-chip--mint` on the season tag. **Script:** a fake
 player that toggles play/pause, moves a progress bar and shows elapsed time.
 
 **Copy that must appear**
@@ -265,11 +265,11 @@ player that toggles play/pause, moves a progress bar and shows elapsed time.
 
 | # | Section | Classes | Notes |
 |---|---|---|---|
-| 1 | Hero | `hero-pop`, `chunky-card chunky-card--pink`, `wiggle` | H1, sub, play button. |
+| 1 | Hero | `mc-hero`, `mc-card mc-card--blush`, `micro-lift` | H1, sub, play button. |
 | 2 | Player panel | `panel`, `progress`, `btn--icon`, `time` | Play/pause, bar at 32%, "15:20 / 48:00". |
 | 3 | Latest episode | `card`, `facts`, `badge` | Guest, length, transcript link. |
 | 4 | Queue | `table-wrap`, `table`, `status` | Four rows with length and "Played" or "New". |
-| 5 | Host card | `chunky-card--mint`, `quote` | Nell's bio. |
+| 5 | Host card | `mc-card--mint`, `quote` | Nell's bio. |
 | 6 | Subscribe | `pricing`, `plan` | Free with ads, Club `$4` a month. |
 | 7 | Transcript note | `panel`, `dl` | Searchable, 42 files, plain text. |
 | 8 | Closing | `section-sm`, `btn-row` | "Listen to episode 42". |
@@ -305,7 +305,7 @@ promises real audio — label it a preview of the player.
 ## 5. `sprout-savings.html` — kids' savings app for families
 
 **Job:** explain a pocket-money app to parents while looking friendly to a nine-year-old.
-**Palette anchor:** `chunky-card--mint` hero, `sticker--yellow` on "No ads. Ever." **Script:** a
+**Palette anchor:** `mc-card--mint` hero, `mc-chip--yuzu` on "No ads. Ever." **Script:** a
 goal slider that updates a savings total and weeks remaining.
 
 **Copy that must appear**
@@ -322,9 +322,9 @@ goal slider that updates a savings total and weeks remaining.
 
 | # | Section | Classes | Notes |
 |---|---|---|---|
-| 1 | Hero | `hero-pop`, `chunky-card chunky-card--mint`, `blob-field` | H1, sub, primary "Set up a family". |
+| 1 | Hero | `mc-hero`, `mc-card mc-card--mint`, `mc-aura` | H1, sub, primary "Set up a family". |
 | 2 | Goal machine | `panel`, `grid grid-2`, `progress`, `field`, `input[type=range]` | Slider for weekly amount, live text output. |
-| 3 | Jars | `grid grid-3`, `chunky-card--yellow/sky/pink` | Save, Spend, Share with amounts. |
+| 3 | Jars | `grid grid-3`, `mc-card--yuzu/sky/pink` | Save, Spend, Share with amounts. |
 | 4 | Parents' corner | `stats`, `fact` | No ads, no chat, 5 children, `$19` a year. |
 | 5 | How a week goes | `steps` | Top-up Monday, cash-out Friday, statement Sunday. |
 | 6 | Safety | `panel`, `alert`, `check` | What is and is not collected. |
@@ -357,8 +357,8 @@ unlabelled range input (use `<label for="weekly">`).
 
 ## 6. `supperclub-recipes.html` — recipe club
 
-**Job:** get a visitor to join a fortnightly recipe club. **Palette anchor:** `chunky-card--blush`
-hero, `sticker--mint` on "November box". **Script:** ingredient checklist that updates a "you
+**Job:** get a visitor to join a fortnightly recipe club. **Palette anchor:** `mc-card--blush`
+hero, `mc-chip--mint` on "November box". **Script:** ingredient checklist that updates a "you
 already have" counter and toggles a shopping-list note.
 
 **Copy that must appear**
@@ -374,10 +374,10 @@ already have" counter and toggles a shopping-list note.
 
 | # | Section | Classes | Notes |
 |---|---|---|---|
-| 1 | Hero | `hero-pop`, `chunky-card chunky-card--blush`, `berry-underline` | H1, sub, "See what's in the box". |
+| 1 | Hero | `mc-hero`, `mc-card mc-card--blush`, `mc-mark` | H1, sub, "See what's in the box". |
 | 2 | Ingredient checklist | `panel`, `grid grid-2`, `check`, `btn` | Twelve checkbox items, counter, note. |
 | 3 | Recipe cards | `grid grid-3`, `card`, `facts` | Time, serves, difficulty. |
-| 4 | What arrives | `dl`, `chunky-card--sky` | Card, jar, note, sticker sheet. |
+| 4 | What arrives | `dl`, `mc-card--sky` | Card, jar, note, mc-chip sheet. |
 | 5 | Plans | `plan`, `pricing` | One-off box, monthly, gift box. |
 | 6 | Members | `stats` | 1,900 kitchens, 18 boxes, 40 min, 4 servings. |
 | 7 | Quote | `quote` | A member on the apple cake. |
@@ -408,7 +408,7 @@ home" without a visible starting value — begin the text at "0 of 12 already at
 ## 7. `emberroom-community.html` — community noticeboard
 
 **Job:** show a warm neighbourhood club with rooms, events and a weekly letter. **Palette anchor:**
-`chunky-card--sky` hero, `sticker--pink` on "Members only". **Script:** a room filter plus an RSVP
+`mc-card--sky` hero, `mc-chip--blush` on "Members only". **Script:** a room filter plus an RSVP
 toggle that updates a "going" count.
 
 **Copy that must appear**
@@ -424,14 +424,14 @@ toggle that updates a "going" count.
 
 | # | Section | Classes | Notes |
 |---|---|---|---|
-| 1 | Hero | `hero-pop`, `chunky-card chunky-card--sky`, `pop-in` | H1, sub, "Join the letter". |
-| 2 | Rooms | `tabs`, `grid grid-3`, `mc-pill-tab` | Filter pills for room types. |
+| 1 | Hero | `mc-hero`, `mc-card mc-card--sky`, `pop-in` | H1, sub, "Join the letter". |
+| 2 | Rooms | `tabs`, `grid grid-3`, `mc-tab` | Filter pills for room types. |
 | 3 | Events | `table-wrap`, `table`, `status`, `btn--sm` | Three rows with RSVP buttons. |
 | 4 | Numbers | `stats`, `fact` | Four figures. |
 | 5 | Rules | `panel`, `check` | Four community rules. |
 | 6 | Quote | `quote` | A member after a coat exchange. |
 | 7 | Letter signup | `field`, `input`, `btn--primary` | Email only, no account needed. |
-| 8 | Closing | `section-sm`, `chunky-card--mint` | "Thursday letter, 7am." |
+| 8 | Closing | `section-sm`, `mc-card--mint` | "Thursday letter, 7am." |
 
 **Script behaviour**
 
@@ -459,7 +459,7 @@ toggle that updates a "going" count.
 ## 8. `mend-repaircafe.html` — repair café booking
 
 **Job:** book a slot at a repair café and set expectations about what can be fixed.
-**Palette anchor:** `chunky-card--yellow` hero, `sticker--mint` on "Free, parts at cost". **Script:**
+**Palette anchor:** `mc-card--yuzu` hero, `mc-chip--mint` on "Free, parts at cost". **Script:**
 a three-step booking form that validates and shows a summary line.
 
 **Copy that must appear**
@@ -475,11 +475,11 @@ a three-step booking form that validates and shows a summary line.
 
 | # | Section | Classes | Notes |
 |---|---|---|---|
-| 1 | Hero | `hero-pop`, `chunky-card chunky-card--yellow`, `wiggle` | H1, sub, "Book a bench". |
+| 1 | Hero | `mc-hero`, `mc-card mc-card--yuzu`, `micro-lift` | H1, sub, "Book a bench". |
 | 2 | Can we fix it | `grid grid-2`, `card`, `dot`, `alert` | Yes list and no list. |
 | 3 | Booking steps | `steps`, `field`, `select`, `input`, `btn--primary` | Item, slot, contact. |
 | 4 | Summary | `panel`, `dl`, `badge` | Live summary of the three choices. |
-| 5 | Volunteers | `grid grid-4`, `sticker--sky` | Four names and specialities. |
+| 5 | Volunteers | `grid grid-4`, `mc-chip--sky` | Four names and specialities. |
 | 6 | Numbers | `stats` | Four figures above. |
 | 7 | What to bring | `panel`, `check` | Item, lead, a note about the fault. |
 | 8 | Closing | `section-sm`, `btn-row` | "See the next date". |
@@ -512,7 +512,7 @@ a summary that echoes the user's text into `innerHTML` — use `textContent`.
 ## 9. `rota-cafe-shifts.html` — café shift rota tool
 
 **Job:** show a small café's weekly rota and let a barista claim an open shift. **Palette anchor:**
-`chunky-card--mint` hero, `sticker--yellow` on the payroll note. **Script:** a claim button that
+`mc-card--mint` hero, `mc-chip--yuzu` on the payroll note. **Script:** a claim button that
 toggles a row's status and decrements an open-shifts counter.
 
 **Copy that must appear**
@@ -529,7 +529,7 @@ toggles a row's status and decrements an open-shifts counter.
 
 | # | Section | Classes | Notes |
 |---|---|---|---|
-| 1 | Hero | `hero-pop`, `chunky-card chunky-card--mint`, `pop-in` | H1, sub, "Try the rota". |
+| 1 | Hero | `mc-hero`, `mc-card mc-card--mint`, `pop-in` | H1, sub, "Try the rota". |
 | 2 | Rota table | `table-wrap`, `table`, `status`, `btn--sm` | Ten rows, Mon–Fri am/pm; open rows have a Claim button. |
 | 3 | Counters | `stats`, `fact` | Five open, 30.5 hours, 2 swaps. |
 | 4 | How swaps work | `steps` | Offer, manager approve, rota updates. |
@@ -565,7 +565,7 @@ counter shown through an icon only — keep the word "open" in the label.
 ## 10. `tidepool-journal.html` — nature journal
 
 **Job:** get a visitor to start a shore journal with a monthly prompt and a pocket guide.
-**Palette anchor:** `chunky-card--sky` hero, `sticker--mint` on "Low tide week". **Script:** a
+**Palette anchor:** `mc-card--sky` hero, `mc-chip--mint` on "Low tide week". **Script:** a
 pocket-guide list filtered by typing in a search field, with a live result count.
 
 **Copy that must appear**
@@ -581,10 +581,10 @@ pocket-guide list filtered by typing in a search field, with a live result count
 
 | # | Section | Classes | Notes |
 |---|---|---|---|
-| 1 | Hero | `hero-pop`, `chunky-card chunky-card--sky`, `blob-field` | H1, sub, "Peek at the guide". |
+| 1 | Hero | `mc-hero`, `mc-card mc-card--sky`, `mc-aura` | H1, sub, "Peek at the guide". |
 | 2 | Pocket guide | `panel`, `search`, `input`, `grid grid-3`, `badge` | Twelve creatures, each with a one-line tip. |
-| 3 | Prompts | `grid grid-3`, `card`, `chunky-hover`, `sticker--yellow` | Three monthly prompts. |
-| 4 | What posts | `dl`, `chunky-card--mint` | Journal, guide, pencil, tide table. |
+| 3 | Prompts | `grid grid-3`, `card`, `mc-lift`, `mc-chip--yuzu` | Three monthly prompts. |
+| 4 | What posts | `dl`, `mc-card--mint` | Journal, guide, pencil, tide table. |
 | 5 | Numbers | `stats`, `fact` | Four figures above. |
 | 6 | Quote | `quote` | A walker on the December crab prompt. |
 | 7 | Plans | `pricing`, `plan` | Quarterly `$16`, yearly `$52`. |
@@ -637,16 +637,16 @@ for page in examples/extra/*.html; do node scripts/validate.mjs "$page"; done
 
 | Product | Slug | Main colour card | Primary CTA | Key number in copy |
 |---|---|---|---|---|
-| Pawline | `pawline-adopt.html` | `chunky-card--sky` | Get my match | 214 rehomed |
-| LingoLeap | `lingoleap-play.html` | `chunky-card--yellow` | Play the demo round | 10 cards |
-| Loom & Kiln | `loom-kiln-market.html` | `chunky-card--blush` | Browse this week's drop | 11 studios |
-| Tallow | `tallow-podcast.html` | `chunky-card--pink` | Listen to episode 42 | 42 episodes |
-| Sprout | `sprout-savings.html` | `chunky-card--mint` | Set up a family | `$72` of `$180` |
-| Supper Club | `supperclub-recipes.html` | `chunky-card--blush` | Get the November box | 12 ingredients |
-| Ember Room | `emberroom-community.html` | `chunky-card--sky` | Join the letter | 612 members |
-| Mend | `mend-repaircafe.html` | `chunky-card--yellow` | Book a bench | 74 repairs |
-| Rota | `rota-cafe-shifts.html` | `chunky-card--mint` | Try the rota | 5 open shifts |
-| Tidepool | `tidepool-journal.html` | `chunky-card--sky` | Peek at the guide | 12 creatures |
+| Pawline | `pawline-adopt.html` | `mc-card--sky` | Get my match | 214 rehomed |
+| LingoLeap | `lingoleap-play.html` | `mc-card--yuzu` | Play the demo round | 10 cards |
+| Loom & Kiln | `loom-kiln-market.html` | `mc-card--blush` | Browse this week's drop | 11 studios |
+| Tallow | `tallow-podcast.html` | `mc-card--blush` | Listen to episode 42 | 42 episodes |
+| Sprout | `sprout-savings.html` | `mc-card--mint` | Set up a family | `$72` of `$180` |
+| Supper Club | `supperclub-recipes.html` | `mc-card--blush` | Get the November box | 12 ingredients |
+| Ember Room | `emberroom-community.html` | `mc-card--sky` | Join the letter | 612 members |
+| Mend | `mend-repaircafe.html` | `mc-card--yuzu` | Book a bench | 74 repairs |
+| Rota | `rota-cafe-shifts.html` | `mc-card--mint` | Try the rota | 5 open shifts |
+| Tidepool | `tidepool-journal.html` | `mc-card--sky` | Peek at the guide | 12 creatures |
 
 ## Shared script hygiene
 

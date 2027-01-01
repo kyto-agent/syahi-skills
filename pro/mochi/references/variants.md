@@ -2,7 +2,7 @@
 
 Twenty-five variants of mochi components that are not separate components: states, layouts and small additions built from the same tokens. Use these when the basic component is right but the context asks for a different shape.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 Each variant is plain HTML that relies on `components.css`. Where a layout style is needed it is written inline with token variables; promote it to a class if it repeats three times.
 

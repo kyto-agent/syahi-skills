@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion · lexo</title>
+<meta name="description" content="Motion patterns for lexo">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="nav__inner container"><a class="nav__brand" href="patterns.html">raseed<b>.</b></a><nav class="nav__links" aria-label="Reference pages"><a href="patterns.html">Patterns</a><a href="colour.html">Colour</a><a href="specimens.html">Specimens</a><a href="../examples/landing.html">Examples</a></nav></div></header>
+<main id="main">
+<section class="container section-sm">
+  <p class="t-label">Reference · lexo</p>
+  <h1 class="t-h1" style="margin-top:8px">motion</h1>
+  <p class="t-lede" style="margin-top:10px;max-width:60ch">Ten motion patterns with their code. State changes run in 160ms, entering elements in 320ms, and everything turns off under reduced motion.</p>
+  <div class="btn-row" style="margin-top:16px"><span class="badge">state 160ms</span><span class="badge">enter 320ms</span><span class="badge">press 90ms</span><span class="badge">cubic-bezier(.22,1,.36,1)</span></div>
+</section>
+<section class="container" style="padding-bottom:56px"><div class="grid grid-2"><article class="card">
+      <p class="t-label">01</p>
+      <h2 class="t-h3" style="margin-top:8px">State change</h2>
+      <p class="t-sm t-muted" style="margin-top:6px">Colour and border transitions on hover, focus and press.</p>
+      <div style="margin:16px 0"><button class="btn btn--primary" type="button">Hover me</button></div>
+      <pre class="code"><code>transition: background 160ms ease-out, border-color 160ms ease-out;</code></pre>
+    </article><article class="card">
+      <p class="t-label">02</p>
+      <h2 class="t-h3" style="margin-top:8px">Press feedback</h2>
+      <p class="t-sm t-muted" style="margin-top:6px">A 1px downward translate or 0.99 scale on :active.</p>
+      <div style="margin:16px 0"><button class="btn btn--secondary" type="button">Press me</button></div>
+      <pre class="code"><code>transform: translateY(1px);</code></pre>
+    </article><article class="card">
+      <p class="t-label">03</p>
+      <h2 class="t-h3" style="margin-top:8px">Enter fade</h2>
+      <p class="t-sm t-muted" style="margin-top:6px">Opacity 0 to 1 for toasts and menus.</p>
+      <div style="margin:16px 0"><div class="alert alert--ok"><p class="alert__title">Enter</p><p>New elements fade in, never slide in from off-screen.</p></div></div>
+      <pre class="code"><code>animation: fade-in 320ms cubic-bezier(.22,1,.36,1);</code></pre>
+    </article><article class="card">
+      <p class="t-label">04</p>
+      <h2 class="t-h3" style="margin-top:8px">Dialog scale</h2>
+      <p class="t-sm t-muted" style="margin-top:6px">Scale 0.98 to 1 with fade when a dialog opens.</p>
+      <div style="margin:16px 0"><div class="panel"><p class="t-sm t-muted">Dialogs scale up 2% while fading in.</p></div></div>
+      <pre class="code"><code>animation: dialog-in 320ms cubic-bezier(.22,1,.36,1);</code></pre>
+    </article><article class="card">
+      <p class="t-label">05</p>
+      <h2 class="t-h3" style="margin-top:8px">Card lift</h2>
+      <p class="t-sm t-muted" style="margin-top:6px">At most 2px upward on hover, shadow stays from tokens.</p>
+      <div style="margin:16px 0"><article class="card" style="transition:transform 150ms ease"><p class="t-sm">Lift on hover, 2px maximum.</p></article></div>
+      <pre class="code"><code>transform: translateY(-2px);</code></pre>
+    </article><article class="card">
+      <p class="t-label">06</p>
+      <h2 class="t-h3" style="margin-top:8px">Skeleton shimmer</h2>
+      <p class="t-sm t-muted" style="margin-top:6px">A slow gradient sweep while loading; static under reduced motion.</p>
+      <div style="margin:16px 0"><div class="skeleton skeleton--text"></div><div class="skeleton skeleton--text skeleton--w-75" style="margin-top:8px"></div></div>
+      <pre class="code"><code>animation: shimmer 1.4s linear infinite;</code></pre>
+    </article><article class="card">
+      <p class="t-label">07</p>
+      <h2 class="t-h3" style="margin-top:8px">Progress fill</h2>
+      <p class="t-sm t-muted" style="margin-top:6px">Width changes animate once on mount; never bounce.</p>
+      <div style="margin:16px 0"><div class="progress"><div class="progress__bar" style="width:64%"></div></div></div>
+      <pre class="code"><code>transition: width 240ms ease-out;</code></pre>
+    </article><article class="card">
+      <p class="t-label">08</p>
+      <h2 class="t-h3" style="margin-top:8px">Toast slide</h2>
+      <p class="t-sm t-muted" style="margin-top:6px">Toast enters from the bottom edge by 8px plus fade.</p>
+      <div style="margin:16px 0"><div class="toast" role="status"><div class="toast__body"><p class="toast__title">Toast</p><p>Slides up 8px and fades.</p></div></div></div>
+      <pre class="code"><code>animation: toast-in 320ms cubic-bezier(.22,1,.36,1);</code></pre>
+    </article><article class="card">
+      <p class="t-label">09</p>
+      <h2 class="t-h3" style="margin-top:8px">Arrow nudge</h2>
+      <p class="t-sm t-muted" style="margin-top:6px">Link arrows move 2px right on hover.</p>
+      <div style="margin:16px 0"><a class="link-arrow" href="#main">Read the notes <span aria-hidden="true">→</span></a></div>
+      <pre class="code"><code>gap increases by 2px; transform translateX(2px);</code></pre>
+    </article><article class="card">
+      <p class="t-label">010</p>
+      <h2 class="t-h3" style="margin-top:8px">Reduced motion off-switch</h2>
+      <p class="t-sm t-muted" style="margin-top:6px">All of the above become instant.</p>
+      <div style="margin:16px 0"><p class="t-sm t-muted">Emulate prefers-reduced-motion: reduce and reload this page. Nothing moves.</p></div>
+      <pre class="code"><code>@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }</code></pre>
+    </article></div></section>
+
+</main>
+<footer class="footer"><div class="container"><div class="footer__legal"><span>lexo · syahi skills reference</span><span>Every value comes from tokens.css</span></div></div></footer>
+</body>
+</html>

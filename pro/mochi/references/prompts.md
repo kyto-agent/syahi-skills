@@ -2,7 +2,7 @@
 
 Ready prompts to hand an AI coding agent so it builds in the mochi style. Each prompt names the files to read first, the layout to produce and what to check before it stops.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 How to use: attach the skill folder or paste the prompt after the files are available to the agent. Replace the bracketed brief with your product. Keep the verify line every time; that is what stops a page drifting off-style.
 

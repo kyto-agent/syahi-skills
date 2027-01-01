@@ -15,7 +15,7 @@ A component without all eight states is unfinished. This file is the contract fo
 | error | danger border and text with an icon and message | aria-invalid, aria-describedby, role=alert for summary |
 | success | ok text with dot or check plus word; optional toast | live region polite, no success only in colour |
 
-mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button.
+mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button.
 
 ## 2. Per component
 

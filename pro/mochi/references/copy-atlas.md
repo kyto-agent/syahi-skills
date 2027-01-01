@@ -390,7 +390,7 @@ Say what happened, with the number, and what happens next. No exclamation marks.
 | dog | a greyhound lying on a blue blanket, looking at the camera |
 | chart | bar chart: 42 invoices in January rising to 58 in November, then 51 in December |
 | avatar in a list | (empty — the name is beside it) |
-| blobs | (empty — `aria-hidden` on the field) |
+| auras | (empty — `aria-hidden` on the field) |
 | logo in a link | (empty — `aria-label="raseed home"` on the link) |
 | screenshot in a hero | dashboard showing $18,420 collected and two overdue invoices |
 | step illustration | three jars labelled save, spend and give |

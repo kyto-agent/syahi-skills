@@ -2,7 +2,7 @@
 
 Twenty-four section patterns for putting pages together in mochi. Each snippet is complete HTML that works inside `examples/` paths; the live versions are in `examples/` and `references/patterns.html`.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 How to combine: a landing page uses Announcement bar, Nav, Hero with badge, Proof band, feature grid, Steps band, Invoice table, Pricing summary, FAQ, Closing band and Footer. A product page uses Nav, page header (h1 + lede), two or three patterns from this file, Closing band and Footer. Never stack two primary actions on one screen.
 

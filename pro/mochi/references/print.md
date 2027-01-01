@@ -2,7 +2,7 @@
 
 Printing behaviour for mochi pages, chiefly invoices. The goal is a clean sheet of A4 that a client can file: no navigation, no buttons, no shadows, legible numbers.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## Rules
 

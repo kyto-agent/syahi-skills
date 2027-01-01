@@ -2,15 +2,15 @@
 
 The longer argument behind mochi: why the style makes the choices it does, where those choices came from, and how to extend it without breaking its character. Read this once when you adopt the skill; use the rulebook for daily work.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## 1. The idea in one page
 
-Colour and bounce on a warm cream page, still a real product site.
+Soft, warm and alive on a cream page, still a real product site.
 
 That sentence is the whole brief. Everything in this handbook exists to protect it: the palette has one accent so the action never competes with itself; the type has a display face for claims and a reading face for evidence; the layout has one column rhythm so density cannot creep; the components have a single primary state so every screen answers what to do next.
 
-Use this skill when a brief matches colour and bounce on a warm cream page, and especially when the alternative is a default template. The result should feel authored, not decorated: a reader should be able to describe the style in a sentence without looking at the logo.
+Use this skill when a brief matches soft, and especially when the alternative is a default template. The result should feel authored, not decorated: a reader should be able to describe the style in a sentence without looking at the logo.
 
 ## 2. Colour as a budget
 
@@ -56,7 +56,7 @@ When the library lacks what you need, extend the library: add the variant to `co
 
 Animation earns its place when it shows where a thing came from or where it went. A dialog scales in from the button that opened it; a toast rises from the edge that holds notifications; a row's status changes in place rather than flashing a new card.
 
-The timing tokens are short on purpose: 200ms for a state change and 520ms for something entering. Anything longer delays the person using the page.
+The timing tokens are short on purpose: 200ms for a state change and 420ms for something entering. Anything longer delays the person using the page.
 
 Reduced motion is not a courtesy; it is a requirement. Wrap every keyframe and transition, test with the setting on, and make sure a paused animation leaves the content visible and usable.
 

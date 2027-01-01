@@ -1,15 +1,15 @@
 # mochi · syahi-skills
 
-pro style skill. colour and bounce on a warm cream page, still a real product site.
+pro style skill. soft, warm and alive on a cream page, still a real product site.
 
 | | |
 |---|---|
 | tier | pro |
 | prefix | `mc-*` |
-| use for | consumer apps, creative tools, communities, playful brands, friendly SaaS and product sites |
+| use for | consumer apps, creative tools, communities, wellness and food brands, friendly SaaS and product sites |
 | faces | "Bricolage Grotesque" (display), "DM Sans" (body) |
-| ground | `--mc-cream` → `#fff9f2` |
-| accent | `--mc-berry` → `#c41f45` |
+| ground | `--mc-cream` → `#fffbf5` |
+| accent | `--mc-berry` → `#c21a3d` |
 | version | 4.0.0 |
 
 ## start here

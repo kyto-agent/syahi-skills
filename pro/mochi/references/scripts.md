@@ -2,7 +2,7 @@
 
 Vanilla JavaScript patterns for the interactive parts of mochi. No framework, no build step, under 30 lines each. Every script respects reduced motion by relying on CSS for animation.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 Rules for all scripts in this skill:
 

@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pattern library · pebble</title>
+<meta name="description" content="Live pattern library for the pebble style">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="components.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav"><div class="nav__inner container"><a class="nav__brand" href="patterns.html">raseed<b>.</b></a><nav class="nav__links" aria-label="Reference pages"><a href="patterns.html" aria-current="page">Patterns</a><a href="colour.html">Colour</a><a href="specimens.html">Specimens</a><a href="../examples/landing.html">Examples</a></nav></div></header>
+<main id="main">
+<section class="container section-sm">
+  <p class="t-label">Reference · pebble</p>
+  <h1 class="t-h1" style="margin-top:8px">pattern library</h1>
+  <p class="t-lede" style="margin-top:10px;max-width:60ch">Every shared component and the pebble signature parts, rendered live with the markup beside each one. Copy the snippet, keep the classes, change the words.</p>
+</section>
+<section class="container pattern-list" style="padding-bottom:56px">
+<section class="pattern" aria-labelledby="p-buttons">
+  <div class="pattern__head">
+    <h2 id="p-buttons" class="t-h3">Buttons</h2>
+    <p class="t-sm t-muted">Primary, secondary, quiet, danger, link and sizes. One primary per view.</p>
+  </div>
+  <div class="pattern__demo"><div class="btn-row"><button class="btn btn--primary" type="button">Primary action</button><button class="btn btn--secondary" type="button">Secondary</button><button class="btn btn--quiet" type="button">Quiet</button><button class="btn btn--danger" type="button">Delete</button><button class="btn btn--link" type="button">Text link</button></div>
+<div class="btn-row"><button class="btn btn--primary btn--sm" type="button">Small</button><button class="btn btn--primary btn--lg" type="button">Large</button><button class="btn btn--primary" type="button" disabled>Disabled</button><button class="btn btn--secondary btn--icon" type="button" aria-label="Add client"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;button class="btn btn--primary" type="button"&gt;Primary action&lt;/button&gt;
+&lt;button class="btn btn--secondary" type="button"&gt;Secondary&lt;/button&gt;
+&lt;button class="btn btn--quiet" type="button"&gt;Quiet&lt;/button&gt;
+&lt;button class="btn btn--danger" type="button"&gt;Delete&lt;/button&gt;
+&lt;button class="btn btn--primary btn--sm" type="button"&gt;Small&lt;/button&gt;
+&lt;button class="btn btn--primary" type="button" disabled&gt;Disabled&lt;/button&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-button-groups">
+  <div class="pattern__head">
+    <h2 id="p-button-groups" class="t-h3">Button groups</h2>
+    <p class="t-sm t-muted">Rows and trailing groups for forms and dialogs.</p>
+  </div>
+  <div class="pattern__demo"><div class="btn-group"><button class="btn btn--secondary" type="button">Discard</button><button class="btn btn--primary" type="button">Save schedule</button></div>
+<div class="btn-group btn-group--end"><button class="btn btn--secondary btn--sm" type="button">Cancel</button><button class="btn btn--primary btn--sm" type="button">Continue</button></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="btn-group"&gt;
+  &lt;button class="btn btn--secondary" type="button"&gt;Discard&lt;/button&gt;
+  &lt;button class="btn btn--primary" type="button"&gt;Save schedule&lt;/button&gt;
+&lt;/div&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-text-input-with-hint">
+  <div class="pattern__head">
+    <h2 id="p-text-input-with-hint" class="t-h3">Text input with hint</h2>
+    <p class="t-sm t-muted">Label above, hint below, example as placeholder only.</p>
+  </div>
+  <div class="pattern__demo"><div class="field"><label class="field__label" for="d1">Client name</label><input class="input" id="d1" type="text" placeholder="Northline Coffee"><p class="field__hint">Shown on the invoice and in reminders.</p></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="field"&gt;
+  &lt;label class="field__label" for="client"&gt;Client name&lt;/label&gt;
+  &lt;input class="input" id="client" type="text" placeholder="Northline Coffee"&gt;
+  &lt;p class="field__hint"&gt;Shown on the invoice and in reminders.&lt;/p&gt;
+&lt;/div&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-input-with-error">
+  <div class="pattern__head">
+    <h2 id="p-input-with-error" class="t-h3">Input with error</h2>
+    <p class="t-sm t-muted">Invalid state with the message wired to the field by aria-describedby.</p>
+  </div>
+  <div class="pattern__demo"><div class="field"><label class="field__label" for="d2">Billing email</label><input class="input is-invalid" id="d2" type="email" value="billing@" aria-describedby="d2e"><p class="field__error" id="d2e">Enter a full email address, like billing@northline.coffee.</p></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="field"&gt;
+  &lt;label class="field__label" for="billing"&gt;Billing email&lt;/label&gt;
+  &lt;input class="input is-invalid" id="billing" type="email" value="billing@" aria-describedby="billing-error"&gt;
+  &lt;p class="field__error" id="billing-error"&gt;Enter a full email address.&lt;/p&gt;
+&lt;/div&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-select-and-amount-affix">
+  <div class="pattern__head">
+    <h2 id="p-select-and-amount-affix" class="t-h3">Select and amount affix</h2>
+    <p class="t-sm t-muted">Native select and a currency affix on the amount field.</p>
+  </div>
+  <div class="pattern__demo"><div class="field-row"><div class="field"><label class="field__label" for="d3">Amount</label><div class="input-affix"><span>$</span><input class="input" id="d3" type="text" inputmode="decimal" value="1,250.00"></div></div><div class="field"><label class="field__label" for="d4">Currency</label><select class="select" id="d4"><option>USD</option><option>EUR</option><option>GBP</option><option>INR</option></select></div></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="field-row"&gt;
+  &lt;div class="field"&gt;&lt;label class="field__label" for="amount"&gt;Amount&lt;/label&gt;
+    &lt;div class="input-affix"&gt;&lt;span&gt;$&lt;/span&gt;&lt;input class="input" id="amount" type="text" inputmode="decimal" value="1,250.00"&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="field"&gt;&lt;label class="field__label" for="currency"&gt;Currency&lt;/label&gt;
+    &lt;select class="select" id="currency"&gt;&lt;option&gt;USD&lt;/option&gt;&lt;option&gt;EUR&lt;/option&gt;&lt;/select&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-checkbox-radio-and-switch">
+  <div class="pattern__head">
+    <h2 id="p-checkbox-radio-and-switch" class="t-h3">Checkbox, radio and switch</h2>
+    <p class="t-sm t-muted">The whole label is the hit area; native controls do the work.</p>
+  </div>
+  <div class="pattern__demo"><div class="stack-sm"><label class="check"><input type="checkbox" checked> <span class="check__text">Stop reminders when payment lands</span></label><fieldset class="radio-group" style="border:0;padding:0;margin:0"><legend class="field__label">Reminder tone</legend><label class="check"><input type="radio" name="tone" checked> <span class="check__text">Gentle</span></label><label class="check"><input type="radio" name="tone"> <span class="check__text">Firm</span></label></fieldset><label class="switch"><span class="switch__track"><input type="checkbox" checked></span> <span class="check__text">Send reminders automatically</span></label></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;label class="check"&gt;&lt;input type="checkbox" checked&gt; &lt;span class="check__text"&gt;Stop reminders when payment lands&lt;/span&gt;&lt;/label&gt;
+&lt;fieldset class="radio-group"&gt;
+  &lt;legend class="field__label"&gt;Reminder tone&lt;/legend&gt;
+  &lt;label class="check"&gt;&lt;input type="radio" name="tone" checked&gt; &lt;span class="check__text"&gt;Gentle&lt;/span&gt;&lt;/label&gt;
+  &lt;label class="check"&gt;&lt;input type="radio" name="tone"&gt; &lt;span class="check__text"&gt;Firm&lt;/span&gt;&lt;/label&gt;
+&lt;/fieldset&gt;
+&lt;label class="switch"&gt;&lt;span class="switch__track"&gt;&lt;input type="checkbox" checked&gt;&lt;/span&gt; &lt;span class="check__text"&gt;Send reminders automatically&lt;/span&gt;&lt;/label&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-search">
+  <div class="pattern__head">
+    <h2 id="p-search" class="t-h3">Search</h2>
+    <p class="t-sm t-muted">Search above a table with a hidden label.</p>
+  </div>
+  <div class="pattern__demo"><label class="sr-only" for="p-search">Search invoices</label><input class="input" id="p-search" type="search" placeholder="Search client or number"></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;label class="search"&gt;
+  &lt;span class="sr-only"&gt;Search invoices&lt;/span&gt;
+  &lt;input class="input" type="search" placeholder="Search client or number"&gt;
+&lt;/label&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-badges-and-dots">
+  <div class="pattern__head">
+    <h2 id="p-badges-and-dots" class="t-h3">Badges and dots</h2>
+    <p class="t-sm t-muted">Non-interactive labels and status dots that always carry a word.</p>
+  </div>
+  <div class="pattern__demo"><div class="btn-row"><span class="badge">Draft</span><span class="badge badge--accent">Pro</span><span class="badge badge--ok">Paid</span><span class="badge badge--warn">Overdue</span><span class="badge badge--danger">Failed</span></div><div class="btn-row"><span class="status status--ok"><i class="dot dot--ok"></i>Paid 2 days early</span><span class="status status--warn"><i class="dot dot--warn"></i>Reminder 2 of 3</span><span class="status status--danger"><i class="dot dot--danger"></i>Bounced</span><span class="status"><i class="dot"></i>Draft</span></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;span class="badge badge--accent"&gt;Pro&lt;/span&gt;
+&lt;span class="status status--ok"&gt;&lt;i class="dot dot--ok"&gt;&lt;/i&gt;Paid 2 days early&lt;/span&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-avatars">
+  <div class="pattern__head">
+    <h2 id="p-avatars" class="t-h3">Avatars</h2>
+    <p class="t-sm t-muted">Initials only, three sizes and an overlapping group.</p>
+  </div>
+  <div class="pattern__demo"><div class="avatar-group"><span class="avatar avatar--lg">PF</span><span class="avatar">SO</span><span class="avatar avatar--sm">NC</span><span class="avatar">+2</span></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="avatar-group"&gt;
+  &lt;span class="avatar avatar--lg"&gt;PF&lt;/span&gt;
+  &lt;span class="avatar"&gt;SO&lt;/span&gt;
+  &lt;span class="avatar avatar--sm"&gt;NC&lt;/span&gt;
+  &lt;span class="avatar"&gt;+2&lt;/span&gt;
+&lt;/div&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-cards">
+  <div class="pattern__head">
+    <h2 id="p-cards" class="t-h3">Cards</h2>
+    <p class="t-sm t-muted">Default, quiet, and flush for tables.</p>
+  </div>
+  <div class="pattern__demo"><div class="grid grid-3"><article class="card"><div class="card__head"><div><h3 class="card__title">March invoices</h3><p class="card__meta">5 invoices</p></div><span class="badge">Live</span></div><div class="card__body"><p class="t-sm t-muted">One invoice needs you today.</p></div></article><article class="card card--quiet"><h3 class="t-h3">Quiet card</h3><p class="t-sm t-muted" style="margin-top:6px">Secondary content.</p></article><article class="card card--pad-lg"><h3 class="t-h3">Padded card</h3><p class="t-sm t-muted" style="margin-top:6px">For sign-in and single-purpose panels.</p></article></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;article class="card"&gt;
+  &lt;div class="card__head"&gt;
+    &lt;div&gt;&lt;h3 class="card__title"&gt;March invoices&lt;/h3&gt;&lt;p class="card__meta"&gt;5 invoices&lt;/p&gt;&lt;/div&gt;
+    &lt;span class="badge"&gt;Live&lt;/span&gt;
+  &lt;/div&gt;
+  &lt;div class="card__body"&gt;&lt;p class="t-sm t-muted"&gt;One invoice needs you today.&lt;/p&gt;&lt;/div&gt;
+&lt;/article&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-invoice-table">
+  <div class="pattern__head">
+    <h2 id="p-invoice-table" class="t-h3">Invoice table</h2>
+    <p class="t-sm t-muted">Right aligned numbers, scoped headers, a working reminder button.</p>
+  </div>
+  <div class="pattern__demo"><div class="table-wrap"><table class="table"><thead><tr><th scope="col">Client</th><th scope="col">Status</th><th scope="col" class="num">Amount</th><th scope="col" class="num">Action</th></tr></thead><tbody><tr>
+            <td><strong>Studio Oak</strong><br><span class="t-xs t-muted mono">#0412</span></td>
+            <td><span class="status status--ok"><i class="dot dot--ok"></i>Paid 2 days early</span></td>
+            <td class="num">$4,800.00</td>
+            <td class="num"><span class="t-xs t-muted">Closed</span></td>
+          </tr>
+<tr data-reminder-row>
+            <td><strong>Northline Coffee</strong><br><span class="t-xs t-muted mono">#0411</span></td>
+            <td><span class="status status--warn" data-reminder-status><i class="dot dot--warn"></i>Overdue, reminder 2 of 3</span></td>
+            <td class="num">$1,250.00</td>
+            <td class="num"><button class="btn btn--primary btn--sm" type="button" data-reminder>Send reminder</button></td>
+          </tr>
+<tr>
+            <td><strong>Mara Feld</strong><br><span class="t-xs t-muted mono">#0410</span></td>
+            <td><span class="status"><i class="dot"></i>Due in 6 days</span></td>
+            <td class="num">$3,600.00</td>
+            <td class="num"><a class="link-arrow" href="invoice.html">View <span aria-hidden="true">→</span></a></td>
+          </tr>
+</tbody></table></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="table-wrap"&gt;
+  &lt;table class="table"&gt;
+    &lt;thead&gt;
+      &lt;tr&gt;&lt;th scope="col"&gt;Client&lt;/th&gt;&lt;th scope="col"&gt;Status&lt;/th&gt;&lt;th scope="col" class="num"&gt;Amount&lt;/th&gt;&lt;th scope="col" class="num"&gt;Action&lt;/th&gt;&lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+      &lt;tr&gt;
+        &lt;td&gt;&lt;strong&gt;Northline Coffee&lt;/strong&gt;&lt;/td&gt;
+        &lt;td&gt;&lt;span class="status status--warn" data-reminder-status&gt;&lt;i class="dot dot--warn"&gt;&lt;/i&gt;Overdue, reminder 2 of 3&lt;/span&gt;&lt;/td&gt;
+        &lt;td class="num"&gt;$1,250.00&lt;/td&gt;
+        &lt;td class="num"&gt;&lt;button class="btn btn--primary btn--sm" type="button" data-reminder&gt;Send reminder&lt;/button&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+&lt;/div&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-table-variants">
+  <div class="pattern__head">
+    <h2 id="p-table-variants" class="t-h3">Table variants</h2>
+    <p class="t-sm t-muted">Compact and ruled for dense lists.</p>
+  </div>
+  <div class="pattern__demo"><div class="grid grid-2"><div class="table-wrap"><table class="table table--compact"><thead><tr><th>Client</th><th class="num">Amount</th></tr></thead><tbody><tr><td>Studio Oak</td><td class="num">$4,800.00</td></tr><tr><td>Mara Feld</td><td class="num">$3,600.00</td></tr></tbody></table></div><div class="table-wrap"><table class="table table--ruled"><thead><tr><th>Client</th><th>Status</th></tr></thead><tbody><tr><td>Studio Oak</td><td>Paid</td></tr><tr><td>Northline</td><td>Overdue</td></tr></tbody></table></div></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;table class="table table--compact"&gt;...&lt;/table&gt;
+&lt;table class="table table--ruled"&gt;...&lt;/table&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-tabs">
+  <div class="pattern__head">
+    <h2 id="p-tabs" class="t-h3">Tabs</h2>
+    <p class="t-sm t-muted">Role-based tablist with one visible panel.</p>
+  </div>
+  <div class="pattern__demo"><div class="tabs" role="tablist" aria-label="Invoice status"><button class="tab" role="tab" id="pt1" aria-selected="true" aria-controls="pp1" type="button">Open</button><button class="tab" role="tab" id="pt2" aria-selected="false" aria-controls="pp2" type="button">Paid</button></div><div class="tabpanel" id="pp1" role="tabpanel" aria-labelledby="pt1"><p class="t-sm t-muted">Two invoices are open this month.</p></div><div class="tabpanel" id="pp2" role="tabpanel" aria-labelledby="pt2" hidden><p class="t-sm t-muted">$5,740.00 collected so far.</p></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="tabs" role="tablist" aria-label="Invoice status"&gt;
+  &lt;button class="tab" role="tab" id="t-open" aria-selected="true" aria-controls="p-open" type="button"&gt;Open&lt;/button&gt;
+  &lt;button class="tab" role="tab" id="t-paid" aria-selected="false" aria-controls="p-paid" type="button"&gt;Paid&lt;/button&gt;
+&lt;/div&gt;
+&lt;div class="tabpanel" id="p-open" role="tabpanel" aria-labelledby="t-open"&gt;...&lt;/div&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-accordion">
+  <div class="pattern__head">
+    <h2 id="p-accordion" class="t-h3">Accordion</h2>
+    <p class="t-sm t-muted">Native details and summary for questions.</p>
+  </div>
+  <div class="pattern__demo"><details class="acc" open><summary>How many reminders get sent?</summary><div class="acc__body"><p>Three at most, then the schedule stops.</p></div></details><details class="acc"><summary>Do emails come from my address?</summary><div class="acc__body"><p>Yes, from your own account, signed with your name.</p></div></details></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;details class="acc"&gt;
+  &lt;summary&gt;How many reminders get sent?&lt;/summary&gt;
+  &lt;div class="acc__body"&gt;&lt;p&gt;Three at most, then the schedule stops.&lt;/p&gt;&lt;/div&gt;
+&lt;/details&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-breadcrumbs-pager-steps">
+  <div class="pattern__head">
+    <h2 id="p-breadcrumbs-pager-steps" class="t-h3">Breadcrumbs, pager, steps</h2>
+    <p class="t-sm t-muted">Navigation helpers for detail pages and flows.</p>
+  </div>
+  <div class="pattern__demo"><nav class="crumbs" aria-label="Breadcrumb"><a href="../examples/dashboard.html">Dashboard</a><span aria-hidden="true">/</span><span aria-current="page">Invoice #0411</span></nav><ol class="steps" style="margin-top:14px"><li aria-current="step">Client</li><li>Amount</li><li>Reminders</li><li>Review</li></ol><nav class="pager" style="margin-top:14px"><span class="t-sm t-muted">1–25 of 104</span><div class="btn-row"><button class="btn btn--secondary btn--sm" type="button" disabled>Previous</button><button class="btn btn--secondary btn--sm" type="button">Next</button></div></nav></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;nav class="crumbs" aria-label="Breadcrumb"&gt;
+  &lt;a href="dashboard.html"&gt;Dashboard&lt;/a&gt;&lt;span aria-hidden="true"&gt;/&lt;/span&gt;&lt;span aria-current="page"&gt;Invoice #0411&lt;/span&gt;
+&lt;/nav&gt;
+&lt;ol class="steps"&gt;&lt;li aria-current="step"&gt;Client&lt;/li&gt;&lt;li&gt;Amount&lt;/li&gt;&lt;li&gt;Reminders&lt;/li&gt;&lt;li&gt;Review&lt;/li&gt;&lt;/ol&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-progress-and-spinner">
+  <div class="pattern__head">
+    <h2 id="p-progress-and-spinner" class="t-h3">Progress and spinner</h2>
+    <p class="t-sm t-muted">Bars always come with a text figure.</p>
+  </div>
+  <div class="pattern__demo"><div class="grid grid-2"><div><div class="progress" role="progressbar" aria-valuenow="64" aria-valuemin="0" aria-valuemax="100" aria-label="March invoices paid"><div class="progress__bar" style="width:64%"></div></div><p class="t-xs t-muted" style="margin-top:6px">64% of March invoices paid</p></div><div><div class="progress progress--ok"><div class="progress__bar" style="width:100%"></div></div><div class="progress progress--warn" style="margin-top:8px"><div class="progress__bar" style="width:35%"></div></div><div class="progress progress--danger" style="margin-top:8px"><div class="progress__bar" style="width:15%"></div></div></div></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="progress" role="progressbar" aria-valuenow="64" aria-valuemin="0" aria-valuemax="100" aria-label="March invoices paid"&gt;
+  &lt;div class="progress__bar" style="width:64%"&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;p class="t-xs t-muted"&gt;64% of March invoices paid&lt;/p&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-alerts">
+  <div class="pattern__head">
+    <h2 id="p-alerts" class="t-h3">Alerts</h2>
+    <p class="t-sm t-muted">In-flow messages for status, warning and failure.</p>
+  </div>
+  <div class="pattern__demo"><div class="stack-sm"><div class="alert alert--ok" role="status"><p class="alert__title">Payment recorded</p><p>Studio Oak paid $4,800.00 two days early. Reminders are cancelled.</p></div><div class="alert alert--warn"><p class="alert__title">Mailbox not connected</p><p>Reminders stay queued until you connect your sending address.</p></div><div class="alert alert--danger"><p class="alert__title">Could not send reminder</p><p>Northline Coffee’s server rejected the message. Check the address and try again.</p></div></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="alert alert--warn" role="status"&gt;
+  &lt;p class="alert__title"&gt;Mailbox not connected&lt;/p&gt;
+  &lt;p&gt;Reminders stay queued until you connect your sending address.&lt;/p&gt;
+&lt;/div&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-banner-and-toast">
+  <div class="pattern__head">
+    <h2 id="p-banner-and-toast" class="t-h3">Banner and toast</h2>
+    <p class="t-sm t-muted">A top strip for a temporary note; a toast confirms an action.</p>
+  </div>
+  <div class="pattern__demo"><div class="banner" style="border-radius:var(--radius-panel,8px)"><p><strong>March close</strong> · 5 invoices, $18,420 collected</p><a href="../examples/dashboard.html">Open ledger</a></div><div class="toast" role="status" style="margin-top:12px"><div class="toast__body"><p class="toast__title">Reminder queued</p><p>Northline Coffee gets it at 09:40. It stops if they pay first.</p></div><button class="toast__close" type="button" aria-label="Dismiss">×</button></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="toast" role="status"&gt;
+  &lt;div class="toast__body"&gt;
+    &lt;p class="toast__title"&gt;Reminder queued&lt;/p&gt;
+    &lt;p&gt;Northline Coffee gets it at 09:40.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;button class="toast__close" type="button" aria-label="Dismiss"&gt;×&lt;/button&gt;
+&lt;/div&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-dialog">
+  <div class="pattern__head">
+    <h2 id="p-dialog" class="t-h3">Dialog</h2>
+    <p class="t-sm t-muted">Native dialog for one decision, shown inline here.</p>
+  </div>
+  <div class="pattern__demo"><dialog class="dialog" open aria-labelledby="dlg-t" style="position:static;margin:0;max-width:34rem"><div class="dialog__head"><h2 class="dialog__title" id="dlg-t">Delete invoice?</h2></div><div class="dialog__body"><p>The reminder schedule is cancelled and the client can no longer pay this link.</p></div><div class="dialog__foot"><button class="btn btn--secondary" type="button">Keep invoice</button><button class="btn btn--danger" type="button">Delete</button></div></dialog></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;dialog class="dialog" id="confirm-delete" aria-labelledby="confirm-title"&gt;
+  &lt;div class="dialog__head"&gt;&lt;h2 class="dialog__title" id="confirm-title"&gt;Delete invoice?&lt;/h2&gt;&lt;/div&gt;
+  &lt;div class="dialog__body"&gt;&lt;p&gt;The reminder schedule is cancelled.&lt;/p&gt;&lt;/div&gt;
+  &lt;div class="dialog__foot"&gt;
+    &lt;button class="btn btn--secondary" type="button"&gt;Keep invoice&lt;/button&gt;
+    &lt;button class="btn btn--danger" type="button"&gt;Delete&lt;/button&gt;
+  &lt;/div&gt;
+&lt;/dialog&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-menu-and-tooltip">
+  <div class="pattern__head">
+    <h2 id="p-menu-and-tooltip" class="t-h3">Menu and tooltip</h2>
+    <p class="t-sm t-muted">Secondary actions in a menu; one-line clarification in a tip.</p>
+  </div>
+  <div class="pattern__demo"><div class="grid grid-2"><div class="menu__panel" role="menu" style="position:static"><button class="menu__item" role="menuitem" type="button">Edit client</button><button class="menu__item" role="menuitem" type="button">Duplicate invoice</button><hr class="menu__sep"><button class="menu__item menu__item--danger" role="menuitem" type="button">Delete</button></div><div><p class="tip" role="tooltip">Three reminders per invoice, then silence.</p><p style="margin-top:12px"><kbd class="kbd">⌘</kbd> <kbd class="kbd">K</kbd> opens search</p></div></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="menu__panel" role="menu"&gt;
+  &lt;button class="menu__item" role="menuitem" type="button"&gt;Edit client&lt;/button&gt;
+  &lt;hr class="menu__sep"&gt;
+  &lt;button class="menu__item menu__item--danger" role="menuitem" type="button"&gt;Delete&lt;/button&gt;
+&lt;/div&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-empty-and-loading">
+  <div class="pattern__head">
+    <h2 id="p-empty-and-loading" class="t-h3">Empty and loading</h2>
+    <p class="t-sm t-muted">One-action empty states and skeletons that mirror the layout.</p>
+  </div>
+  <div class="pattern__demo"><div class="grid grid-2"><div class="empty"><div class="empty__icon" aria-hidden="true">+</div><h3 class="t-h3">No invoices yet</h3><p class="t-sm t-muted">Create the first one and pick a reminder day.</p><button class="btn btn--primary btn--sm" type="button">New invoice</button></div><div class="card" role="status" aria-label="Loading invoices"><div class="skeleton skeleton--title"></div><div class="skeleton skeleton--text"></div><div class="skeleton skeleton--text skeleton--w-75"></div><div class="skeleton skeleton--block"></div></div></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;div class="empty"&gt;
+  &lt;div class="empty__icon" aria-hidden="true"&gt;+&lt;/div&gt;
+  &lt;h3 class="t-h3"&gt;No invoices yet&lt;/h3&gt;
+  &lt;p class="t-sm t-muted"&gt;Create the first one and pick a reminder day.&lt;/p&gt;
+  &lt;button class="btn btn--primary btn--sm" type="button"&gt;New invoice&lt;/button&gt;
+&lt;/div&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-pricing-plans">
+  <div class="pattern__head">
+    <h2 id="p-pricing-plans" class="t-h3">Pricing plans</h2>
+    <p class="t-sm t-muted">Three plans, one featured, aligned buttons.</p>
+  </div>
+  <div class="pattern__demo"><div class="pricing grid grid-3"><article class="plan"><div class="plan__name">Starter</div><div class="plan__price">$0<span>forever</span></div><ul class="plan__list"><li>3 active clients</li><li>Unlimited invoices</li><li>3 reminders per invoice</li></ul><a class="btn btn--secondary btn--block" href="../examples/signin.html">Start free</a></article><article class="plan plan--featured"><div class="plan__name">Pro</div><div class="plan__price">$12<span>per month</span></div><ul class="plan__list"><li>Unlimited clients</li><li>Custom reminder days</li><li>Late fee lines</li></ul><a class="btn btn--primary btn--block" href="../examples/signin.html">Choose Pro</a></article><article class="plan"><div class="plan__name">Studio</div><div class="plan__price">$29<span>per month</span></div><ul class="plan__list"><li>Everything in Pro</li><li>5 seats included</li><li>Shared reply inbox</li></ul><a class="btn btn--secondary btn--block" href="../examples/signin.html">Choose Studio</a></article></div></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;article class="plan plan--featured"&gt;
+  &lt;div class="plan__name"&gt;Pro&lt;/div&gt;
+  &lt;div class="plan__price"&gt;$12&lt;span&gt;per month&lt;/span&gt;&lt;/div&gt;
+  &lt;ul class="plan__list"&gt;&lt;li&gt;Unlimited clients&lt;/li&gt;&lt;li&gt;Custom reminder days&lt;/li&gt;&lt;li&gt;Late fee lines&lt;/li&gt;&lt;/ul&gt;
+  &lt;a class="btn btn--primary btn--block" href="signin.html"&gt;Choose Pro&lt;/a&gt;
+&lt;/article&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-stats-facts-and-definition-list">
+  <div class="pattern__head">
+    <h2 id="p-stats-facts-and-definition-list" class="t-h3">Stats, facts and definition list</h2>
+    <p class="t-sm t-muted">Numbers with captions; key-value totals.</p>
+  </div>
+  <div class="pattern__demo"><div class="stat-row grid grid-3"><div><div class="stat__value">$18,420</div><p class="stat__label">Collected in March</p></div><div><div class="stat__value">$1,250</div><p class="stat__label">Outstanding</p></div><div><div class="stat__value">6.2 days</div><p class="stat__label">Average to pay</p></div></div><dl class="dl" style="margin-top:18px"><dt>Subtotal</dt><dd class="num mono">$4,800.00</dd><dt>Late fee</dt><dd class="num mono">$0.00</dd><dt><strong>Total due</strong></dt><dd class="num mono"><strong>$4,800.00</strong></dd></dl></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;dl class="dl"&gt;
+  &lt;dt&gt;Subtotal&lt;/dt&gt;&lt;dd class="num mono"&gt;$4,800.00&lt;/dd&gt;
+  &lt;dt&gt;Total due&lt;/dt&gt;&lt;dd class="num mono"&gt;$4,800.00&lt;/dd&gt;
+&lt;/dl&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-quote">
+  <div class="pattern__head">
+    <h2 id="p-quote" class="t-h3">Quote</h2>
+    <p class="t-sm t-muted">Client quote with attribution outside the quote element.</p>
+  </div>
+  <div class="pattern__demo"><figure class="card" style="margin:0;max-width:44rem"><blockquote class="quote">“Knowing the system stops after three means I never feel like the bad guy for asking.”</blockquote><figcaption class="t-xs t-muted" style="margin-top:10px">Northline Coffee · Roastery</figcaption></figure></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;figure class="card"&gt;
+  &lt;blockquote class="quote"&gt;“Knowing the system stops after three means I never feel like the bad guy.”&lt;/blockquote&gt;
+  &lt;figcaption class="t-xs t-muted"&gt;Northline Coffee&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-code-and-keyboard">
+  <div class="pattern__head">
+    <h2 id="p-code-and-keyboard" class="t-h3">Code and keyboard</h2>
+    <p class="t-sm t-muted">Commands, inline code and shortcuts.</p>
+  </div>
+  <div class="pattern__demo"><pre class="code"><code>raseed invoice new --client "Northline Coffee" --amount 1250 --due 2027-03-28
+raseed reminder list --invoice 0411</code></pre><p style="margin-top:10px">Inline <code class="mono">invoice.status</code> and <kbd class="kbd">⌘</kbd> <kbd class="kbd">K</kbd>.</p></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;pre class="code"&gt;&lt;code&gt;raseed invoice new --client "Northline Coffee" --amount 1250 --due 2027-03-28&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;Inline &lt;code class="mono"&gt;invoice.status&lt;/code&gt; and &lt;kbd class="kbd"&gt;⌘&lt;/kbd&gt; &lt;kbd class="kbd"&gt;K&lt;/kbd&gt;.&lt;/p&gt;</code></pre></div></details>
+  
+</section>
+<section class="pattern" aria-labelledby="p-signature-classes">
+  <div class="pattern__head">
+    <h2 id="p-signature-classes" class="t-h3">Signature classes</h2>
+    <p class="t-sm t-muted">The pebble signature parts beyond the shared components.</p>
+  </div>
+  <div class="pattern__demo"></div>
+  <details class="acc pattern__code"><summary>Markup</summary><div class="acc__body"><pre class="code"><code>&lt;!-- see examples/landing.html and the style section of components.css --&gt;</code></pre></div></details>
+  <p class="t-xs t-muted pattern__note">a calm personal workspace with warm blush ground, floating pebbles, sticker chips and soft lifted cards</p>
+</section>
+</section>
+<script>
+  document.querySelectorAll('[role="tablist"]').forEach(function(list){
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    tabs.forEach(function(tab, i){
+      tab.addEventListener('click', function(){
+        tabs.forEach(function(t){
+          t.setAttribute('aria-selected','false');
+          var p = document.getElementById(t.getAttribute('aria-controls'));
+          if (p) p.hidden = true;
+        });
+        tab.setAttribute('aria-selected','true');
+        var panel = document.getElementById(tab.getAttribute('aria-controls'));
+        if (panel) panel.hidden = false;
+      });
+    });
+  });
+</script>
+<script>
+  (function(){
+    var btn = document.querySelector('[data-reminder]');
+    if (btn) btn.addEventListener('click', function(){
+      var status = document.querySelector('[data-reminder-status]');
+      if (status) { status.innerHTML = '<i class="dot dot--ok"></i>Reminder sent just now'; }
+      btn.disabled = true; btn.textContent = 'Reminder sent';
+      var toast = document.querySelector('[data-live-toast]');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'toast'; toast.setAttribute('role', 'status'); toast.setAttribute('data-live-toast', '');
+        toast.innerHTML = '<div class="toast__body"><p class="toast__title">Reminder queued</p><p>Northline Coffee gets it at 09:40. It stops if they pay first.</p></div>';
+        document.body.appendChild(toast);
+      }
+      toast.hidden = false;
+      setTimeout(function(){ toast.hidden = true; }, 5000);
+    });
+    var toggle = document.querySelector('[data-theme-toggle]');
+    if (toggle) toggle.addEventListener('click', function(){
+      var dark = document.documentElement.dataset.theme === 'dark';
+      document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('raseed-theme', dark ? 'light' : 'dark'); } catch (e) {}
+    });
+  })();
+</script>
+</main>
+<footer class="footer"><div class="container"><div class="footer__legal"><span>pebble · syahi skills reference</span><span>Every value comes from tokens.css</span></div></div></footer>
+</body>
+</html>

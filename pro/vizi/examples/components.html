@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Components · raseed</title>
+<meta name="description" content="a sharp, hairline product system with one chili-red accent and real UI on the page">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,600,700,800&f[]=cabinet-grotesk@500,600,700,800&f[]=geist-mono@400,500&display=swap">
+<link rel="stylesheet" href="../references/tokens.css">
+<link rel="stylesheet" href="../references/components.css">
+<script>
+  (function(){try{var t=localStorage.getItem('raseed-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav vz-nav">
+  <div class="nav__inner container">
+    <a class="nav__brand" href="examples/landing.html">raseed<b>.</b></a>
+    <nav class="nav__links" aria-label="Primary"><a href="examples/index.html">Product</a><a href="examples/pricing.html">Pricing</a><a href="examples/dashboard.html">Dashboard</a><a href="examples/docs.html">Docs</a></nav>
+    <div class="nav__cta"><button class="icon-btn" type="button" data-theme-toggle aria-label="Switch colour theme"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button><a class="btn btn--secondary btn--sm" href="examples/signin.html">Sign in</a><a class="btn btn--primary btn--sm" href="examples/pricing.html">Start free</a></div>
+  </div>
+</header>
+<main id="main" class="container section-sm">
+  <p class="t-label">Kitchen sink</p>
+  <h1 class="t-h1" style="margin-top:8px">every component in one page</h1>
+  <p class="t-lede" style="margin-top:10px;max-width:56ch">Use this page to check a component against the tokens without hunting through examples.</p>
+  <h2 class="t-h2" style="margin-top:36px;font-size:1.5rem">buttons</h2>
+  <div class="btn-row" style="margin-top:14px"><button class="btn btn--primary" type="button">Primary action</button><button class="btn btn--secondary" type="button">Secondary</button><button class="btn btn--quiet" type="button">Quiet</button><button class="btn btn--danger" type="button">Delete</button><button class="btn btn--primary" type="button" disabled>Disabled</button><a class="btn btn--link" href="#main">Text link</a></div>
+  <div class="btn-row" style="margin-top:10px"><button class="btn btn--primary btn--sm" type="button">Small</button><button class="btn btn--primary btn--lg" type="button">Large</button><button class="btn btn--secondary btn--icon" type="button" aria-label="Add client"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button><button class="btn btn--secondary" type="button">With icon <svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+  <h2 class="t-h2" style="margin-top:36px;font-size:1.5rem">forms</h2>
+  <form class="form panel" style="margin-top:14px" novalidate>
+    <div class="field"><label class="field__label" for="k1">Client name</label><input class="input" id="k1" type="text" placeholder="Northline Coffee"><p class="field__hint">Shown on the invoice and in reminders.</p></div>
+    <div class="field"><label class="field__label" for="k2">Billing email</label><input class="input is-invalid" id="k2" type="email" value="billing@" aria-describedby="k2e"><p class="field__error" id="k2e">Enter a full email address, like billing@northline.coffee.</p></div>
+    <div class="field-row"><div class="field"><label class="field__label" for="k3">Amount</label><div class="input-affix"><span>$</span><input class="input" id="k3" type="text" inputmode="decimal" value="1,250.00"></div></div><div class="field"><label class="field__label" for="k4">Currency</label><select class="select" id="k4"><option>USD</option><option>EUR</option><option>GBP</option><option>INR</option></select></div></div>
+    <div class="field"><label class="field__label" for="k5">Note on the invoice</label><textarea class="textarea" id="k5" rows="3" placeholder="Thanks for the work this month."></textarea></div>
+    <label class="sr-only" for="k-search">Search invoices</label><input class="input" id="k-search" type="search" placeholder="Search invoices">
+    <label class="check"><input type="checkbox" checked> <span class="check__text">Remember this client for next time</span></label>
+    <label class="switch"><span class="switch__track"><input type="checkbox" checked></span> <span class="check__text">Send reminders automatically</span></label>
+    <div class="btn-row"><button class="btn btn--primary" type="submit">Save client</button><button class="btn btn--secondary" type="reset">Cancel</button></div>
+  </form>
+  <h2 class="t-h2" style="margin-top:36px;font-size:1.5rem">badges, status and avatars</h2>
+  <div class="btn-row" style="margin-top:14px"><span class="badge">Neutral</span><span class="badge badge--accent">New</span><span class="badge badge--ok">Paid</span><span class="badge badge--warn">Overdue</span><span class="badge badge--danger">Failed</span></div>
+  <div class="btn-row" style="margin-top:10px"><span class="status status--ok"><i class="dot dot--ok"></i>Paid</span><span class="status status--warn"><i class="dot dot--warn"></i>Reminder 2 of 3</span><span class="status status--danger"><i class="dot dot--danger"></i>Bounced</span><span class="status"><i class="dot"></i>Draft</span></div>
+  <div class="avatar-group" style="margin-top:12px"><span class="avatar">PF</span><span class="avatar avatar--sm">SO</span><span class="avatar avatar--lg">NC</span><span class="avatar">+2</span></div>
+  <h2 class="t-h2" style="margin-top:36px;font-size:1.5rem">alerts and banners</h2>
+  <div class="stack" style="margin-top:14px">
+    <div class="alert alert--ok"><p class="alert__title">Payment recorded</p><p>Studio Oak paid $4,800.00 two days early. Reminders are cancelled.</p></div>
+    <div class="alert alert--warn"><p class="alert__title">Mailbox not connected</p><p>Reminders stay queued until you connect your sending address.</p></div>
+    <div class="alert alert--danger"><p class="alert__title">Could not send reminder</p><p>Northline Coffee’s server rejected the message. Check the address and try again.</p></div>
+    <div class="banner"><p><strong>March close</strong> · 5 invoices, $18,420 collected</p><a href="dashboard.html">Open ledger</a></div>
+  </div>
+  <h2 class="t-h2" style="margin-top:36px;font-size:1.5rem">data, tabs and accordions</h2>
+  <div class="tabs" role="tablist" aria-label="Example tabs" style="margin-top:14px"><button class="tab" role="tab" aria-selected="true" type="button">Open</button><button class="tab" role="tab" aria-selected="false" type="button">Paid</button><button class="tab" role="tab" aria-selected="false" type="button">Drafts</button></div>
+  <div class="table-wrap card" style="margin-top:14px"><table class="table table--ruled"><thead><tr><th>Client</th><th>Status</th><th class="num">Amount</th></tr></thead><tbody><tr>
+            <td><strong>Studio Oak</strong><br><span class="t-xs t-muted mono">#0412</span></td>
+            <td><span class="status status--ok"><i class="dot dot--ok"></i>Paid 2 days early</span></td>
+            <td class="num">$4,800.00</td>
+            <td class="num"><span class="t-xs t-muted">Closed</span></td>
+          </tr>
+<tr data-reminder-row>
+            <td><strong>Northline Coffee</strong><br><span class="t-xs t-muted mono">#0411</span></td>
+            <td><span class="status status--warn" data-reminder-status><i class="dot dot--warn"></i>Overdue, reminder 2 of 3</span></td>
+            <td class="num">$1,250.00</td>
+            <td class="num"><button class="btn btn--primary btn--sm" type="button" data-reminder>Send reminder</button></td>
+          </tr>
+<tr>
+            <td><strong>Mara Feld</strong><br><span class="t-xs t-muted mono">#0410</span></td>
+            <td><span class="status"><i class="dot"></i>Due in 6 days</span></td>
+            <td class="num">$3,600.00</td>
+            <td class="num"><a class="link-arrow" href="invoice.html">View <span aria-hidden="true">→</span></a></td>
+          </tr>
+</tbody></table></div>
+  <div style="max-width:44rem;margin-top:20px"><details class="acc"><summary>When is the first reminder sent?</summary><div class="acc__body"><p>On the day you choose, from your own address. If the client pays first, nothing is sent.</p></div></details><details class="acc"><summary>Can I edit a scheduled reminder?</summary><div class="acc__body"><p>Yes, until it is sent. Remove it and add a new date, or pause the whole schedule.</p></div></details></div>
+  <h2 class="t-h2" style="margin-top:36px;font-size:1.5rem">feedback, loading and empty</h2>
+  <div class="grid grid-3" style="margin-top:14px">
+    <div class="card"><h3 class="t-h3">Plans</h3><p class="t-sm t-muted" style="margin-top:6px">Pricing card lives here.</p><span class="badge badge--accent">Recommended</span></div>
+    <div class="empty"><div class="empty__icon" aria-hidden="true">+</div><h3 class="t-h3">No invoices yet</h3><p class="t-sm t-muted">Create the first one and pick a reminder day.</p><button class="btn btn--primary btn--sm" type="button">New invoice</button></div>
+    <div class="card"><div class="skeleton skeleton--title"></div><div class="skeleton skeleton--text"></div><div class="skeleton skeleton--text skeleton--w-75"></div><div class="spinner" role="status" aria-label="Loading"></div></div>
+  </div>
+  <div class="grid grid-2" style="margin-top:20px">
+    <div class="card"><h3 class="t-h3">Progress</h3><div class="progress" style="margin-top:12px"><div class="progress__bar" style="width:64%"></div></div><p class="t-xs t-muted" style="margin-top:8px">64% of March invoices paid</p><div class="progress progress--ok" style="margin-top:10px"><div class="progress__bar" style="width:100%"></div></div><div class="progress progress--warn" style="margin-top:10px"><div class="progress__bar" style="width:35%"></div></div></div>
+    <div class="panel"><h3 class="t-h3">Dialog, menu and tooltip</h3><p class="t-sm t-muted" style="margin-top:8px">Static previews: in production open the dialog with a real button.</p><div class="menu__panel" style="margin-top:12px;position:static"><button class="menu__item" type="button">Edit client</button><button class="menu__item" type="button">Duplicate invoice</button><hr class="menu__sep"><button class="menu__item menu__item--danger" type="button">Delete</button></div><p class="tip" style="margin-top:10px">Reminders stop when payment lands.</p><p style="margin-top:10px"><kbd class="kbd">⌘</kbd> <kbd class="kbd">K</kbd> opens search</p></div>
+  </div>
+  <h2 class="t-h2" style="margin-top:36px;font-size:1.5rem">type and code</h2>
+  <h1 class="t-display" style="font-size:clamp(2rem,4vw,3rem);margin-top:10px">display</h1>
+  <h2 class="t-h1">heading one</h2><h3 class="t-h2">heading two</h3><h4 class="t-h3">heading three</h4>
+  <p class="t-lede">A lede sits under a heading and carries the one sentence that matters.</p>
+  <p>Body copy with a <a href="#main">link</a> and a <strong>strong phrase</strong> plus <code class="mono">inline code</code>.</p>
+  <pre class="code" style="margin-top:12px"><code>raseed invoice new --client "Northline Coffee" --amount 1250 --due 2027-03-28</code></pre>
+  <blockquote class="quote" style="margin-top:16px">“Three reminders is the cap, so nobody gets chased forever.”</blockquote>
+  <dl class="dl"><dt>Subtotal</dt><dd class="num mono">$4,800.00</dd><dt>Total</dt><dd class="num mono">$4,800.00</dd></dl>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="nav__brand" href="examples/landing.html">raseed<b>.</b></a>
+        <p class="t-sm t-muted" style="margin-top:12px;max-width:28ch">Invoicing for people who would rather not email about money. Three clients free, forever.</p>
+      </div>
+      <div><p class="footer__title">Product</p><ul class="footer__links"><li><a href="#how">How reminders work</a></li><li><a href="examples/pricing.html">Pricing</a></li><li><a href="examples/dashboard.html">Dashboard</a></li><li><a href="examples/changelog.html">Changelog</a></li></ul></div><div><p class="footer__title">Company</p><ul class="footer__links"><li><a href="examples/customers.html">Customers</a></li><li><a href="examples/docs.html">Docs</a></li><li><a href="examples/article.html">Journal</a></li><li><a href="#status">Status</a></li></ul></div><div><p class="footer__title">Support</p><ul class="footer__links"><li><a href="examples/docs.html">Help centre</a></li><li><a href="examples/settings.html">Settings</a></li><li><a href="examples/signin.html">Sign in</a></li><li><a href="examples/404.html">404 page</a></li></ul></div>
+    </div>
+    <div class="footer__legal">
+      <span>© 2027 raseed. Made for freelancers.</span>
+      <span>Terms · Privacy · Security</span>
+    </div>
+  </div>
+</footer>
+<script>
+  (function(){
+    var btn = document.querySelector('[data-reminder]');
+    if (btn) btn.addEventListener('click', function(){
+      var status = document.querySelector('[data-reminder-status]');
+      if (status) { status.innerHTML = '<i class="dot dot--ok"></i>Reminder sent just now'; }
+      btn.disabled = true; btn.textContent = 'Reminder sent';
+      var toast = document.querySelector('[data-live-toast]');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'toast'; toast.setAttribute('role', 'status'); toast.setAttribute('data-live-toast', '');
+        toast.innerHTML = '<div class="toast__body"><p class="toast__title">Reminder queued</p><p>Northline Coffee gets it at 09:40. It stops if they pay first.</p></div>';
+        document.body.appendChild(toast);
+      }
+      toast.hidden = false;
+      setTimeout(function(){ toast.hidden = true; }, 5000);
+    });
+    var toggle = document.querySelector('[data-theme-toggle]');
+    if (toggle) toggle.addEventListener('click', function(){
+      var dark = document.documentElement.dataset.theme === 'dark';
+      document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('raseed-theme', dark ? 'light' : 'dark'); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>

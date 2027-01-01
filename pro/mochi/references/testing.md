@@ -22,7 +22,7 @@ Run from the skill folder. `validate.mjs` takes a file or directory and exits 1 
 | states | click, hold, hover, tab, disable | every state in `states.md` visible and correct |
 | forms | submit empty, wrong, right | summary, field errors linked, focus moved, success confirmed |
 | dialogs | open, Escape, Tab | focus trapped then returned, Escape closes |
-| reduced motion | emulate reduce | no loops, no confetti, content all visible |
+| reduced motion | emulate reduce | no loops, content all visible |
 | slow network | Slow 3G throttle | skeletons match final layout, no jump, buttons not double-submittable |
 | links | click every nav and CTA | real destination or a working anchor, no dead # |
 | copy | read aloud | no filler, no slogan, no invented data |
@@ -49,10 +49,10 @@ Run from the skill folder. `validate.mjs` takes a file or directory and exits 1 
 ## 5. Common failures to watch for in this style
 
 - run node scripts/validate.mjs on the built source and fix every error.
-- check no blob, sticker or rotated card causes horizontal scroll at 320 and 390px.
-- confirm every pastel fill carries ink text, never white.
-- check the main button on a phone shows press feedback and the reduced-motion path.
-- verify the confetti fires exactly once per action and keeps the button usable.
+- check nothing causes horizontal scroll at 320 and 390px, especially the hero auras and the ticker.
+- confirm every tinted fill carries ink text, never white.
+- check the primary button has rest, hover and press states and that reduced motion removes the lift.
+- confirm there are no rotated elements, ink outlines, hard offset shadows or confetti in the build.
 
 ## 6. When something fails
 

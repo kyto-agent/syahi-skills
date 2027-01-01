@@ -2,7 +2,7 @@
 
 How to take an existing page or a default AI-generated page and bring it into the mochi style without rewriting content. Work section by section; each step ends with something you can see.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## Order of work
 
@@ -106,13 +106,13 @@ What changed: emoji icons removed, headings lost their Title Case and vague adje
 
 ## Removing default tells
 
-1. Check for: turn the product into a cartoon: no mascots blocking content, no comic sans, no clip art. Fix by using the matching rule in `rules.md`.
-2. Check for: use more than six accent hues on one screen. Fix by using the matching rule in `rules.md`.
-3. Check for: add emoji to headings, buttons or bullets. Fix by using the matching rule in `rules.md`.
-4. Check for: use cold greys or white page grounds. Fix by using the matching rule in `rules.md`.
+1. Check for: turn the product into a cartoon: no mascots, no clip art, no comic lettering, no emoji bullets. Fix by using the matching rule in `rules.md`.
+2. Check for: use ink outlines, hard offset shadows, tilted stickers, confetti or wiggle animations. Fix by using the matching rule in `rules.md`.
+3. Check for: use more than four tint hues on one screen or make pastel fills carry white text. Fix by using the matching rule in `rules.md`.
+4. Check for: use cold greys or a pure white page ground. Fix by using the matching rule in `rules.md`.
 5. Check for: use sharp 0 to 4px corners on buttons or cards. Fix by using the matching rule in `rules.md`.
-6. Check for: set body text in the display face. Fix by using the matching rule in `rules.md`.
-7. Check for: animate every element on scroll. Fix by using the matching rule in `rules.md`.
+6. Check for: set body text in the display face or justify paragraphs. Fix by using the matching rule in `rules.md`.
+7. Check for: animate more than the hover lift and the hero aura; never animate on scroll. Fix by using the matching rule in `rules.md`.
 8. Check for: let any animation ignore prefers-reduced-motion. Fix by using the matching rule in `rules.md`.
 
 ## Verification after migration

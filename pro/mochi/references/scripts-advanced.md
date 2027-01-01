@@ -469,7 +469,7 @@ document.querySelectorAll('[data-open-dialog]').forEach(function (opener) {
     <p class="t-sm t-muted">3, 10 and 21 days after the due date. You can change these later.</p>
     <div class="row-between">
       <button class="btn btn--quiet" type="button" data-back>Back</button>
-      <button class="btn btn--primary squish" type="submit">Send invoice #0413</button>
+      <button class="btn btn--primary spring press" type="submit">Send invoice #0413</button>
     </div>
   </fieldset>
 </form>
@@ -729,10 +729,10 @@ To avoid a flash before the script runs, add this inline to `<head>`:
 
 ## 11 · Confetti that respects motion
 
-**Markup:** any button with `data-confetti`. The `.confetti-piece` class is shipped in `components.css`.
+**Markup:** any button with `data-celebration ripple`. The `.celebration ripple-piece` class is shipped in `components.css`.
 
 ```html
-<button class="btn btn--primary squish" type="button" data-confetti>Send your first invoice</button>
+<button class="btn btn--primary spring press" type="button" data-celebration ripple>Send your first invoice</button>
 ```
 
 ```js
@@ -741,7 +741,7 @@ To avoid a flash before the script runs, add this inline to `<head>`:
   var colours = ['var(--mc-berry)', 'var(--mc-yuzu)', 'var(--mc-mint)', 'var(--mc-blush)', 'var(--mc-sky)'];
 
   document.addEventListener('click', function (e) {
-    var btn = e.target.closest('[data-confetti]');
+    var btn = e.target.closest('[data-celebration ripple]');
     if (!btn || reduce) return;
     var rect = btn.getBoundingClientRect();
     var originX = rect.left + rect.width / 2;
@@ -749,7 +749,7 @@ To avoid a flash before the script runs, add this inline to `<head>`:
 
     for (var i = 0; i < 18; i++) {
       var p = document.createElement('span');
-      p.className = 'confetti-piece';
+      p.className = 'celebration ripple-piece';
       p.style.background = colours[i % colours.length];
       p.style.left = originX + 'px';
       p.style.top = originY + 'px';
@@ -790,14 +790,14 @@ function announce(message) {
 
 ## 13 · Pill filter group
 
-**Markup:** `.mc-pill-tab` buttons with `aria-pressed`, plus a result count and a list of items each carrying `data-tags`.
+**Markup:** `.mc-tab` buttons with `aria-pressed`, plus a result count and a list of items each carrying `data-tags`.
 
 ```html
 <div class="cluster" role="group" aria-label="Filter invoices">
-  <button class="mc-pill-tab" type="button" data-filter="all" aria-pressed="true">All <span class="mono">12</span></button>
-  <button class="mc-pill-tab" type="button" data-filter="overdue" aria-pressed="false">Overdue <span class="mono">2</span></button>
-  <button class="mc-pill-tab" type="button" data-filter="drafts" aria-pressed="false">Drafts <span class="mono">3</span></button>
-  <button class="mc-pill-tab" type="button" data-filter="paid" aria-pressed="false">Paid <span class="mono">7</span></button>
+  <button class="mc-tab" type="button" data-filter="all" aria-pressed="true">All <span class="mono">12</span></button>
+  <button class="mc-tab" type="button" data-filter="overdue" aria-pressed="false">Overdue <span class="mono">2</span></button>
+  <button class="mc-tab" type="button" data-filter="drafts" aria-pressed="false">Drafts <span class="mono">3</span></button>
+  <button class="mc-tab" type="button" data-filter="paid" aria-pressed="false">Paid <span class="mono">7</span></button>
 </div>
 <p class="t-sm t-muted" role="status" id="filter-live">12 invoices</p>
 <ul id="filter-list" role="list" style="list-style:none;padding:0">
@@ -1048,7 +1048,7 @@ function announce(message) {
       <p class="t-sm" style="font-weight:600">The cotton cardigan</p>
       <p class="t-xs t-muted mono">$130 · oat, M</p>
     </div>
-    <button class="btn btn--primary squish" type="button">Add to bag</button>
+    <button class="btn btn--primary spring press" type="button">Add to bag</button>
   </div>
 </div>
 ```

@@ -2,7 +2,7 @@
 
 Copyable responsive layouts and page scaffolds for mochi. Use these instead of inventing a grid: every layout already follows the container, spacing and breakpoint rules in `layout.md`.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 Breakpoints in this skill: 640px, 900px, 1200px. Layouts collapse to one column at 900px unless noted. Never hide content to make a mobile layout fit; stack it.
 

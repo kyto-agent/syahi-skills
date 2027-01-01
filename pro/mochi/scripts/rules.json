@@ -1,23 +1,21 @@
 {
  "name": "mochi",
  "hexAllow": [
-  "#fff9f2",
-  "#fff3e6",
+  "#fffbf5",
+  "#fff5ea",
   "#ffffff",
-  "#241b2f",
-  "#5b4b6b",
-  "#75637f",
-  "#f0e2d4",
-  "#e3cdb8",
-  "#c41f45",
+  "#1f1633",
+  "#5b4d70",
+  "#6f6482",
+  "#f1e5d8",
+  "#e2d1bf",
+  "#c21a3d",
   "#e11d48",
-  "#ffc93c",
-  "#2fb67a",
-  "#3d8bff",
-  "#8b5cf6",
-  "#ff8a3d",
-  "#8ee0c0",
-  "#ffd6e0",
+  "#ffc53d",
+  "#fff4d6",
+  "#e7f9f2",
+  "#ffe9ee",
+  "#e8f2ff",
   "#17804f",
   "#a1550a",
   "#c9243f"
@@ -26,7 +24,7 @@
   {
    "id": "white-ground",
    "pattern": "(?<![-\\w])background(?:-color)?:\\s*(?:#fff(?:fff)?|:\\s*white)\\b",
-   "why": "white is a card surface (#ffffff); the page ground is warm cream #fff9f2"
+   "why": "white is a card surface (#ffffff); the page ground is warm cream #fffbf5"
   },
   {
    "id": "cold-gray",
@@ -34,19 +32,24 @@
    "why": "cold grey ramp; mochi neutrals are warm ink and paper"
   },
   {
-   "id": "sharp-corner",
-   "pattern": "\\.(?:btn|chunky-card|card)[^{]*\\{[^}]*border-radius:\\s*(?:0|2px|4px|6px)",
-   "why": "mochi corners are chunky: 14px controls, 24px cards"
+   "id": "hard-ink-outline",
+   "pattern": "border:\\s*[23]px solid (?:var\\(--mc-ink\\)|#1f1633)",
+   "why": "mochi v2 uses hairline warm borders, not 2px ink outlines"
   },
   {
-   "id": "flat-chunky-card",
-   "pattern": "\\.chunky-card[^{]*\\{[^}]*box-shadow:\\s*none",
-   "why": "chunky cards carry the hard offset shadow"
+   "id": "hard-offset-shadow",
+   "pattern": "box-shadow:[^;]*\\b0\\s+[3-9]px\\s+0\\s+",
+   "why": "soft layered shadows only, never a hard offset drop"
+  },
+  {
+   "id": "rotated-element",
+   "pattern": "transform:\\s*(?:rotate|translate[XY]?\\([^)]*\\)\\s*rotate)",
+   "why": "nothing tilts or rotates in mochi v2; lift straight up"
   },
   {
    "id": "emoji-bullet",
    "pattern": "(?:^|\\n)\\s*[-*]\\s*[\\u{1F300}-\\u{1FAFF}\\u{2700}-\\u{27BF}]",
-   "why": "emoji as a bullet marker; use stickers and drawn shapes instead"
+   "why": "emoji as a bullet marker; use tinted chips and drawn shapes instead"
   },
   {
    "id": "slogan-copy",

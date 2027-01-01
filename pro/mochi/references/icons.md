@@ -2,7 +2,7 @@
 
 The icon set used across mochi examples and rules for drawing more. Icons are inline SVG, 1.5px stroke, currentColor, and always decorative unless they are the only content of a control.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## Rules
 

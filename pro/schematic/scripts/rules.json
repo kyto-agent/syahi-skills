@@ -1,0 +1,50 @@
+{
+ "name": "schematic",
+ "hexAllow": [
+  "#f2f0ea",
+  "#fbfaf6",
+  "#ffffff",
+  "#111110",
+  "#3c3a35",
+  "#605d56",
+  "#d8d4ca",
+  "#b8b2a4",
+  "#ff4a00",
+  "#b23200",
+  "#ffd400",
+  "#1b7a3e",
+  "#8a5200",
+  "#b3261a"
+ ],
+ "banned": [
+  {
+   "id": "purple-slop",
+   "pattern": "#(?:7c3aed|8b5cf6|a855f7|6366f1|3b82f6|2563eb)\\b",
+   "why": "schematic has ink, paper and safety orange only"
+  },
+  {
+   "id": "rounded-large",
+   "pattern": "border-radius:\\s*(?:[6-9]px|[1-9]\\d|\\d{3,})px",
+   "why": "radius is 2px controls, 4px panels"
+  },
+  {
+   "id": "gradient-button",
+   "pattern": "\\.btn[^{]*\\{[^}]*gradient",
+   "why": "buttons are flat ink or orange"
+  },
+  {
+   "id": "emoji-bullet",
+   "pattern": "(?:^|\\n)\\s*[-*]\\s*[\\u{1F300}-\\u{1FAFF}\\u{2700}-\\u{27BF}]",
+   "why": "emoji as a bullet marker"
+  },
+  {
+   "id": "slogan-copy",
+   "pattern": "(?:empower your|supercharge|get started today|built for the modern|fast\\. secure\\. simple|unlock your potential)",
+   "why": "slogan copy"
+  }
+ ],
+ "requires": {
+  "reducedMotion": "prefers-reduced-motion",
+  "focusVisible": ":focus-visible"
+ }
+}

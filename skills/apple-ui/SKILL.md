@@ -40,7 +40,7 @@ license: MIT
 
 | brief looks like | use this skill | closer alternative |
 |---|---|---|
-| product launches, consumer apps, pricing pages, hardware and portfolio sites that want calm, centred typography and one clear action | yes: apple-ui | zox for a dark developer product, luxe for a premium service |
+| product launches, consumer apps, pricing pages, hardware and portfolio sites that want calm, centred typography and one clear action | yes: apple-ui | zox for a dark developer product, vizi for a dense SaaS product site |
 | a brand with its own tokens and components | use this style's roles mapped onto theirs | do not paste a second token sheet |
 | an internal tool for one team | fine if density matters more than marketing | keep the existing library if one exists |
 

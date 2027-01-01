@@ -2,7 +2,7 @@
 
 A minute-by-minute pass to run on any mochi page before you say it is finished. It assumes the page is open in a browser and the repo is in a terminal.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## Setup
 

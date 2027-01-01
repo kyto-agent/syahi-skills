@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>raseed · invoices that chase late payers for you.</title>
+<meta name="description" content="loud neo-brutalist commerce: pink ground, thick black borders, hard offset shadows, yellow buttons and raw stamps">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;700&display=swap">
+<link rel="stylesheet" href="references/tokens.css">
+<link rel="stylesheet" href="references/components.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav__inner container">
+    <a class="nav__brand" href="examples/landing.html">raseed<b>.</b></a>
+    <nav class="nav__links" aria-label="Primary"><a href="examples/index.html">Product</a><a href="examples/pricing.html">Pricing</a><a href="examples/dashboard.html">Dashboard</a><a href="examples/docs.html">Docs</a></nav>
+    <div class="nav__cta"><a class="btn btn--secondary btn--sm" href="examples/signin.html">Sign in</a><a class="btn btn--primary btn--sm" href="examples/pricing.html">Start free</a></div>
+  </div>
+</header>
+<main id="main">
+
+<section class="vt-hero">
+  <div class="container">
+    <p class="vt-kicker">Invoicing, automated</p>
+    <h1 class="vt-h1" style="margin-top:16px">invoices that chase <em>late payers</em> for you.</h1>
+    <p class="t-lede" style="margin-top:18px;max-width:46ch">One schedule, sent from your own address. It stops the moment the client pays.</p>
+    <div class="cluster" style="margin-top:24px"><a class="vt-btn" href="signin.html">Start free →</a><a class="vt-btn vt-btn--alt" href="docs.html">Read the docs</a><span class="vt-stamp" aria-hidden="true">3 clients free</span></div>
+    <div class="vt-box" style="margin-top:36px;max-width:520px">
+      <div class="cluster" style="justify-content:space-between"><p class="t-label" style="margin:0;color:var(--vt-ink)">Invoice #0411</p><span class="badge">Due</span></div>
+      <div class="vt-receipt" style="margin-top:12px;border-width:2px;box-shadow:none">
+        <div class="vt-receipt__row"><span>Northline Coffee</span><span>$1,250.00</span></div>
+        <div class="vt-receipt__row"><span>Reminder 3 of 3</span><span>14 Mar 09:40</span></div>
+        <div class="vt-receipt__row"><span>Stops on payment</span><span>yes</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section container" id="how" aria-labelledby="feat-h">
+  <div class="section-head">
+    <p class="t-label">Why it works</p>
+    <h2 id="feat-h" class="t-h2">three small promises, kept</h2>
+    <p class="t-lede" style="margin-top:10px">One schedule, sent from your own address. It stops the moment the client pays.</p>
+  </div>
+  <div class="grid grid-3"><article class="card">
+        <p class="t-label">01</p>
+        <h3 class="t-h3" style="margin-top:10px">Reminders that do the chasing</h3>
+        <p class="t-sm t-muted" style="margin-top:8px">Three nudges, then silence.</p>
+      </article><article class="card">
+        <p class="t-label">02</p>
+        <h3 class="t-h3" style="margin-top:10px">A receipt for everything</h3>
+        <p class="t-sm t-muted" style="margin-top:8px">Every invoice reads like a paper receipt.</p>
+      </article><article class="card">
+        <p class="t-label">03</p>
+        <h3 class="t-h3" style="margin-top:10px">Replies stay on the invoice</h3>
+        <p class="t-sm t-muted" style="margin-top:8px">No hunting through inboxes.</p>
+      </article></div>
+</section>
+<section class="section container" aria-labelledby="how-h">
+  <div class="section-head">
+    <p class="t-label">How it works</p>
+    <h2 id="how-h" class="t-h2">set it once, then leave it alone</h2>
+  </div>
+  <ol class="steps grid grid-3"><li><strong>Add a client</strong><p class="t-sm t-muted" style="margin-top:4px">Name, email, amount due. One form, about forty seconds.</p></li><li><strong>Pick a day</strong><p class="t-sm t-muted" style="margin-top:4px">Raseed sends the first reminder on the day you choose, from your own address.</p></li><li><strong>Get paid, stop</strong><p class="t-sm t-muted" style="margin-top:4px">When payment lands, the remaining reminders are cancelled before the next one fires.</p></li></ol>
+</section>
+<div style="padding:24px 0"><section class="container" aria-labelledby="inv-voltage">
+  <div class="card">
+    <div class="card__head">
+      <div>
+        <h2 id="inv-voltage" class="card__title">March invoices</h2>
+        <p class="card__meta">5 invoices · 3 clients on the free plan</p>
+      </div>
+      <a class="btn btn--secondary btn--sm" href="invoice.html">Open ledger</a>
+    </div>
+    <div class="card__body">
+      
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Client</th><th scope="col">Status</th><th scope="col" class="num">Amount</th><th scope="col" class="num">Action</th></tr></thead>
+          <tbody>
+          <tr>
+            <td><strong>Studio Oak</strong><br><span class="t-xs t-muted mono">#0412</span></td>
+            <td><span class="status status--ok"><i class="dot dot--ok"></i>Paid 2 days early</span></td>
+            <td class="num">$4,800.00</td>
+            <td class="num"><span class="t-xs t-muted">Closed</span></td>
+          </tr>
+<tr data-reminder-row>
+            <td><strong>Northline Coffee</strong><br><span class="t-xs t-muted mono">#0411</span></td>
+            <td><span class="status status--warn" data-reminder-status><i class="dot dot--warn"></i>Overdue, reminder 2 of 3</span></td>
+            <td class="num">$1,250.00</td>
+            <td class="num"><button class="btn btn--primary btn--sm" type="button" data-reminder>Send reminder</button></td>
+          </tr>
+<tr>
+            <td><strong>Mara Feld</strong><br><span class="t-xs t-muted mono">#0410</span></td>
+            <td><span class="status"><i class="dot"></i>Due in 6 days</span></td>
+            <td class="num">$3,600.00</td>
+            <td class="num"><a class="link-arrow" href="invoice.html">View <span aria-hidden="true">→</span></a></td>
+          </tr>
+<tr>
+            <td><strong>Hollis &amp; Grey</strong><br><span class="t-xs t-muted mono">#0409</span></td>
+            <td><span class="status"><i class="dot"></i>Draft, not sent</span></td>
+            <td class="num">$2,140.00</td>
+            <td class="num"><a class="link-arrow" href="invoice.html">Send invoice <span aria-hidden="true">→</span></a></td>
+          </tr>
+<tr>
+            <td><strong>Juniper Press</strong><br><span class="t-xs t-muted mono">#0408</span></td>
+            <td><span class="status status--ok"><i class="dot dot--ok"></i>Paid on time</span></td>
+            <td class="num">$940.00</td>
+            <td class="num"><span class="t-xs t-muted">Closed</span></td>
+          </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section></div>
+
+<section class="section container" aria-labelledby="price-h">
+  <div class="section-head">
+    <p class="t-label">Pricing</p>
+    <h2 id="price-h" class="t-h2">free until it earns its keep</h2>
+    <p class="t-lede" style="margin-top:10px">Start with three clients and unlimited invoices. Upgrade when the fourth client arrives.</p>
+  </div>
+  <div class="pricing grid grid-3"><article class="plan">
+        <div class="plan__name">Starter</div>
+        <div class="plan__price">$0<span>forever</span></div>
+        <ul class="plan__list"><li>3 active clients</li><li>Unlimited invoices</li><li>3 reminders per invoice</li><li>Replies on the invoice</li></ul>
+        <a class="btn btn--secondary btn--block" href="signin.html">Start free</a>
+      </article><article class="plan plan--featured">
+        <div class="plan__name">Pro</div>
+        <div class="plan__price">$12<span>per month</span></div>
+        <ul class="plan__list"><li>Unlimited clients</li><li>Custom reminder days</li><li>Late fee lines</li><li>CSV export and imports</li></ul>
+        <a class="btn btn--primary btn--block" href="signin.html">Choose Pro</a>
+      </article><article class="plan">
+        <div class="plan__name">Studio</div>
+        <div class="plan__price">$29<span>per month</span></div>
+        <ul class="plan__list"><li>Everything in Pro</li><li>5 seats included</li><li>Shared reply inbox</li><li>Priority support</li></ul>
+        <a class="btn btn--secondary btn--block" href="signin.html">Choose Studio</a>
+      </article></div>
+  <p class="t-sm t-muted" style="text-align:center;margin-top:16px">All plans include reminders, replies on the invoice and CSV export. <a href="pricing.html">Compare plans</a></p>
+</section>
+<section class="section container" id="faq" aria-labelledby="faq-h">
+  <div class="section-head">
+    <p class="t-label">Questions</p>
+    <h2 id="faq-h" class="t-h2">before you send the first one</h2>
+  </div>
+  <div class="stack" style="max-width:48rem;margin-inline:auto"><details class="acc">
+        <summary>How many reminders get sent?</summary>
+        <div class="acc__body"><p>Three at most. You choose the days when you create the invoice, and the schedule stops the moment payment is recorded.</p></div>
+      </details><details class="acc">
+        <summary>Do emails come from my address?</summary>
+        <div class="acc__body"><p>Yes. Reminders are sent from your own account, signed with your name, and replies thread under the invoice.</p></div>
+      </details><details class="acc">
+        <summary>What happens after three reminders?</summary>
+        <div class="acc__body"><p>The invoice stays marked overdue and nothing else is sent. You can restart the schedule by hand if you want to.</p></div>
+      </details><details class="acc">
+        <summary>Is there a card required for the free plan?</summary>
+        <div class="acc__body"><p>No card. Three clients and unlimited invoices, with reminders included.</p></div>
+      </details></div>
+</section>
+<section class="section container"><div class="panel" style="text-align:center;padding:56px 24px">
+  <h2 class="t-h2">ready to stop chasing late payers?</h2>
+  <p class="t-lede" style="margin:12px auto 0;max-width:42ch">Three clients free, unlimited invoices, reminders included.</p>
+  <div class="btn-row" style="justify-content:center;margin-top:22px"><a class="btn btn--primary" href="signin.html">Start free</a><a class="btn btn--secondary" href="docs.html">Read the docs</a></div>
+</div></section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="nav__brand" href="examples/landing.html">raseed<b>.</b></a>
+        <p class="t-sm t-muted" style="margin-top:12px;max-width:28ch">Invoicing for people who would rather not email about money. Three clients free, forever.</p>
+      </div>
+      <div><p class="footer__title">Product</p><ul class="footer__links"><li><a href="#how">How reminders work</a></li><li><a href="examples/pricing.html">Pricing</a></li><li><a href="examples/dashboard.html">Dashboard</a></li><li><a href="examples/changelog.html">Changelog</a></li></ul></div><div><p class="footer__title">Company</p><ul class="footer__links"><li><a href="examples/customers.html">Customers</a></li><li><a href="examples/docs.html">Docs</a></li><li><a href="examples/article.html">Journal</a></li><li><a href="#status">Status</a></li></ul></div><div><p class="footer__title">Support</p><ul class="footer__links"><li><a href="examples/docs.html">Help centre</a></li><li><a href="examples/settings.html">Settings</a></li><li><a href="examples/signin.html">Sign in</a></li><li><a href="examples/404.html">404 page</a></li></ul></div>
+    </div>
+    <div class="footer__legal">
+      <span>© 2027 raseed. Made for freelancers.</span>
+      <span>Terms · Privacy · Security</span>
+    </div>
+  </div>
+</footer>
+<script>
+  (function(){
+    var btn = document.querySelector('[data-reminder]');
+    if (btn) btn.addEventListener('click', function(){
+      var status = document.querySelector('[data-reminder-status]');
+      if (status) { status.innerHTML = '<i class="dot dot--ok"></i>Reminder sent just now'; }
+      btn.disabled = true; btn.textContent = 'Reminder sent';
+      var toast = document.querySelector('[data-live-toast]');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'toast'; toast.setAttribute('role', 'status'); toast.setAttribute('data-live-toast', '');
+        toast.innerHTML = '<div class="toast__body"><p class="toast__title">Reminder queued</p><p>Northline Coffee gets it at 09:40. It stops if they pay first.</p></div>';
+        document.body.appendChild(toast);
+      }
+      toast.hidden = false;
+      setTimeout(function(){ toast.hidden = true; }, 5000);
+    });
+    var toggle = document.querySelector('[data-theme-toggle]');
+    if (toggle) toggle.addEventListener('click', function(){
+      var dark = document.documentElement.dataset.theme === 'dark';
+      document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('raseed-theme', dark ? 'light' : 'dark'); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>

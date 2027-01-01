@@ -10,7 +10,7 @@ same fictional businesses used in `references/case-studies.md`.
 | Field | Meaning |
 |---|---|
 | Job | The one question this section exists to answer. If it does not answer it, cut it. |
-| Anchor | The chunky card colour or sticker that gives the section its weight. |
+| Anchor | The chunky card colour or mc-chip that gives the section its weight. |
 | Mobile | What changes under 480px. |
 | Never | The mistake this recipe is most often broken with. |
 
@@ -21,14 +21,14 @@ share an anchor, and the closing band is always mint so the page ends warm.
 
 ## 1. Opening hero with a demo object
 
-**Job:** show the product doing its thing before any explanation. **Anchor:** `chunky-card--yellow`,
-`hero-pop`, `sticker--mint`. **Mobile:** demo object drops below the copy; `section` becomes `section-sm`.
+**Job:** show the product doing its thing before any explanation. **Anchor:** `mc-card--yuzu`,
+`mc-hero`, `mc-chip--mint`. **Mobile:** demo object drops below the copy; `section` becomes `section-sm`.
 
 ```html
 <section class="section">
-  <div class="container hero-pop">
-    <div class="chunky-card chunky-card--yellow">
-      <span class="sticker sticker--mint">Free to try</span>
+  <div class="container mc-hero">
+    <div class="mc-card mc-card--yuzu">
+      <span class="mc-chip mc-chip--mint">Free to try</span>
       <h1>Five minutes of Spanish, disguised as a card game.</h1>
       <p class="lede">LingoLeap picks the words you almost know and asks again two days later.</p>
       <div class="btn-row">
@@ -43,7 +43,7 @@ share an anchor, and the closing band is always mint so the page ends warm.
 </section>
 ```
 
-Order matters: eyebrow sticker, headline, one-sentence lede, two buttons, then the object. The
+Order matters: eyebrow mc-chip, headline, one-sentence lede, two buttons, then the object. The
 headline is the page's only `h1`. On mobile the buttons come before the object so the action is
 inside the first thumb-length.
 
@@ -105,7 +105,7 @@ detail: a time, a number, an object.
 ## 4. Feature grid with one standout card
 
 **Job:** explain three capabilities without a wall of equal cards. **Anchor:** first card
-`chunky-card--mint`, other two plain `card` with `chunky-hover`. **Mobile:** one column, chunky
+`mc-card--mint`, other two plain `card` with `mc-lift`. **Mobile:** one column, chunky
 card stays first.
 
 ```html
@@ -113,16 +113,16 @@ card stays first.
   <div class="container">
     <div class="section-head"><h2>What the box does</h2></div>
     <div class="grid grid-3">
-      <article class="card chunky-card chunky-card--mint chunky-hover">
+      <article class="card mc-card mc-card--mint mc-lift">
         <span class="badge">Most used</span>
         <h3>Remembers what you almost know</h3>
         <p>Cards you hesitated on come back after two days, then nine.</p>
       </article>
-      <article class="card chunky-hover">
+      <article class="card mc-lift">
         <h3>Works without signal</h3>
         <p>Download a deck before the train; the streak keeps counting offline.</p>
       </article>
-      <article class="card chunky-hover">
+      <article class="card mc-lift">
         <h3>Reads out loud</h3>
         <p>Every card has a native-speaker recording and a slow version.</p>
       </article>
@@ -141,7 +141,7 @@ One card gets weight, the rest stay quiet. Feature headings are verbs or outcome
 ## 5. Alternate rows (text and visual)
 
 **Job:** walk through two product moments with more room than a card grid. **Anchor:** alternating
-`chunky-card--blush` and `chunky-card--sky`. **Mobile:** text first in DOM, visual second, always.
+`mc-card--blush` and `mc-card--sky`. **Mobile:** text first in DOM, visual second, always.
 
 ```html
 <section class="section">
@@ -151,7 +151,7 @@ One card gets weight, the rest stay quiet. Feature headings are verbs or outcome
         <h2>Save, spend, share — in three jars</h2>
         <p>Nia splits her $6 into $3 for the bike, $2.40 for the corner shop and 60 cents for the food bank.</p>
       </div>
-      <div class="chunky-card chunky-card--blush">
+      <div class="mc-card mc-card--blush">
         <h3>Nia's jars</h3>
         <div class="progress" role="img" aria-label="Bike jar, 72 of 180 dollars">
           <span style="width:40%"></span>
@@ -159,7 +159,7 @@ One card gets weight, the rest stay quiet. Feature headings are verbs or outcome
       </div>
     </div>
     <div class="grid grid-2">
-      <div class="chunky-card chunky-card--sky">
+      <div class="mc-card mc-card--sky">
         <h3>Parents see the week</h3>
         <p>A Sunday statement lists every top-up and every cash-out.</p>
       </div>
@@ -180,21 +180,21 @@ DOM order is text then visual so screen readers and mobile get the argument befo
 
 ## 6. Sticker note beside the main claim
 
-**Job:** add one human aside that makes the brand feel like people. **Anchor:** `sticker--pink`.
-**Mobile:** sticker sits above the paragraph, not floated.
+**Job:** add one human aside that makes the brand feel like people. **Anchor:** `mc-chip--blush`.
+**Mobile:** mc-chip sits above the paragraph, not floated.
 
 ```html
 <div class="panel stack">
-  <span class="sticker sticker--pink">Ships Thursdays</span>
+  <span class="mc-chip mc-chip--blush">Ships Thursdays</span>
   <p>Makers pack on Thursday morning. If your order goes in after Wednesday night, it leaves in the next round.</p>
   <p class="muted">Tracking lands by Saturday, and a hand-written card goes in every parcel.</p>
 </div>
 ```
 
-A sticker is three words at most. It adds a detail, not a claim, and never repeats a number the body
+A mc-chip is three words at most. It adds a detail, not a claim, and never repeats a number the body
 already states.
 
-**Never:** stickers as bullet points. That is what `check` and `dot` are for.
+**Never:** mc-chips as bullet points. That is what `check` and `dot` are for.
 
 ---
 
@@ -233,7 +233,7 @@ three believable.
 
 ## 8. Pricing trio with one recommended plan
 
-**Job:** let a visitor choose in under ten seconds. **Anchor:** middle plan as `chunky-card--yellow`.
+**Job:** let a visitor choose in under ten seconds. **Anchor:** middle plan as `mc-card--yuzu`.
 **Mobile:** recommended plan first on screen, DOM order stays ascending by price.
 
 ```html
@@ -249,7 +249,7 @@ three believable.
         </ul>
         <a class="btn btn--quiet btn--block" href="#signup">Start Solo</a>
       </article>
-      <article class="plan card chunky-card chunky-card--yellow">
+      <article class="plan card mc-card mc-card--yuzu">
         <span class="badge">Most cafés pick this</span>
         <h3>Group of three</h3>
         <p class="price">$32 <span>a month</span></p>
@@ -281,13 +281,13 @@ a starting figure.
 
 ## 9. Quote card with a real detail
 
-**Job:** corroborate the claim with one named person. **Anchor:** `quote` on `chunky-card--mint`.
+**Job:** corroborate the claim with one named person. **Anchor:** `quote` on `mc-card--mint`.
 **Mobile:** attribution stacks under the quote.
 
 ```html
 <section class="section-sm">
   <div class="container">
-    <blockquote class="quote chunky-card chunky-card--mint">
+    <blockquote class="quote mc-card mc-card--mint">
       <p>"We published the rota on Sunday night and by Monday breakfast two swaps had sorted themselves out. I have not written the rota out on paper since March."</p>
       <footer>Ines Duarte, owner, Marlow's on Bridge Street</footer>
     </blockquote>
@@ -302,21 +302,21 @@ place, all three.
 
 ---
 
-## 10. Name strip in a marquee
+## 10. Name strip in a mc-ticker
 
-**Job:** show who is already here without "trusted by thousands". **Anchor:** `marquee` row of
-`sticker` names. **Mobile:** speed halves; the row pauses on hover and on focus.
+**Job:** show who is already here without "trusted by thousands". **Anchor:** `mc-ticker` row of
+`mc-chip` names. **Mobile:** speed halves; the row pauses on hover and on focus.
 
 ```html
 <section class="section-sm" aria-label="Partner shelters">
   <div class="container">
     <p class="muted">Fostered with</p>
-    <div class="marquee">
-      <span class="sticker sticker--mint">Mill Lane</span>
-      <span class="sticker sticker--sky">Barrow Pound</span>
-      <span class="sticker sticker--yellow">Hollow Farm</span>
-      <span class="sticker sticker--pink">St Anne's</span>
-      <span class="sticker sticker--mint">Copperfield</span>
+    <div class="mc-ticker">
+      <span class="mc-chip mc-chip--mint">Mill Lane</span>
+      <span class="mc-chip mc-chip--sky">Barrow Pound</span>
+      <span class="mc-chip mc-chip--yuzu">Hollow Farm</span>
+      <span class="mc-chip mc-chip--blush">St Anne's</span>
+      <span class="mc-chip mc-chip--mint">Copperfield</span>
     </div>
   </div>
 </section>
@@ -324,7 +324,7 @@ place, all three.
 
 The duplicated set that makes the loop seamless carries `aria-hidden="true"`.
 
-**Never:** putting the only path to a needed link inside a marquee; moving targets are hard to click
+**Never:** putting the only path to a needed link inside a mc-ticker; moving targets are hard to click
 and harder to focus.
 
 ---
@@ -365,13 +365,13 @@ instead of a fact.
 
 ## 12. Objection band with a checklist
 
-**Job:** handle a worry specific to the category. **Anchor:** `chunky-card--sky` with a `check` list.
+**Job:** handle a worry specific to the category. **Anchor:** `mc-card--sky` with a `check` list.
 **Mobile:** checklist stacks with 12px between items.
 
 ```html
 <section class="section">
   <div class="container">
-    <div class="chunky-card chunky-card--sky">
+    <div class="mc-card mc-card--sky">
       <h2>"Will my child see adverts?"</h2>
       <p>Sprout has no adverts, no chat and no in-app purchases. Here is exactly what a nine-year-old sees.</p>
       <ul class="check">
@@ -395,7 +395,7 @@ details a parent can check.
 ## 13. Before and after pair
 
 **Job:** make a change visible without a video. **Anchor:** `grid grid-2`; left plain card, right
-`chunky-card--mint`. **Mobile:** both stacked, labels above each.
+`mc-card--mint`. **Mobile:** both stacked, labels above each.
 
 ```html
 <section class="section">
@@ -407,7 +407,7 @@ details a parent can check.
         <h3>Nine half-used jars</h3>
         <p>Three substitutions, a shop halfway through, and the bay leaf nobody owns.</p>
       </div>
-      <div class="card chunky-card chunky-card--mint">
+      <div class="card mc-card mc-card--mint">
         <span class="badge">After</span>
         <h3>Twelve ingredients, one card</h3>
         <p>Everything measured to the gram. The miso comes in a 30g jar that fits in a drawer.</p>
@@ -459,15 +459,15 @@ is one percent.
   <div class="container">
     <div class="section-head"><h2>Eight rooms on the noticeboard</h2></div>
     <div class="grid grid-3">
-      <article class="card chunky-hover">
+      <article class="card mc-lift">
         <h3><span class="dot"></span> Borrow &amp; Lend</h3>
         <p>Ladders, drills and a carpet cleaner, lent on trust. 214 members</p>
       </article>
-      <article class="card chunky-hover">
+      <article class="card mc-lift">
         <h3><span class="dot"></span> Lost cats</h3>
         <p>41 cats found and returned since January. 380 members</p>
       </article>
-      <article class="card chunky-hover">
+      <article class="card mc-lift">
         <h3><span class="dot"></span> Compost rota</h3>
         <p>Two wheelie bins, one shared key, a Tuesday pickup. 96 members</p>
       </article>
@@ -560,24 +560,24 @@ and useful.
 ## 18. Product card grid with stock hints
 
 **Job:** sell objects with enough detail that clicking feels safe. **Anchor:** `grid grid-3`,
-`chunky-hover`, one `badge` for low stock. **Mobile:** two columns at 520px, one below 380px.
+`mc-lift`, one `badge` for low stock. **Mobile:** two columns at 520px, one below 380px.
 
 ```html
 <section class="section" id="this-week">
   <div class="container">
     <div class="grid grid-3">
-      <article class="card chunky-hover" data-craft="ceramics">
+      <article class="card mc-lift" data-craft="ceramics">
         <span class="badge">3 left</span>
         <h3>Soot Jam bowl</h3>
         <p>Stoneware, 18cm, glazed in a smoke grey that darkens with use.</p>
         <p><strong>$34</strong> · Wren Pottery</p>
       </article>
-      <article class="card chunky-hover" data-craft="textiles">
+      <article class="card mc-lift" data-craft="textiles">
         <h3>Linen tea towel</h3>
         <p>Washed twice before it ships so it hangs soft from the first day.</p>
         <p><strong>$18</strong> · Hearth &amp; Reed</p>
       </article>
-      <article class="card chunky-hover" data-craft="wood">
+      <article class="card mc-lift" data-craft="wood">
         <span class="badge">Maker's pick</span>
         <h3>Beech spatula</h3>
         <p>Hand-shaped, oiled with food-safe walnut oil, 32cm long.</p>
@@ -630,14 +630,14 @@ real choice.
 
 ## 20. Closing band with one action
 
-**Job:** end the page on a single next step. **Anchor:** `chunky-card--mint` in `section-sm`.
+**Job:** end the page on a single next step. **Anchor:** `mc-card--mint` in `section-sm`.
 **Mobile:** button goes `btn--block`.
 
 ```html
 <section class="section-sm" id="closing">
   <div class="container">
-    <div class="chunky-card chunky-card--mint">
-      <span class="sticker sticker--sky">Every Sunday</span>
+    <div class="mc-card mc-card--mint">
+      <span class="mc-chip mc-chip--sky">Every Sunday</span>
       <h2>Sunday walks start at ten.</h2>
       <p>Nine shelters, twelve dogs this week, and a gate that opens at 9:45.</p>
       <div class="btn-row">
@@ -804,7 +804,7 @@ paragraph.
 ## 25. Two-column contact and address block
 
 **Job:** make it easy to turn up or write in. **Anchor:** `grid grid-2` with a plain `panel` and a
-`chunky-card--blush`. **Mobile:** the address card comes second in DOM and second on screen.
+`mc-card--blush`. **Mobile:** the address card comes second in DOM and second on screen.
 
 ```html
 <section class="section" id="visit">
@@ -819,8 +819,8 @@ paragraph.
         </dl>
         <a class="btn btn--quiet" href="#contact-form">Send a message</a>
       </div>
-      <div class="chunky-card chunky-card--blush">
-        <span class="sticker sticker--yellow">Look for the green awning</span>
+      <div class="mc-card mc-card--blush">
+        <span class="mc-chip mc-chip--yuzu">Look for the green awning</span>
         <h2>Come in</h2>
         <p>34 Bridge Street, Derby DE1 3AB. Ten minutes from the station, two minutes from the market.</p>
         <p class="muted">Step-free entrance on Bridge Lane; the wide door is kept unlocked.</p>
@@ -857,7 +857,7 @@ assembled. Check a page by squinting: no two adjacent blocks should read as the 
 |---|---|
 | One idea per section | The section answers exactly one question from its heading. |
 | Heading level | Page has one `h1`; every section starts at `h2`, cards use `h3`. |
-| Anchor rotation | No two adjacent sections share a chunky-card colour. |
+| Anchor rotation | No two adjacent sections share a mc-card colour. |
 | Buttons | One primary action per section; every `<button>` has a `type`. |
 | Labels | Every input has a visible `<label for>`; hints use `aria-describedby`. |
 | Live regions | Counters and summaries that change carry `aria-live="polite"`. |

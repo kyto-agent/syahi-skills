@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings · raseed</title>
+<meta name="description" content="a warm paper planner with razor grid lines, ember-orange marks and a calendar that shows the day">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../references/tokens.css">
+<link rel="stylesheet" href="../references/components.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav__inner container">
+    <a class="nav__brand" href="examples/landing.html">raseed<b>.</b></a>
+    <nav class="nav__links" aria-label="Primary"><a href="examples/index.html">Product</a><a href="examples/pricing.html">Pricing</a><a href="examples/dashboard.html">Dashboard</a><a href="examples/docs.html">Docs</a></nav>
+    <div class="nav__cta"><a class="btn btn--secondary btn--sm" href="examples/signin.html">Sign in</a><a class="btn btn--primary btn--sm" href="examples/pricing.html">Start free</a></div>
+  </div>
+</header>
+<main id="main" class="container section-sm" style="max-width:54rem">
+  <h1 class="t-h1">settings</h1>
+  <p class="t-lede" style="margin-top:10px">Reminder schedule, sender identity and account controls.</p>
+  <div class="tabs" role="tablist" aria-label="Settings sections" style="margin-top:22px">
+    <button class="tab" role="tab" aria-selected="true" aria-controls="p-rem" id="t-rem" type="button">Reminders</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="p-send" id="t-send" type="button">Sender</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="p-bill" id="t-bill" type="button">Billing</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="p-danger" id="t-danger" type="button">Danger zone</button>
+  </div>
+  <div class="tabpanel" id="p-rem" role="tabpanel" aria-labelledby="t-rem">
+    <form class="form panel" novalidate>
+      <div class="field-row">
+        <div class="field">
+          <label class="field__label" for="r1">First reminder</label>
+          <select class="select" id="r1"><option>On the due date</option><option selected>2 days before due date</option><option>3 days after due date</option></select>
+        </div>
+        <div class="field">
+          <label class="field__label" for="r2">Second reminder</label>
+          <select class="select" id="r2"><option>2 days after first</option><option selected>7 days after first</option><option>14 days after first</option></select>
+        </div>
+        <div class="field">
+          <label class="field__label" for="r3">Final reminder</label>
+          <select class="select" id="r3"><option>7 days after second</option><option selected>14 days after second</option></select>
+        </div>
+      </div>
+      <div class="field">
+        <label class="field__label" for="sig">Signature on every reminder</label>
+        <textarea class="textarea" id="sig" rows="3">Thanks,
+Priya Fernandes · Studio Oak</textarea>
+        <p class="field__hint">Plain text only. Replies go to the invoice thread, not to this address.</p>
+      </div>
+      <label class="check"><input type="checkbox" checked> <span class="check__text">Stop all reminders as soon as payment is recorded</span></label>
+      <label class="check"><input type="checkbox"> <span class="check__text">Add a 1.5% late fee after the final reminder</span></label>
+      <div class="btn-row"><button class="btn btn--primary" type="submit">Save schedule</button><button class="btn btn--secondary" type="reset">Discard</button></div>
+    </form>
+  </div>
+  <div class="tabpanel" id="p-send" role="tabpanel" aria-labelledby="t-send" hidden>
+    <div class="panel">
+      <h2 class="t-h3">Sender identity</h2>
+      <p class="t-sm t-muted" style="margin-top:8px">Reminders go out from <strong>billing@studiaoak.com</strong>, verified on March 2. SPF and DKIM both pass.</p>
+      <div class="facts" style="margin-top:16px"><div class="fact"><b>Pass</b><span>SPF record</span></div><div class="fact"><b>Pass</b><span>DKIM signature</span></div><div class="fact"><b>1 domain</b><span>connected</span></div></div>
+      <button class="btn btn--secondary" type="button" style="margin-top:18px">Change sender</button>
+    </div>
+  </div>
+  <div class="tabpanel" id="p-bill" role="tabpanel" aria-labelledby="t-bill" hidden>
+    <div class="panel"><h2 class="t-h3">Starter · $0</h2><p class="t-sm t-muted" style="margin-top:8px">Three active clients, unlimited invoices. No card on file.</p><a class="btn btn--primary" href="pricing.html" style="margin-top:14px">Compare plans</a></div>
+  </div>
+  <div class="tabpanel" id="p-danger" role="tabpanel" aria-labelledby="t-danger" hidden>
+    <div class="panel" style="border-color:var(--danger)">
+      <h2 class="t-h3">Delete workspace</h2>
+      <p class="t-sm t-muted" style="margin-top:8px">Removes invoices, clients and reminder history. This cannot be undone.</p>
+      <button class="btn btn--danger" type="button" style="margin-top:14px">Delete workspace</button>
+    </div>
+  </div>
+  <div class="toast" role="status" style="margin-top:24px"><div class="toast__body"><p class="toast__title">Schedule saved</p><p>Reminders now go out 2 days before, then 7 and 14 days later.</p></div></div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="nav__brand" href="examples/landing.html">raseed<b>.</b></a>
+        <p class="t-sm t-muted" style="margin-top:12px;max-width:28ch">Invoicing for people who would rather not email about money. Three clients free, forever.</p>
+      </div>
+      <div><p class="footer__title">Product</p><ul class="footer__links"><li><a href="#how">How reminders work</a></li><li><a href="examples/pricing.html">Pricing</a></li><li><a href="examples/dashboard.html">Dashboard</a></li><li><a href="examples/changelog.html">Changelog</a></li></ul></div><div><p class="footer__title">Company</p><ul class="footer__links"><li><a href="examples/customers.html">Customers</a></li><li><a href="examples/docs.html">Docs</a></li><li><a href="examples/article.html">Journal</a></li><li><a href="#status">Status</a></li></ul></div><div><p class="footer__title">Support</p><ul class="footer__links"><li><a href="examples/docs.html">Help centre</a></li><li><a href="examples/settings.html">Settings</a></li><li><a href="examples/signin.html">Sign in</a></li><li><a href="examples/404.html">404 page</a></li></ul></div>
+    </div>
+    <div class="footer__legal">
+      <span>© 2027 raseed. Made for freelancers.</span>
+      <span>Terms · Privacy · Security</span>
+    </div>
+  </div>
+</footer>
+<script>
+  (function(){
+    var btn = document.querySelector('[data-reminder]');
+    if (btn) btn.addEventListener('click', function(){
+      var status = document.querySelector('[data-reminder-status]');
+      if (status) { status.innerHTML = '<i class="dot dot--ok"></i>Reminder sent just now'; }
+      btn.disabled = true; btn.textContent = 'Reminder sent';
+      var toast = document.querySelector('[data-live-toast]');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'toast'; toast.setAttribute('role', 'status'); toast.setAttribute('data-live-toast', '');
+        toast.innerHTML = '<div class="toast__body"><p class="toast__title">Reminder queued</p><p>Northline Coffee gets it at 09:40. It stops if they pay first.</p></div>';
+        document.body.appendChild(toast);
+      }
+      toast.hidden = false;
+      setTimeout(function(){ toast.hidden = true; }, 5000);
+    });
+    var toggle = document.querySelector('[data-theme-toggle]');
+    if (toggle) toggle.addEventListener('click', function(){
+      var dark = document.documentElement.dataset.theme === 'dark';
+      document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('raseed-theme', dark ? 'light' : 'dark'); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>

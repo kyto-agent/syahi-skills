@@ -8,29 +8,27 @@ Every token variable, component class, variant and JavaScript hook in this skill
 
 | variable | value |
 |---|---|
-| `--mc-cream` | `#fff9f2` |
-| `--mc-paper` | `#fff3e6` |
+| `--mc-cream` | `#fffbf5` |
+| `--mc-paper` | `#fff5ea` |
 | `--mc-white` | `#ffffff` |
-| `--mc-ink` | `#241b2f` |
-| `--mc-ink-2` | `#5b4b6b` |
-| `--mc-mute` | `#75637f` |
-| `--mc-line` | `#f0e2d4` |
-| `--mc-line-strong` | `#e3cdb8` |
-| `--mc-berry` | `#c41f45` |
+| `--mc-ink` | `#1f1633` |
+| `--mc-ink-2` | `#5b4d70` |
+| `--mc-mute` | `#6f6482` |
+| `--mc-line` | `#f1e5d8` |
+| `--mc-line-strong` | `#e2d1bf` |
+| `--mc-berry` | `#c21a3d` |
 | `--mc-berry-fill` | `#e11d48` |
 | `--mc-on-berry` | `#ffffff` |
-| `--mc-yuzu` | `#ffc93c` |
-| `--mc-matcha` | `#2fb67a` |
-| `--mc-sky` | `#3d8bff` |
-| `--mc-grape` | `#8b5cf6` |
-| `--mc-tangerine` | `#ff8a3d` |
-| `--mc-mint` | `#8ee0c0` |
-| `--mc-blush` | `#ffd6e0` |
+| `--mc-yuzu` | `#ffc53d` |
+| `--mc-tint-yuzu` | `#fff4d6` |
+| `--mc-tint-mint` | `#e7f9f2` |
+| `--mc-tint-blush` | `#ffe9ee` |
+| `--mc-tint-sky` | `#e8f2ff` |
 | `--mc-ok` | `#17804f` |
 | `--mc-warn` | `#a1550a` |
 | `--mc-danger` | `#c9243f` |
 | `--mc-radius` | `14px` |
-| `--mc-radius-panel` | `24px` |
+| `--mc-radius-panel` | `22px` |
 | `--mc-spring` | `cubic-bezier(.34,1.56,.64,1)` |
 | `--mc-spring-soft` | `cubic-bezier(.22,1.2,.36,1)` |
 
@@ -75,7 +73,7 @@ Every token variable, component class, variant and JavaScript hook in this skill
 | `--label-transform` | uppercase |
 | `--label-tracking` | .08em |
 | `--sp-1` | 4px |
-| `--space-section` | 112px |
+| `--space-section` | 104px |
 | `--space-section-sm` | 64px |
 | `--container` | 70rem |
 | `--grid-cols` | 12 |
@@ -84,31 +82,31 @@ Every token variable, component class, variant and JavaScript hook in this skill
 | `--gutter-x` | 24px |
 | `--touch-min` | 44px |
 | `--dur-state` | 200ms |
-| `--dur-enter` | 520ms |
+| `--dur-enter` | 420ms |
 | `--dur-press` | 140ms |
 | `--ease-state` | ease-out |
 | `--ease-enter` | cubic-bezier(.22,1.2,.36,1) |
 | `--radius-ctl` | 14px |
-| `--radius-panel` | 24px |
+| `--radius-panel` | 22px |
 | `--radius-pill` | 999px |
-| `--ctl-h` | 48px |
-| `--btn-h` | 48px |
-| `--btn-px` | 24px |
+| `--ctl-h` | 44px |
+| `--btn-h` | 44px |
+| `--btn-px` | 20px |
 | `--btn-weight` | 600 |
 | `--btn-transform` | none |
 | `--btn-tracking` | 0 |
-| `--btn-bg` | var(--mc-berry) |
-| `--btn-hover-bg` | var(--mc-berry) |
+| `--btn-bg` | var(--mc-berry-fill) |
+| `--btn-hover-bg` | var(--mc-berry-fill) |
 | `--btn2-bg` | var(--mc-white) |
-| `--btn2-hover-bg` | var(--mc-yuzu) |
+| `--btn2-hover-bg` | var(--mc-tint-yuzu) |
 | `--card-bg` | var(--mc-white) |
-| `--modal-radius` | 24px |
+| `--modal-radius` | 22px |
 | `--input-bg` | var(--mc-white) |
-| `--banner-bg` | #241b2f |
-| `--shadow-dropdown` | 0 16px 40px rgba(36,27,47,.16) |
-| `--shadow-toast` | 0 12px 30px rgba(36,27,47,.16) |
-| `--shadow-dialog` | 0 28px 70px rgba(36,27,47,.24) |
-| `--backdrop` | rgba(36,27,47,.5) |
+| `--banner-bg` | #1f1633 |
+| `--shadow-dropdown` | 0 16px 40px rgba(31,22,51,.14) |
+| `--shadow-toast` | 0 12px 30px rgba(31,22,51,.14) |
+| `--shadow-dialog` | 0 28px 70px rgba(31,22,51,.22) |
+| `--backdrop` | rgba(31,22,51,.5) |
 | `--focus-w` | 3px |
 | `--z-base` | 0 |
 
@@ -270,19 +268,18 @@ These classes are defined in the mochi section of `components.css` and carry the
 
 | class | what it does |
 |---|---|
-| `.blob-field / .blob / .blob--1 .blob--2 .blob--3` | floating pastel blobs behind content |
-| `.hero-pop` | pop hero section |
-| `.sticker / .sticker--pink / .sticker--mint` | rotated sticker badges with hard ink shadow |
-| `.sticker-row` | wrapping sticker group |
-| `.chunky-card / .chunky-card--yellow / --mint / --blush / --sky` | outlined chunky card with hard shadow |
-| `.chunky-hover` | lift on hover, push on active |
-| `.berry-underline` | hand-drawn yuzu underline on a keyword |
-| `.squish` | spring scale on hover and press |
-| `.marquee / .marquee__track` | looping yuzu ticker band |
-| `.mochi-dots` | three bouncing loading dots |
-| `.mc-pill-tab` | pill tab with berry selected state |
-| `.pop-in` | spring entry animation |
-| `.wiggle` | small rotate wiggle on hover |
+| `.mc-hero` | soft hero section on cream with aura behind |
+| `.mc-aura / .mc-aura--a / --b / --c` | blurred tint auras that drift slowly |
+| `.mc-chip / .mc-chip--yuzu / --mint / --blush / --sky` | flat tinted fact pills, straight and hairline bordered |
+| `.mc-chip-row` | wrapping chip group |
+| `.mc-card / .mc-card--yuzu / --mint / --blush / --sky` | soft card with hairline border and layered shadow |
+| `.mc-lift` | 3px straight lift and deeper shadow on hover, settles on press |
+| `.mc-mark` | soft yuzu highlight bar under a keyword |
+| `.mc-tabs / .mc-tab` | pill tab group with white selected state |
+| `.mc-dots` | three gentle loading dots |
+| `.mc-ticker / .mc-ticker__track` | quiet paper ticker strip, pauses on hover |
+| `.mc-band` | dark plum closing band with yuzu button |
+| `.mc-note` | yuzu tinted callout panel |
 
 ## 5. Import order
 

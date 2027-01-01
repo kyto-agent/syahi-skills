@@ -2,7 +2,7 @@
 
 A worked audit of `examples/landing.html` in the mochi style, showing how to write review findings that someone can act on. Use the same table shape for any page.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## How to run an audit
 

@@ -2,7 +2,7 @@
 
 41 complete compositions built from the mochi tokens and components. Each block is more than a single component: it is a piece of a page you can paste whole. Add the CSS given after the main stylesheet only when the block needs layout rules the components do not carry.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 Rules of assembly: one primary action per block, all colours through semantic aliases, no new font sizes, all spacing from the token scale. When a block includes a script hook (dialog, copy, toast), include the matching snippet from `scripts.md`.
 
@@ -67,7 +67,7 @@ One invoice at a glance on a dashboard or client page.
 </article>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 2. Reminder timeline
 
@@ -87,7 +87,7 @@ The history of sends and client replies for one invoice.
 .timeline__item::before{content:"";position:absolute;left:-22px;top:4px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 3. Plan usage meter
 
@@ -104,7 +104,7 @@ How much of a limit a workspace has used, with a path to upgrade.
 </section>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 4. Stat row with deltas
 
@@ -123,7 +123,7 @@ Four dashboard numbers, each with comparison text.
 .t-success{color:var(--ok)}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 5. Filter bar
 
@@ -143,7 +143,7 @@ Search plus status filter above a table, with result count.
 .filter-bar .select{flex:0 0 auto;min-width:150px}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 6. Bulk action bar
 
@@ -160,7 +160,7 @@ Appears when rows are selected in a table.
 .bulk-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px;border:1px solid var(--line);border-radius:var(--radius-ctl);background:var(--surface)}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 7. Command palette
 
@@ -180,7 +180,7 @@ Quick jump to pages or invoices with the keyboard.
 .palette{max-width:32rem;padding:10px}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 8. Confirm send dialog
 
@@ -196,7 +196,7 @@ One decision before sending a reminder immediately.
 
 Script: Open with showModal; the data-close script in javascript.md closes and returns focus.
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 9. Empty filtered results
 
@@ -211,7 +211,7 @@ When a filter matches nothing, unlike an account with no invoices.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 10. Inline form with error summary
 
@@ -229,7 +229,7 @@ A form where several fields failed; summary at the top links to each field.
 </form>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 11. Invoice line items + totals
 
@@ -252,7 +252,7 @@ The core of an invoice detail page.
 </section>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 12. Client summary card
 
@@ -268,7 +268,7 @@ Contact facts and last reply for the client on an invoice.
 </section>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 13. Split payment note
 
@@ -282,7 +282,7 @@ Acknowledging a client's request without changing the schedule.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 14. Plan card with annual toggle
 
@@ -298,7 +298,7 @@ Monthly and yearly prices for one plan.
 </article>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 15. Comparison table header sticky
 
@@ -320,7 +320,7 @@ A long plan comparison that keeps its header visible.
 .compare thead th{position:sticky;top:0;background:var(--surface);z-index:2}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 16. Testimonial with result badge
 
@@ -334,7 +334,7 @@ A quote tied to a measurable outcome.
 </figure>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 17. Team grid
 
@@ -348,7 +348,7 @@ Three to six people with initials, role and one line.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 18. Feature comparison bullets
 
@@ -367,7 +367,7 @@ What a plan includes, as a compact checklist.
 .checklist{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 19. Onboarding checklist
 
@@ -385,7 +385,7 @@ Three setup steps on a fresh workspace, each with a state.
 </section>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 20. Banner with countdown
 
@@ -395,7 +395,7 @@ A time-limited event with an explicit end date, not fake scarcity.
 <div class="banner"><p><strong>March close</strong> · early pricing for Pro ends April 2</p><a href="pricing.html">See plans</a></div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 21. Search no-results
 
@@ -410,7 +410,7 @@ Docs or help search with nothing found.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 22. Verification badge panel
 
@@ -425,7 +425,7 @@ Security page showing what is active.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 23. Accordion FAQ with schema note
 
@@ -443,7 +443,7 @@ FAQ items with answers in plain text and a note that structured data is separate
 .faq{max-width:48rem;margin-inline:auto}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 24. Table footer totals
 
@@ -466,7 +466,7 @@ A totals row under a ledger table.
 .table tfoot th,.table tfoot td{font-weight:600;border-top:1px solid var(--line-2)}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 25. Toast stack
 
@@ -482,7 +482,7 @@ Up to two toasts stacked at the bottom right on desktop, full width on mobile.
 .toasts{position:fixed;right:18px;bottom:18px;display:grid;gap:10px;z-index:var(--z-toast,60);max-width:min(360px,calc(100vw - 36px))}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 26. Inline code sample with copy
 
@@ -501,7 +501,7 @@ A command block with a copy button and a caption.
 
 Script: Adds Copy button via javascript.md pattern.
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 27. Definition list into grid
 
@@ -514,7 +514,7 @@ Compact key-value facts in two columns.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 28. Notice panel with icon
 
@@ -531,7 +531,7 @@ A quiet informational note, not an alert.
 .notice{display:flex;gap:12px;align-items:flex-start}.notice__icon{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line-2);font-size:12px;flex:none}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 29. Step wizard footer
 
@@ -549,7 +549,7 @@ Back and continue buttons with a step counter.
 .wizard-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 30. Page header with actions
 
@@ -566,7 +566,7 @@ Title, lede and actions on a product page.
 .page-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 31. Two-panel preferences
 
@@ -579,7 +579,7 @@ Simple on/off settings with explanations, no tabs.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 32. Support contact card
 
@@ -593,7 +593,7 @@ Three ways to reach the team with expected reply times.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 33. Changelog entry
 
@@ -606,7 +606,7 @@ One release with version, date, type badge and notes.
 </article>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 34. Status page service card
 
@@ -619,7 +619,7 @@ One service with live state and a short note.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 35. Error recovery panel
 
@@ -636,7 +636,7 @@ When a send fails, the reason and next step.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 36. Copyable invite link
 
@@ -654,7 +654,7 @@ Share a read-only link to one invoice with the client.
 .input-group{display:flex;gap:8px}.input-group .input{flex:1}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 37. Language and region settings
 
@@ -667,7 +667,7 @@ Two selects that affect dates and currency.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 38. Data deletion confirmation
 
@@ -682,7 +682,7 @@ A destructive flow that asks for the workspace name.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 39. Public roadmap column
 
@@ -696,7 +696,7 @@ One column of roadmap items grouped by horizon.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 40. Press colour sheet
 
@@ -710,7 +710,7 @@ Brand colours with names and values for press use.
 </div>
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## 41. Newsletter form inline
 
@@ -727,7 +727,7 @@ Email field and button in one row with a promise.
 .newsletter{display:flex;gap:24px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:28px;border:1px solid var(--line);border-radius:var(--radius-panel);background:var(--bg-2)}
 ```
 
-Check: mochi loading uses bouncing dots for delays under a second and a soft skeleton after; empty states are a chunky card with a sticker and one button. Keep the block's actions within the one-primary-per-view rule.
+Check: mochi loading uses soft dots for waits under a second and a skeleton card after that; empty states are a white mc-card with a tint chip, a plain sentence and one berry button. Keep the block's actions within the one-primary-per-view rule.
 
 ## Combining blocks on one page
 

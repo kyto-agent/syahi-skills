@@ -10,7 +10,7 @@ Use when: Any page header, compact.
 <header class="nav"><div class="nav__inner container"><a class="nav__brand" href="/">raseed<b>.</b></a><nav class="nav__links" aria-label="Primary"><a href="#ledger" aria-current="page">Ledger</a><a href="#clients">Clients</a><a href="#settings">Settings</a></nav><div class="nav__cta"><a class="btn btn--primary btn--sm" href="#new">New invoice</a></div></div></header>
 ```
 
-Style note: keep the nav white and simple; the colour comes from the page.
+Style note: keep the nav light and simple; the colour comes from the page.
 
 ## 02. Hero split with a real artifact
 
@@ -20,7 +20,7 @@ Use when: Landing first screen.
 <section class="section container"><div class="grid"><div class="span-7 stack"><p class="t-label">Invoicing for freelancers</p><h1 class="t-display">invoices that chase late payers for you.</h1><p class="t-lede">Reminders on the day you pick, from your own address.</p><div class="btn-group"><a class="btn btn--primary" href="#start">Send your first invoice</a><a class="btn btn--secondary" href="#how">See a reminder email</a></div></div><div class="span-5 card">…working ledger card…</div></div></section>
 ```
 
-Style note: wrap the artifact in a chunky-card with a 2px ink border.
+Style note: wrap the artifact in a white mc-card with a hairline border and soft shadow.
 
 ## 03. Three facts
 
@@ -30,7 +30,7 @@ Use when: Proof after hero, real numbers only.
 <div class="facts"><div class="fact"><b>3</b><span>clients free, no card</span></div><div class="fact"><b>$18,420</b><span>collected this March</span></div><div class="fact"><b>1,250</b><span>overdue, chased once</span></div></div>
 ```
 
-Style note: chunky-card tints for proof numbers.
+Style note: tinted mc-card cells in yuzu, mint and blush with mc-lift on hover.
 
 ## 04. Ledger table
 
@@ -40,7 +40,7 @@ Use when: The core product view.
 <div class="table-wrap"><table class="table table--stack"><thead><tr><th scope="col">Client</th><th scope="col">Status</th><th scope="col" class="num">Amount</th><th scope="col" class="cell-actions">Action</th></tr></thead><tbody><tr><td data-label="Client">Studio Oak <span class="mono t-muted">#0412</span></td><td data-label="Status"><span class="status"><i class="dot dot--ok"></i>Paid</span></td><td data-label="Amount" class="num">$4,800.00</td><td data-label="Action" class="cell-actions"></td></tr><tr><td data-label="Client">Northline Coffee <span class="mono t-muted">#0411</span></td><td data-label="Status"><span class="status status--warn"><i class="dot dot--warn"></i>Reminder 2 of 3</span></td><td data-label="Amount" class="num">$1,250.00</td><td data-label="Action" class="cell-actions"><button class="btn btn--secondary btn--sm" type="button">Send reminder</button></td></tr></tbody></table></div>
 ```
 
-Style note: white card with hard shadow, berry status chips.
+Style note: proof numbers in JetBrains Mono inside a white card.
 
 ## 05. Feature row of three
 
@@ -50,7 +50,7 @@ Use when: Capabilities without identical cards.
 <div class="grid grid--3"><article class="stack stack--sm"><h3 class="t-h3">Scheduled reminders</h3><p class="t-sm t-fg2">Pick a date. Raseed sends on that day from your own address and stops when the payment lands.</p></article><article class="stack stack--sm"><h3 class="t-h3">Payments</h3><p class="t-sm t-fg2">One link on every invoice. Card, bank and UPI.</p></article><article class="stack stack--sm"><h3 class="t-h3">Replies on the invoice</h3><p class="t-sm t-fg2">Every reply sits on the invoice, so nobody has to remember what was promised.</p></article></div>
 ```
 
-Style note: bio cards across the 3-up grid.
+Style note: status chips in soft tints with ink text, never colour alone.
 
 ## 06. Pricing trio
 
@@ -60,7 +60,7 @@ Use when: Three plans, one recommended.
 <div class="pricing"><div class="plan"><span class="plan__name">Starter</span><div class="plan__price">$0</div><ul class="plan__list"><li>Up to 3 clients</li><li>Scheduled reminders</li><li>CSV export</li></ul><a class="btn btn--primary" href="#start">Start free</a></div><div class="plan plan--featured"><span class="plan__name">Pro</span><div class="plan__price">$12<small> / month</small></div><ul class="plan__list"><li>Up to 50 clients</li><li>3 reminders per invoice</li><li>Card, bank and UPI</li></ul><a class="btn btn--primary" href="#start">Start 14 days free</a></div><div class="plan"><span class="plan__name">Studio</span><div class="plan__price">$29<small> / month</small></div><ul class="plan__list"><li>Unlimited clients</li><li>4 team seats</li><li>Custom reminder dates</li></ul><a class="btn btn--secondary" href="#talk">Talk to us</a></div></div>
 ```
 
-Style note: featured plan gets yuzu fill and a slight rotate.
+Style note: bio cards across the 3-up grid.
 
 ## 07. FAQ block
 
@@ -70,7 +70,7 @@ Use when: Real questions, native details.
 <div style="max-width:65ch"><details class="acc"><summary>Does it send from my own email address?</summary><div class="acc__body">Yes. Reminders go out from the address you connect, so replies come back to you and stay on the invoice.</div></details><details class="acc"><summary>What happens if a client pays between reminders?</summary><div class="acc__body">The moment the payment lands, the schedule stops. No apology email goes out.</div></details></div>
 ```
 
-Style note: details inside a white card with ink border.
+Style note: featured plan gets a yuzu tint and a berry chip, never a tilt.
 
 ## 08. Closing call to action
 
@@ -80,7 +80,7 @@ Use when: End the page with the same primary action.
 <section class="section container center"><h2 class="t-h2">stop being your own collections department.</h2><p class="t-lede center-x" style="max-width:48ch;margin-top:12px">Three clients free. No card. Set up the first reminder in a day.</p><div class="btn-group" style="justify-content:center;margin-top:24px"><a class="btn btn--primary" href="#start">Send your first invoice</a></div></section>
 ```
 
-Style note: closing band is ink with a berry squish button.
+Style note: details inside a white card with a hairline border.
 
 ## 09. Footer
 
@@ -90,7 +90,7 @@ Use when: Links, legal, product name.
 <footer class="footer"><div class="container footer__grid"><div><a class="nav__brand" href="/">raseed<b>.</b></a><p class="footer__legal">© 2027 Raseed. Invoices in USD.</p></div><nav class="footer__links" aria-label="Footer"><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="mailto:hello@raseed.app">hello@raseed.app</a></nav></div></footer>
 ```
 
-Style note: footer is quiet cream with ink links.
+Style note: closing section is the dark plum mc-band with a yuzu button.
 
 ## 10. Stat card
 
@@ -100,7 +100,7 @@ Use when: One number with context.
 <div class="card"><span class="t-label">Collected this March</span><div class="stat__value">$18,420</div><span class="stat__label">12 invoices, 3 clients</span></div>
 ```
 
-Style note: keep the nav white and simple; the colour comes from the page.
+Style note: footer is quiet cream with ink links.
 
 ## 11. Form field with error
 
@@ -110,7 +110,7 @@ Use when: Any form, validated.
 <div class="field is-invalid"><label class="field__label" for="c-email">Billing email</label><input class="input" id="c-email" type="email" value="northline" aria-invalid="true" aria-describedby="c-email-err"><p class="field__error" id="c-email-err">Enter a full email address, like billing@northline.coffee.</p></div>
 ```
 
-Style note: wrap the artifact in a chunky-card with a 2px ink border.
+Style note: keep the nav light and simple; the colour comes from the page.
 
 ## 12. Search input
 
@@ -120,7 +120,7 @@ Use when: Filter a list.
 <form class="search" role="search"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><label class="sr-only" for="q">Search invoices</label><input class="input" id="q" type="search" placeholder="Search clients or invoice numbers"></form>
 ```
 
-Style note: chunky-card tints for proof numbers.
+Style note: wrap the artifact in a white mc-card with a hairline border and soft shadow.
 
 ## 13. Toast after an action
 
@@ -130,7 +130,7 @@ Use when: Confirm without a modal.
 <div class="toasts" role="status" aria-live="polite"><div class="toast"><div class="toast__body"><span class="toast__title">Reminder sent</span>Northline Coffee, 3 of 3.</div><button class="toast__close" type="button" aria-label="Dismiss message">×</button></div></div>
 ```
 
-Style note: white card with hard shadow, berry status chips.
+Style note: tinted mc-card cells in yuzu, mint and blush with mc-lift on hover.
 
 ## 14. Confirm dialog
 
@@ -140,7 +140,7 @@ Use when: Destructive actions.
 <dialog class="dialog" id="c-del"><div class="dialog__head"><h2 class="dialog__title">Delete invoice #0411?</h2><button class="icon-btn" type="button" aria-label="Close" onclick="c-del.close()">×</button></div><div class="dialog__body"><p>This removes the invoice and stops its reminders. This cannot be undone.</p></div><div class="dialog__foot"><button class="btn btn--secondary" type="button" onclick="c-del.close()">Cancel</button><button class="btn btn--danger" type="button">Delete invoice</button></div></dialog>
 ```
 
-Style note: bio cards across the 3-up grid.
+Style note: proof numbers in JetBrains Mono inside a white card.
 
 ## 15. Empty state
 
@@ -150,7 +150,7 @@ Use when: A list with nothing in it yet.
 <div class="empty"><div class="empty__icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div><h3>No invoices yet</h3><p>Send your first invoice and it will appear here, with its reminders scheduled.</p><a class="btn btn--primary" href="#new">Send your first invoice</a></div>
 ```
 
-Style note: featured plan gets yuzu fill and a slight rotate.
+Style note: status chips in soft tints with ink text, never colour alone.
 
 ## 16. Error banner
 
@@ -160,7 +160,7 @@ Use when: Something failed, with a way out.
 <div class="alert alert--danger" role="alert"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg><div><span class="alert__title">Reminder did not send</span>The sender address is not verified. Verify it in Settings, then try again. <a href="#settings">Open settings</a></div></div>
 ```
 
-Style note: details inside a white card with ink border.
+Style note: bio cards across the 3-up grid.
 
 ## 17. Tabs with panels
 
@@ -170,7 +170,7 @@ Use when: Two views of one dataset.
 <div class="tabs" role="tablist" aria-label="Ledger views"><button class="tab" role="tab" id="ct-all" aria-controls="cp-all" aria-selected="true" type="button">All</button><button class="tab" role="tab" id="ct-due" aria-controls="cp-due" aria-selected="false" tabindex="-1" type="button">Due</button></div><div class="tabpanel" role="tabpanel" id="cp-all" aria-labelledby="ct-all">…</div><div class="tabpanel" role="tabpanel" id="cp-due" aria-labelledby="ct-due" hidden>…</div>
 ```
 
-Style note: closing band is ink with a berry squish button.
+Style note: featured plan gets a yuzu tint and a berry chip, never a tilt.
 
 ## 18. Skeleton block
 
@@ -180,7 +180,7 @@ Use when: While the ledger loads.
 <div class="card" aria-busy="true"><div class="skeleton skeleton--title"></div><div class="skeleton skeleton--text"></div><div class="skeleton skeleton--text skeleton--w-75"></div></div>
 ```
 
-Style note: footer is quiet cream with ink links.
+Style note: details inside a white card with a hairline border.
 
 ## 19. Keyboard hint
 
@@ -190,7 +190,7 @@ Use when: Shortcuts next to a command.
 <span class="t-sm t-muted">Search</span> <span class="kbd">⌘</span><span class="kbd">K</span>
 ```
 
-Style note: keep the nav white and simple; the colour comes from the page.
+Style note: closing section is the dark plum mc-band with a yuzu button.
 
 ## 20. Code block with copy
 
@@ -200,7 +200,7 @@ Use when: Install command or API sample.
 <div class="code"><button class="copy-btn" type="button">Copy</button>npm i -g raseed</div>
 ```
 
-Style note: wrap the artifact in a chunky-card with a 2px ink border.
+Style note: footer is quiet cream with ink links.
 
 ## 21. Badge row
 
@@ -210,7 +210,7 @@ Use when: Statuses and categories.
 <div class="cluster"><span class="badge">Draft</span><span class="badge badge--ok">Paid</span><span class="badge badge--warn">Due</span><span class="badge badge--danger">Overdue</span></div>
 ```
 
-Style note: chunky-card tints for proof numbers.
+Style note: keep the nav light and simple; the colour comes from the page.
 
 ## 22. Progress bar
 
@@ -220,7 +220,7 @@ Use when: A completion meter.
 <div class="progress" role="progressbar" aria-valuenow="6" aria-valuemin="0" aria-valuemax="10" aria-label="Setup complete"><div class="progress__bar" style="width:60%"></div></div>
 ```
 
-Style note: white card with hard shadow, berry status chips.
+Style note: wrap the artifact in a white mc-card with a hairline border and soft shadow.
 
 ## 23. Pagination
 
@@ -230,7 +230,7 @@ Use when: Lists with pages.
 <nav class="pager" aria-label="Ledger pages"><a href="#p" rel="prev">← Prev</a><a href="#p1" aria-current="page">1</a><a href="#p2">2</a><a href="#p3">3</a><a href="#p2" rel="next">Next →</a></nav>
 ```
 
-Style note: bio cards across the 3-up grid.
+Style note: tinted mc-card cells in yuzu, mint and blush with mc-lift on hover.
 
 ## 24. Button group with menu
 
@@ -240,7 +240,7 @@ Use when: Overflow actions.
 <details class="menu"><summary class="btn btn--secondary">More actions</summary><div class="menu__panel"><button class="menu__item" type="button">Duplicate</button><button class="menu__item" type="button">Download PDF</button><div class="menu__sep"></div><button class="menu__item menu__item--danger" type="button">Delete invoice</button></div></details>
 ```
 
-Style note: featured plan gets yuzu fill and a slight rotate.
+Style note: proof numbers in JetBrains Mono inside a white card.
 
 ## Wiring notes
 

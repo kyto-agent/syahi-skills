@@ -1,0 +1,53 @@
+{
+ "name": "pebble",
+ "hexAllow": [
+  "#fff8f3",
+  "#ffffff",
+  "#f6efe9",
+  "#1e1b2e",
+  "#4f4a63",
+  "#686078",
+  "#ece2d9",
+  "#d8c9bc",
+  "#6c4cf1",
+  "#5334cc",
+  "#ffd9c2",
+  "#c9f2e2",
+  "#d6e8ff",
+  "#fff0b8",
+  "#157a45",
+  "#8a5300",
+  "#b3261a"
+ ],
+ "banned": [
+  {
+   "id": "purple-slop",
+   "pattern": "#(?:7c3aed|8b5cf6|a855f7|6366f1|3b82f6|2563eb)\\b",
+   "why": "pebble uses violet #6c4cf1 only; no extra blues or purples"
+  },
+  {
+   "id": "hard-offset-shadow",
+   "pattern": "box-shadow:[^;]*\\b0\\s+[3-9]px\\s+0\\s+",
+   "why": "soft layered shadows only"
+  },
+  {
+   "id": "rotated-element",
+   "pattern": "transform:\\s*rotate",
+   "why": "nothing tilts"
+  },
+  {
+   "id": "emoji-bullet",
+   "pattern": "(?:^|\\n)\\s*[-*]\\s*[\\u{1F300}-\\u{1FAFF}\\u{2700}-\\u{27BF}]",
+   "why": "emoji as a bullet marker"
+  },
+  {
+   "id": "slogan-copy",
+   "pattern": "(?:empower your|supercharge|get started today|built for the modern|fast\\. secure\\. simple|unlock your potential)",
+   "why": "slogan copy"
+  }
+ ],
+ "requires": {
+  "reducedMotion": "prefers-reduced-motion",
+  "focusVisible": ":focus-visible"
+ }
+}

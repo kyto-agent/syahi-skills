@@ -168,7 +168,7 @@ Every page includes this block verbatim in its stylesheet (it is already in `tok
 }
 ```
 
-Under reduced motion: confetti does not fire, the marquee stops and shows the full strip, blobs stay still, reveals show final positions, typing output appears whole, smooth scroll is disabled. Nothing becomes unreachable.
+Under reduced motion: the marquee, shimmer and glows stop and show their rest state, decorative auras stay still, reveals show final positions, typing output appears whole, smooth scroll is disabled. Nothing becomes unreachable.
 
 ## 7. Testing
 
@@ -177,7 +177,7 @@ Under reduced motion: confetti does not fire, the marquee stops and shows the fu
 | press | hold mouse on the primary button on touch and desktop | visual feedback on pointer-down within one frame |
 | hover | move across every control | colour or underline shifts, pointer target does not move |
 | focus | Tab through the whole page | focus ring visible on every control, order logical |
-| reduced motion | emulate `prefers-reduced-motion: reduce` in DevTools | all content visible, no loops, no confetti |
+| reduced motion | emulate `prefers-reduced-motion: reduce` in DevTools | all content visible, no loops or glow motion |
 | slow network | throttle to Slow 3G and reload | skeletons match the final layout, text reflows without a jump |
 | repeated clicks | click the primary action twice quickly | second click works or is visibly disabled with a reason, never a stuck spinner |
 

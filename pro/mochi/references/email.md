@@ -2,7 +2,7 @@
 
 The four emails Raseed sends in the mochi voice, as HTML that survives email clients and as plain text. Email cannot load the token sheet, so the values are written inline from the palette below and nothing depends on CSS variables.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## Rules for email
 
@@ -17,30 +17,30 @@ The four emails Raseed sends in the mochi voice, as HTML that survives email cli
 
 | role | value |
 |---|---|
-| page background | `#fff9f2` |
-| body text | `#241b2f` |
-| secondary text | `#5b4b6b` |
-| button fill | `#c41f45` |
-| border | `#f0e2d4` |
+| page background | `#fffbf5` |
+| body text | `#1f1633` |
+| secondary text | `#5b4d70` |
+| button fill | `#c21a3d` |
+| border | `#f1e5d8` |
 
 ## Reminder 1: friendly
 
 Sent on the day chosen, usually two days before the due date. Subject: `Invoice #0411 · Northline Coffee`
 
 ```html
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff9f2;padding:24px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fffbf5;padding:24px">
   <tr><td align="center">
-    <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:1px solid #f0e2d4;border-radius:8px">
-      <tr><td style="padding:28px 28px 8px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:16px;line-height:1.6;color:#241b2f">
+    <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:1px solid #f1e5d8;border-radius:8px">
+      <tr><td style="padding:28px 28px 8px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:16px;line-height:1.6;color:#1f1633">
         <p style="margin:0 0 12px;font-weight:600;font-size:14px;letter-spacing:.02em">raseed</p>
         <p style="margin:0 0 12px">Hi Northline Coffee team,</p>
         <p style="margin:0 0 12px">A quick note that invoice #0411 for $1,250.00 is due on March 28, 2027.</p>
         <p style="margin:0 0 12px">The invoice and a payment link are here. No action needed if it is already scheduled.</p>
         <p style="margin:0 0 12px">Thanks,</p>
         <p style="margin:0 0 12px">Priya Fernandes · Studio Oak</p>
-        <p style="margin:20px 0 24px"><a href="https://raseed.app/i/0411/8f2c" style="display:inline-block;padding:12px 20px;border-radius:6px;background:#c41f45;color:#ffffff;text-decoration:none;font-weight:600">Pay invoice #0411 · $1,250.00</a></p>
+        <p style="margin:20px 0 24px"><a href="https://raseed.app/i/0411/8f2c" style="display:inline-block;padding:12px 20px;border-radius:6px;background:#c21a3d;color:#ffffff;text-decoration:none;font-weight:600">Pay invoice #0411 · $1,250.00</a></p>
       </td></tr>
-      <tr><td style="padding:0 28px 24px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:12px;line-height:1.5;color:#75637f">Sent from your own address because invoicing should not need a phone call.</td></tr>
+      <tr><td style="padding:0 28px 24px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:12px;line-height:1.5;color:#6f6482">Sent from your own address because invoicing should not need a phone call.</td></tr>
     </table>
   </td></tr>
 </table>
@@ -65,19 +65,19 @@ Pay invoice #0411 · $1,250.00: https://raseed.app/i/0411/8f2c
 Sent seven days after the first if payment has not landed. Subject: `Invoice #0411 · Northline Coffee is overdue`
 
 ```html
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff9f2;padding:24px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fffbf5;padding:24px">
   <tr><td align="center">
-    <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:1px solid #f0e2d4;border-radius:8px">
-      <tr><td style="padding:28px 28px 8px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:16px;line-height:1.6;color:#241b2f">
+    <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:1px solid #f1e5d8;border-radius:8px">
+      <tr><td style="padding:28px 28px 8px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:16px;line-height:1.6;color:#1f1633">
         <p style="margin:0 0 12px;font-weight:600;font-size:14px;letter-spacing:.02em">raseed</p>
         <p style="margin:0 0 12px">Hi Northline Coffee team,</p>
         <p style="margin:0 0 12px">Invoice #0411 for $1,250.00 was due on March 28, 2027 and is now overdue by 3 days.</p>
         <p style="margin:0 0 12px">You can pay by card or bank transfer from the link below. If something has gone wrong with the invoice, reply to this email and it lands on the invoice thread.</p>
         <p style="margin:0 0 12px">Thanks,</p>
         <p style="margin:0 0 12px">Priya Fernandes · Studio Oak</p>
-        <p style="margin:20px 0 24px"><a href="https://raseed.app/i/0411/8f2c" style="display:inline-block;padding:12px 20px;border-radius:6px;background:#c41f45;color:#ffffff;text-decoration:none;font-weight:600">Pay invoice #0411 · $1,250.00</a></p>
+        <p style="margin:20px 0 24px"><a href="https://raseed.app/i/0411/8f2c" style="display:inline-block;padding:12px 20px;border-radius:6px;background:#c21a3d;color:#ffffff;text-decoration:none;font-weight:600">Pay invoice #0411 · $1,250.00</a></p>
       </td></tr>
-      <tr><td style="padding:0 28px 24px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:12px;line-height:1.5;color:#75637f">Sent from your own address because invoicing should not need a phone call.</td></tr>
+      <tr><td style="padding:0 28px 24px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:12px;line-height:1.5;color:#6f6482">Sent from your own address because invoicing should not need a phone call.</td></tr>
     </table>
   </td></tr>
 </table>
@@ -102,19 +102,19 @@ Pay invoice #0411 · $1,250.00: https://raseed.app/i/0411/8f2c
 Sent fourteen days after the second, the last email the schedule sends. Subject: `Final reminder · Invoice #0411 · Northline Coffee`
 
 ```html
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff9f2;padding:24px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fffbf5;padding:24px">
   <tr><td align="center">
-    <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:1px solid #f0e2d4;border-radius:8px">
-      <tr><td style="padding:28px 28px 8px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:16px;line-height:1.6;color:#241b2f">
+    <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:1px solid #f1e5d8;border-radius:8px">
+      <tr><td style="padding:28px 28px 8px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:16px;line-height:1.6;color:#1f1633">
         <p style="margin:0 0 12px;font-weight:600;font-size:14px;letter-spacing:.02em">raseed</p>
         <p style="margin:0 0 12px">Hi Northline Coffee team,</p>
         <p style="margin:0 0 12px">This is the final reminder for invoice #0411 for $1,250.00, due on March 28, 2027.</p>
         <p style="margin:0 0 12px">After this, nothing else is sent from the schedule. If you have already paid, thank you and please ignore this note; payment can take a day to appear.</p>
         <p style="margin:0 0 12px">Thanks,</p>
         <p style="margin:0 0 12px">Priya Fernandes · Studio Oak</p>
-        <p style="margin:20px 0 24px"><a href="https://raseed.app/i/0411/8f2c" style="display:inline-block;padding:12px 20px;border-radius:6px;background:#c41f45;color:#ffffff;text-decoration:none;font-weight:600">Pay invoice #0411 · $1,250.00</a></p>
+        <p style="margin:20px 0 24px"><a href="https://raseed.app/i/0411/8f2c" style="display:inline-block;padding:12px 20px;border-radius:6px;background:#c21a3d;color:#ffffff;text-decoration:none;font-weight:600">Pay invoice #0411 · $1,250.00</a></p>
       </td></tr>
-      <tr><td style="padding:0 28px 24px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:12px;line-height:1.5;color:#75637f">Sent from your own address because invoicing should not need a phone call.</td></tr>
+      <tr><td style="padding:0 28px 24px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:12px;line-height:1.5;color:#6f6482">Sent from your own address because invoicing should not need a phone call.</td></tr>
     </table>
   </td></tr>
 </table>
@@ -139,19 +139,19 @@ Pay invoice #0411 · $1,250.00: https://raseed.app/i/0411/8f2c
 Sent when the payment lands, from the same thread. Subject: `Paid: Invoice #0411 · $1,250.00`
 
 ```html
-<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fff9f2;padding:24px">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#fffbf5;padding:24px">
   <tr><td align="center">
-    <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:1px solid #f0e2d4;border-radius:8px">
-      <tr><td style="padding:28px 28px 8px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:16px;line-height:1.6;color:#241b2f">
+    <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="max-width:600px;background:#ffffff;border:1px solid #f1e5d8;border-radius:8px">
+      <tr><td style="padding:28px 28px 8px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:16px;line-height:1.6;color:#1f1633">
         <p style="margin:0 0 12px;font-weight:600;font-size:14px;letter-spacing:.02em">raseed</p>
         <p style="margin:0 0 12px">Hi Northline Coffee team,</p>
         <p style="margin:0 0 12px">We have recorded payment of $1,250.00 for invoice #0411. Nothing more is due and any remaining reminders are cancelled.</p>
         <p style="margin:0 0 12px">The receipt is attached as a PDF for your records.</p>
         <p style="margin:0 0 12px">Thanks,</p>
         <p style="margin:0 0 12px">Priya Fernandes · Studio Oak</p>
-        <p style="margin:20px 0 24px"><a href="https://raseed.app/i/0411/8f2c" style="display:inline-block;padding:12px 20px;border-radius:6px;background:#c41f45;color:#ffffff;text-decoration:none;font-weight:600">View receipt</a></p>
+        <p style="margin:20px 0 24px"><a href="https://raseed.app/i/0411/8f2c" style="display:inline-block;padding:12px 20px;border-radius:6px;background:#c21a3d;color:#ffffff;text-decoration:none;font-weight:600">View receipt</a></p>
       </td></tr>
-      <tr><td style="padding:0 28px 24px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:12px;line-height:1.5;color:#75637f">Sent from your own address because invoicing should not need a phone call.</td></tr>
+      <tr><td style="padding:0 28px 24px;font-family:DM Sans, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;font-size:12px;line-height:1.5;color:#6f6482">Sent from your own address because invoicing should not need a phone call.</td></tr>
     </table>
   </td></tr>
 </table>

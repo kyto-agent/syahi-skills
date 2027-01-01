@@ -4,12 +4,12 @@ Motion in this style is a small, named vocabulary: same durations, same curves, 
 
 ## 1. Stance
 
-- spring press on buttons: squish to .93 rotate 1deg over 260ms cubic-bezier(.34,1.56,.64,1).
-- hero blobs float on a 9s alternate loop; dots bounce on a 1.2s loop.
-- cards and screenshots pop in once as they enter the viewport (480ms spring).
-- hover lifts chunky cards 4px up and 2px left with the shadow growing, 240ms.
-- confetti burst is 24 pieces, 1.1s, fired only on a completed action.
-- marquee 26s linear infinite, pauses on hover; reduced motion stops every loop.
+- hover lift: translateY(-3px) with the shadow deepening, 260ms cubic-bezier(.34,1.56,.64,1); press settles back to 0 and scale .992.
+- hero auras drift on a 16s alternate loop with a soft curve; never faster than 12s.
+- loading dots rise 4px and fade on a 1.2s loop, used only for waits under a second.
+- button hover brightens 6 percent in 200ms ease-out; press is a 140ms scale .985.
+- ticker moves 32s linear infinite and pauses on hover.
+- reduced motion stops the auras, the ticker and the dots, and drops the hover lift.
 
 ## 2. Tokens
 
@@ -17,7 +17,7 @@ Motion in this style is a small, named vocabulary: same durations, same curves, 
 |---|---|---|
 | `--dur-press` | `140ms` | `:active` feedback only |
 | `--dur-state` | `200ms` | hover, focus, colour and border changes |
-| `--dur-enter` | `520ms` | panels, dialogs, menus, toasts entering |
+| `--dur-enter` | `420ms` | panels, dialogs, menus, toasts entering |
 | `--ease-state` | `ease-out` | state changes on colour or border |
 | `--ease-enter` | `cubic-bezier(.22,1.2,.36,1)` | entering transforms and opacity |
 
@@ -29,10 +29,10 @@ Exit transitions run at about 70 to 80 percent of the enter duration. Never inve
 
 The click must feel physical on pointer-down. Scale down on `:active`, not on click release.
 
-In mochi the press is a squish with the steep spring, never a fade:
+In mochi the press is soft and straight: a slight scale with no rotation, never a fade:
 
 ```css
-.btn:active, .squish:active { transform: scale(.93) rotate(1deg); transition: transform 140ms var(--mc-spring); }
+.btn:active, .mc-lift:active { transform: scale(.985); transition: transform 140ms var(--mc-spring); }
 ```
 
 ```css
@@ -168,7 +168,7 @@ Every page includes this block verbatim in its stylesheet (it is already in `tok
 }
 ```
 
-Under reduced motion: confetti does not fire, the marquee stops and shows the full strip, blobs stay still, reveals show final positions, typing output appears whole, smooth scroll is disabled. Nothing becomes unreachable.
+Under reduced motion: the marquee, shimmer and glows stop and show their rest state, decorative auras stay still, reveals show final positions, typing output appears whole, smooth scroll is disabled. Nothing becomes unreachable.
 
 ## 7. Testing
 
@@ -177,7 +177,7 @@ Under reduced motion: confetti does not fire, the marquee stops and shows the fu
 | press | hold mouse on the primary button on touch and desktop | visual feedback on pointer-down within one frame |
 | hover | move across every control | colour or underline shifts, pointer target does not move |
 | focus | Tab through the whole page | focus ring visible on every control, order logical |
-| reduced motion | emulate `prefers-reduced-motion: reduce` in DevTools | all content visible, no loops, no confetti |
+| reduced motion | emulate `prefers-reduced-motion: reduce` in DevTools | all content visible, no loops or glow motion |
 | slow network | throttle to Slow 3G and reload | skeletons match the final layout, text reflows without a jump |
 | repeated clicks | click the primary action twice quickly | second click works or is visibly disabled with a reason, never a stuck spinner |
 

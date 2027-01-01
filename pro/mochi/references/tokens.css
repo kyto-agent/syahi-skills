@@ -8,29 +8,27 @@
 /* 1 · raw theme values (palette, radii, easing carried over from v3; aliases below point here) */
 :root{
   color-scheme: light;
-  --mc-cream: #fff9f2;
-  --mc-paper: #fff3e6;
+  --mc-cream: #fffbf5;
+  --mc-paper: #fff5ea;
   --mc-white: #ffffff;
-  --mc-ink: #241b2f;
-  --mc-ink-2: #5b4b6b;
-  --mc-mute: #75637f;
-  --mc-line: #f0e2d4;
-  --mc-line-strong: #e3cdb8;
-  --mc-berry: #c41f45;
+  --mc-ink: #1f1633;
+  --mc-ink-2: #5b4d70;
+  --mc-mute: #6f6482;
+  --mc-line: #f1e5d8;
+  --mc-line-strong: #e2d1bf;
+  --mc-berry: #c21a3d;
   --mc-berry-fill: #e11d48;
   --mc-on-berry: #ffffff;
-  --mc-yuzu: #ffc93c;
-  --mc-matcha: #2fb67a;
-  --mc-sky: #3d8bff;
-  --mc-grape: #8b5cf6;
-  --mc-tangerine: #ff8a3d;
-  --mc-mint: #8ee0c0;
-  --mc-blush: #ffd6e0;
+  --mc-yuzu: #ffc53d;
+  --mc-tint-yuzu: #fff4d6;
+  --mc-tint-mint: #e7f9f2;
+  --mc-tint-blush: #ffe9ee;
+  --mc-tint-sky: #e8f2ff;
   --mc-ok: #17804f;
   --mc-warn: #a1550a;
   --mc-danger: #c9243f;
   --mc-radius: 14px;
-  --mc-radius-panel: 24px;
+  --mc-radius-panel: 22px;
   --mc-spring: cubic-bezier(.34,1.56,.64,1);
   --mc-spring-soft: cubic-bezier(.22,1.2,.36,1);
 
@@ -76,7 +74,7 @@
 
   /* 4 · space scale (4px based, nothing between steps) */
   --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:32px; --sp-7:48px; --sp-8:64px; --sp-9:96px; --sp-10:128px;
-  --space-section: 112px;
+  --space-section: 104px;
   --space-section-sm: 64px;
 
   /* 5 · layout */
@@ -89,33 +87,33 @@
 
   /* 6 · motion */
   --dur-state: 200ms;
-  --dur-enter: 520ms;
+  --dur-enter: 420ms;
   --dur-press: 140ms;
   --ease-state: ease-out;
   --ease-enter: cubic-bezier(.22,1.2,.36,1);
 
   /* 7 · controls and surfaces */
   --radius-ctl: 14px;
-  --radius-panel: 24px;
+  --radius-panel: 22px;
   --radius-pill: 999px;
-  --ctl-h: 48px;
-  --btn-h: 48px;
-  --btn-px: 24px;
+  --ctl-h: 44px;
+  --btn-h: 44px;
+  --btn-px: 20px;
   --btn-weight: 600;
   --btn-transform: none;
   --btn-tracking: 0;
-  --btn-bg: var(--mc-berry); --btn-fg: var(--mc-on-berry); --btn-border: 1px solid var(--mc-berry);
-  --btn-hover-bg: var(--mc-berry); --btn-hover-fg: var(--mc-on-berry); --btn-hover-filter: brightness(.94);
-  --btn2-bg: var(--mc-white); --btn2-fg: var(--mc-ink); --btn2-border: 2px solid var(--mc-ink);
-  --btn2-hover-bg: var(--mc-yuzu); --btn2-hover-fg: var(--mc-ink);
-  --card-bg: var(--mc-white); --card-border: 1px solid var(--line); --card-radius: 24px; --card-shadow: 0 10px 30px rgba(36,27,47,.08);
-  --modal-radius: 24px; --badge-radius: 999px;
+  --btn-bg: var(--mc-berry-fill); --btn-fg: var(--mc-on-berry); --btn-border: 1px solid var(--mc-berry-fill);
+  --btn-hover-bg: var(--mc-berry-fill); --btn-hover-fg: var(--mc-on-berry); --btn-hover-filter: brightness(.94);
+  --btn2-bg: var(--mc-white); --btn2-fg: var(--mc-ink); --btn2-border: 1px solid var(--mc-line-strong);
+  --btn2-hover-bg: var(--mc-tint-yuzu); --btn2-hover-fg: var(--mc-ink);
+  --card-bg: var(--mc-white); --card-border: 1px solid var(--line); --card-radius: 22px; --card-shadow: 0 1px 2px rgba(31,22,51,.04), 0 12px 32px rgba(31,22,51,.08);
+  --modal-radius: 22px; --badge-radius: 999px;
   --input-bg: var(--mc-white); --input-border: var(--line-strong);
-  --banner-bg: #241b2f; --banner-fg: #fff9f2;
-  --shadow-dropdown: 0 16px 40px rgba(36,27,47,.16);
-  --shadow-toast: 0 12px 30px rgba(36,27,47,.16);
-  --shadow-dialog: 0 28px 70px rgba(36,27,47,.24);
-  --backdrop: rgba(36,27,47,.5);
+  --banner-bg: #1f1633; --banner-fg: #fffbf5;
+  --shadow-dropdown: 0 16px 40px rgba(31,22,51,.14);
+  --shadow-toast: 0 12px 30px rgba(31,22,51,.14);
+  --shadow-dialog: 0 28px 70px rgba(31,22,51,.22);
+  --backdrop: rgba(31,22,51,.5);
   --focus-w: 3px; --focus-offset: 3px;
 
   /* 8 · z-index scale */

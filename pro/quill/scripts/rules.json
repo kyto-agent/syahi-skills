@@ -1,0 +1,44 @@
+{
+ "name": "quill",
+ "hexAllow": [
+  "#fbfaf7",
+  "#ffffff",
+  "#f3f0e9",
+  "#171717",
+  "#404040",
+  "#635f59",
+  "#e6e1d7",
+  "#cbc4b5",
+  "#2d5a46",
+  "#204234",
+  "#1a7a44",
+  "#8a5300",
+  "#b3261a"
+ ],
+ "banned": [
+  {
+   "id": "purple-slop",
+   "pattern": "#(?:7c3aed|8b5cf6|a855f7|6366f1|3b82f6|2563eb)\\b",
+   "why": "quill is paper, ink and one deep green"
+  },
+  {
+   "id": "rounded-large",
+   "pattern": "border-radius:\\s*(?:1[2-9]|[2-9]\\d|\\d{3,})px",
+   "why": "radius stays small: 6px controls, 10px panels"
+  },
+  {
+   "id": "emoji-bullet",
+   "pattern": "(?:^|\\n)\\s*[-*]\\s*[\\u{1F300}-\\u{1FAFF}\\u{2700}-\\u{27BF}]",
+   "why": "emoji as a bullet marker"
+  },
+  {
+   "id": "slogan-copy",
+   "pattern": "(?:empower your|supercharge|get started today|built for the modern|fast\\. secure\\. simple|unlock your potential)",
+   "why": "slogan copy"
+  }
+ ],
+ "requires": {
+  "reducedMotion": "prefers-reduced-motion",
+  "focusVisible": ":focus-visible"
+ }
+}

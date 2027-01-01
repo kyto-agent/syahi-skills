@@ -2,7 +2,7 @@
 
 How forms are built and laid out in mochi: one column by default, labels above, errors under the field, and a clear difference between primary and secondary actions.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 ## Defaults
 

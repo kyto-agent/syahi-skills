@@ -33,11 +33,11 @@ Mochi's risk is not contrast — the berry on cream is 5.53:1 and ink on every p
 | pattern | innocent version | when it becomes an accessibility bug |
 |---|---|---|
 | hover lift | a card rises 4px on hover | the lift is the only sign a card is clickable |
-| wiggle | a sticker wiggles on hover | the wiggle is the only sign a control is active |
-| sticker rotation | a 2° rest tilt | a tilted paragraph or a tilted form label |
-| blob drift | three blobs move slowly | the only element with colour in an otherwise plain section |
-| marquee | a band of words scrolling | the only place a promise or a price appears |
-| confetti | a burst on a win | the only confirmation a payment worked |
+| micro-lift | a mc-chip micro-lifts on hover | the micro-lift is the only sign a control is active |
+| mc-chip rotation | a 2° rest tilt | a flat paragraph or a flat form label |
+| aura drift | three auras move slowly | the only element with colour in an otherwise plain section |
+| mc-ticker | a band of words scrolling | the only place a promise or a price appears |
+| celebration ripple | a burst on a win | the only confirmation a payment worked |
 | pop-in | the hero enters | content stays hidden until an intersection observer fires |
 
 Each innocent version has one fix: **add the static signal**. A border, a label, a status word, an aria-live announcement. Then the motion is decoration again.
@@ -60,26 +60,26 @@ There are two ways to write this and both work. Wrapping the animation in a `no-
 /* approach 2 · opt in, per component */
 @media (prefers-reduced-motion:no-preference){
   .pop-in{animation:mc-pop 480ms var(--mc-spring) both}
-  .blob{animation:mc-float 9s var(--mc-spring-soft) infinite alternate}
+  .aura{animation:mc-float 9s var(--mc-spring-soft) infinite alternate}
 }
 ```
 
-Pick one per project and be consistent. What matters is that after the query is on, there is no spinning loader, no shaking error, no drifting blob, and no auto-scrolling region.
+Pick one per project and be consistent. What matters is that after the query is on, there is no spinning loader, no shaking error, no drifting aura, and no auto-scrolling region.
 
-### C1.3 The marquee is a trap
+### C1.3 The mc-ticker is a trap
 
-A CSS marquee is moving text, and moving text cannot be read reliably — it fails WCAG 2.2.2 (Pause, Stop, Hide). Mochi's `.marquee` ships for decorative bands, so use it only when everything in it is already said elsewhere on the page, and mark it `aria-hidden` so screen readers do not read the loop four times.
+A CSS mc-ticker is moving text, and moving text cannot be read reliably — it fails WCAG 2.2.2 (Pause, Stop, Hide). Mochi's `.mc-ticker` ships for decorative bands, so use it only when everything in it is already said elsewhere on the page, and mark it `aria-hidden` so screen readers do not read the loop four times.
 
 ```html
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
+<div class="mc-ticker" aria-hidden="true">
+  <div class="mc-ticker__track">
     <span>paid on time ✿ polite nudges ✿ no card needed ✿ paid on time ✿ polite nudges ✿ no card needed ✿</span>
     <span>paid on time ✿ polite nudges ✿ no card needed ✿ paid on time ✿ polite nudges ✿ no card needed ✿</span>
   </div>
 </div>
 ```
 
-If the band contains something a person must know — a launch date, a price — put it in a real `p` or `sticker` in normal flow and keep the marquee for the echo.
+If the band contains something a person must know — a launch date, a price — put it in a real `p` or `mc-chip` in normal flow and keep the mc-ticker for the echo.
 
 ### C1.4 Focus: the ring that survives every pastel
 
@@ -90,8 +90,8 @@ The focus ring is 3px berry at a 3px offset, taken from `--focus-w` and `--focus
 
 ```css
 .btn--primary:focus-visible{outline:var(--focus-w) solid var(--fg);outline-offset:var(--focus-offset)}
-.mc-pill-tab[aria-selected="true"]:focus-visible{outline-color:var(--fg)}
-.mc-pill-tab input:focus-visible + span,
+.mc-tab[aria-selected="true"]:focus-visible{outline-color:var(--fg)}
+.mc-tab input:focus-visible + span,
 .size-chip input:focus-visible + span{outline:var(--focus-w) solid var(--accent);outline-offset:var(--focus-offset)}
 ```
 
@@ -103,11 +103,11 @@ Three places where a bouncy page quietly relies on animation, and the static wor
 
 | moment | animation | the word you must also show |
 |---|---|---|
-| add to bag | button squishes, toast slides in | "Added · bag (2)" |
+| add to bag | button spring presses, toast slides in | "Added · bag (2)" |
 | reminder sent | a dot bounces | "Reminder sent just now" in the status cell |
 | card reordered | the card flies up 40px | "Moved to position 2 of 6", announced in a live region |
 | form saved | a spinner stops | "Saved 14:02" with a time |
-| payment done | confetti | "Payment received · $1,250" in a heading |
+| payment done | celebration ripple | "Payment received · $1,250" in a heading |
 
 The announcement pattern is one element outside the visual list:
 
@@ -128,13 +128,13 @@ Clearing and then setting on a short delay makes the reader re-announce the same
 
 Chunky geometry helps here: a 48px control is already above the 44px minimum, and `--touch-min` is 44px. Three things still break touch:
 
-- **Rotated stickers used as buttons.** A rotated tap target has a smaller axis-aligned box than it looks. Keep decorative stickers out of the tab order; if one must be a button, leave it unrotated.
+- **Rotated mc-chips used as buttons.** A flat tap target has a smaller axis-aligned box than it looks. Keep decorative mc-chips out of the tab order; if one must be a button, leave it unflat.
 - **Icon-only buttons with a 20px icon.** The `.icon-btn` is 44px square; do not shrink it below that.
 - **Overlapping elements from hover offsets.** A card that lifts 4px on hover can overlap the row below on a touch screen, where hover sticks. Use `@media (hover:hover)` for hover-only offsets.
 
 ```css
 @media (hover:hover){
-  .chunky-hover:hover{transform:translate(-2px,-4px) rotate(-.6deg);box-shadow:0 10px 0 var(--mc-ink)}
+  .mc-lift:hover{transform:translate(-2px,-4px) rotate(-.6deg);box-shadow:0 10px 0 var(--mc-ink)}
 }
 ```
 
@@ -144,7 +144,7 @@ Mochi uses colour as categorisation: yellow for one kind of card, mint for anoth
 
 | colour-coded thing | the static backup |
 |---|---|
-| `.chunky-card--yellow/mint/blush/sky/pink` | the card's own heading and a `t-label` category |
+| `.mc-card--yuzu/mint/blush/sky/pink` | the card's own heading and a `t-label` category |
 | status dots | the status word beside the dot |
 | progress bar colour (`--ok`, `--warn`, `--danger`) | a percentage and a word |
 | the featured plan | "Most chosen" badge and a thicker border |
@@ -158,7 +158,7 @@ The dot rule is worth repeating: `.status` always contains the word. A row of gr
 - [ ] Hover effects are wrapped in `@media (hover:hover)` where they move layout.
 - [ ] Every animated confirmation has a static word beside it.
 - [ ] Focus rings are visible on pastel cards and berry buttons.
-- [ ] The marquee is `aria-hidden` and contains nothing unique.
+- [ ] The mc-ticker is `aria-hidden` and contains nothing unique.
 - [ ] Icon-only buttons have an `aria-label` and a 44px box.
 - [ ] Colour categories always carry a label or a heading.
 - [ ] `role="status"` announcements exist for reorder, send and add actions.
@@ -248,7 +248,7 @@ The voice does not change when something breaks; it gets shorter. Three lines to
 | data problem found | "We found a bug that showed one client's amounts to the wrong account for 40 minutes. Here is what happened and what we did. If your account was affected, we've emailed you." |
 | price change | "Pro goes from $12 to $15 on 1 March. Anyone on $12 stays on $12 until they cancel." |
 
-No playful stickers on any of these three. The brand is still there in the directness.
+No playful mc-chips on any of these three. The brand is still there in the directness.
 
 ### C2.7 Copy checklist
 
@@ -276,14 +276,14 @@ Sixty failures that show up again and again on mochi pages, written as **what it
 | 1 | two primary berry buttons in one view | nothing is the action any more | keep one `.btn--primary`, demote the other to `--secondary` |
 | 2 | white page ground behind cream sections | the page looks like a pasted-in block | set `body` to `--bg` and use `--surface` only for cards |
 | 3 | six accent colours on one screen | the eye cannot tell what is decoration | one fruit colour per section, ink for type |
-| 4 | every card rotated 3° | the grid becomes noise | only stickers rotate; cards stay at 0° |
+| 4 | every card flat 3° | the grid becomes noise | only mc-chips rotate; cards stay at 0° |
 | 5 | hover lift as the only click sign | keyboard and touch miss it | add a real link, a visible border, and `:focus-visible` |
-| 6 | an emoji in every heading | reads as a newsletter | replace with one sticker per screen, no emoji |
+| 6 | an emoji in every heading | reads as a newsletter | replace with one mc-chip per screen, no emoji |
 | 7 | emoji used as bullet markers | unreadable in a screen reader, uneven baseline | use `ul[role="list"]` with CSS markers |
 | 8 | body text in Bricolage Grotesque | the display face is tiring below 20px | body in DM Sans at `--fs-body` |
 | 9 | a 12px label in the display face | looks broken, not small | `t-label` uses the label face, uppercase, tracked |
 | 10 | three stacked call-to-action bands | the page is shouting | keep the closing band, delete the rest |
-| 11 | a spinner for a 6-second query | no idea what is happening | `.mochi-dots` plus a sentence "checking 42 rows" |
+| 11 | a spinner for a 6-second query | no idea what is happening | `.mc-dots` plus a sentence "checking 42 rows" |
 | 12 | a spinner that never stops | looks broken after 8 seconds | switch to an error state with a retry at 10s |
 | 13 | a "0" badge on an icon | counts as a notification that does not exist | hide the badge when the count is zero |
 | 14 | a countdown timer on a pricing page | pressure with no fact behind it | a dated deadline, or nothing |
@@ -328,27 +328,27 @@ Sixty failures that show up again and again on mochi pages, written as **what it
 | 53 | a success page with no summary | the person cannot tell what they bought | repeat the item, amount and next step |
 | 54 | a 404 with only an illustration | nowhere to go | two actions and four useful links |
 | 55 | a 404 that says "file not found" | jargon | "This page moved or never existed" |
-| 56 | a blob field behind body text | blur makes small type muddy | move the blobs behind the headline, or use a card |
-| 57 | a marquee containing the only mention of a price | unreadable and inaccessible | repeat the price in normal flow |
+| 56 | a aura field behind body text | blur makes small type muddy | move the auras behind the headline, or use a card |
+| 57 | a mc-ticker containing the only mention of a price | unreadable and inaccessible | repeat the price in normal flow |
 | 58 | a hover-only tooltip holding key info | unreachable on touch | put it in visible text or a `<details>` |
 | 59 | an image of a dashboard with tiny unreadable numbers | looks fake | crop to a real screen area and describe numbers |
 | 60 | alt text "product image" | useless | one sentence describing what is shown |
 
 ### C3.2 Teardown 1 · the shouty landing page
 
-**Look:** three berry buttons, a marquee band, and a hero with a 60-word lede. **Why it fails:** the page has five things asking for the same attention, so nothing stands out and the price is below two full screens. **Fix:** one primary button ("Send your first invoice"), the marquee deleted, the lede cut to one sentence, and a facts panel with three numbers moved directly under the hero. **Token decision:** keep `--mc-berry` for the one action only; use `--mc-yuzu` only for the highlight in the headline.
+**Look:** three berry buttons, a mc-ticker band, and a hero with a 60-word lede. **Why it fails:** the page has five things asking for the same attention, so nothing stands out and the price is below two full screens. **Fix:** one primary button ("Send your first invoice"), the mc-ticker deleted, the lede cut to one sentence, and a facts panel with three numbers moved directly under the hero. **Token decision:** keep `--mc-berry` for the one action only; use `--mc-yuzu` only for the highlight in the headline.
 
 ### C3.3 Teardown 2 · the pricing page nobody reads
 
-**Look:** four plan cards, three of them the same white, one with a "Popular!" sticker at 8°, plus a countdown timer reading 00:47:23. **Why it fails:** the sticker is doing the job a badge should, the countdown has no relationship to anything real, and the cards are equal weight so the eye starts at the cheapest. **Fix:** three plans, `plan--featured` on the middle one, an honest "Most chosen" badge with the percentage behind it, the timer deleted. **Token decision:** featured plan gets the 2px `--line-2` border and the primary button; the other two keep `--secondary`. **Measured:** check the click share on the featured plan before and after; it usually moves from roughly even to about 60% without any pressure device.
+**Look:** four plan cards, three of them the same white, one with a "Popular!" mc-chip at 8°, plus a countdown timer reading 00:47:23. **Why it fails:** the mc-chip is doing the job a badge should, the countdown has no relationship to anything real, and the cards are equal weight so the eye starts at the cheapest. **Fix:** three plans, `plan--featured` on the middle one, an honest "Most chosen" badge with the percentage behind it, the timer deleted. **Token decision:** featured plan gets the 2px `--line-2` border and the primary button; the other two keep `--secondary`. **Measured:** check the click share on the featured plan before and after; it usually moves from roughly even to about 60% without any pressure device.
 
 ### C3.4 Teardown 3 · the onboarding that asks eight questions
 
-**Look:** a wizard with eight steps, no skip on steps two to seven, and a final "Tell us about your team". **Why it fails:** the person has used nothing yet and is being interviewed; step three is where they leave. **Fix:** three questions, the team size moved into settings, a skip on every step, and the last screen becoming the real product with one item pre-filled. **Token decision:** each question uses one `chunky-card` per option, so the whole card is the target. **Measured:** start-to-finish rate is the metric; watch it, and also watch first-week return so the shortcut does not cost you usage.
+**Look:** a wizard with eight steps, no skip on steps two to seven, and a final "Tell us about your team". **Why it fails:** the person has used nothing yet and is being interviewed; step three is where they leave. **Fix:** three questions, the team size moved into settings, a skip on every step, and the last screen becoming the real product with one item pre-filled. **Token decision:** each question uses one `mc-card` per option, so the whole card is the target. **Measured:** start-to-finish rate is the metric; watch it, and also watch first-week return so the shortcut does not cost you usage.
 
 ### C3.5 Teardown 4 · the community with no people in it
 
-**Look:** a feed with three posts, all from "Admin", and a sidebar saying "1,204 members online". **Why it fails:** the count contradicts the feed, so everything else on the page loses credibility. **Fix:** show the members who actually posted this week as avatars, replace the count with "eight people posted since Wednesday", and seed four real posts before launch. **Token decision:** the composer becomes the one `chunky-card--yellow` on the page so posting is the loudest thing.
+**Look:** a feed with three posts, all from "Admin", and a sidebar saying "1,204 members online". **Why it fails:** the count contradicts the feed, so everything else on the page loses credibility. **Fix:** show the members who actually posted this week as avatars, replace the count with "eight people posted since Wednesday", and seed four real posts before launch. **Token decision:** the composer becomes the one `mc-card--yuzu` on the page so posting is the loudest thing.
 
 ### C3.6 Teardown 5 · the form that loses everything
 
@@ -356,7 +356,7 @@ Sixty failures that show up again and again on mochi pages, written as **what it
 
 ### C3.7 Teardown 6 · the dashboard that is all cards
 
-**Look:** nine `.card` panels of equal size, each with a title and a number, no ordering. **Why it fails:** equality means the eye does not know where to start; the person reads all nine to find the one that needs them. **Fix:** one "needs attention" table with three rows at the top, three facts in a `.facts` strip, and the remaining panels behind a "More" disclosure. **Token decision:** only the attention table gets a `chunky-card`, which is the page's one hard shadow.
+**Look:** nine `.card` panels of equal size, each with a title and a number, no ordering. **Why it fails:** equality means the eye does not know where to start; the person reads all nine to find the one that needs them. **Fix:** one "needs attention" table with three rows at the top, three facts in a `.facts` strip, and the remaining panels behind a "More" disclosure. **Token decision:** only the attention table gets a `mc-card`, which is the page's one soft layered shadow.
 
 ### C3.8 Teardown 7 · the empty page that blames the user
 
@@ -403,7 +403,7 @@ The breakpoints in `tokens.css` are literal — 640px, 900px, 1200px — because
 |---|---|---|
 | 320 | small Android, split screen | buttons with long labels, three-column grids, tables, the nav |
 | 390 | modern iPhone | the sticky buy bar overlapping the footer, wide select values |
-| 768 | small tablet, landscape phone | two-column cards that were built for three, the hero blob crossing the text |
+| 768 | small tablet, landscape phone | two-column cards that were built for three, the hero aura crossing the text |
 | 1280 | laptop | a line that is too long, a hero that floats in a sea of empty space |
 
 Design the 320 layout first. Almost every decision you make there (stack order, button labels, where the count goes) turns out to be the right answer at every other width.
@@ -427,7 +427,7 @@ That means a layout with `.grid` and a `.span-7` gets one full-width column unde
 
 ```html
 <div class="btn-row" style="gap:10px">
-  <button class="btn btn--primary squish" type="submit" style="flex:1 1 100%">Send invoice</button>
+  <button class="btn btn--primary spring press" type="submit" style="flex:1 1 100%">Send invoice</button>
   <a class="btn btn--quiet" href="invoice.html" style="flex:1 1 100%">Save as draft</a>
 </div>
 ```
@@ -453,7 +453,7 @@ Between 641 and 900px a split hero with text on the left and a screen on the rig
 @media (min-width:641px) and (max-width:900px){
   .hero-split{grid-template-columns:1.15fr .85fr;gap:28px}
   .hero-split h1{max-width:12ch;font-size:clamp(2.2rem,5vw,3rem)}
-  .hero-split .blob--1{width:150px;height:150px;right:-20px}
+  .hero-split .mc-aura--a{width:150px;height:150px;right:-20px}
 }
 ```
 
@@ -484,7 +484,7 @@ The container stops at 70rem (1120px), which is about 95 characters at `--fs-bod
         <p class="t-sm t-muted" style="margin-top:10px">Every reminder carries the invoice, the amount and a
           single link to pay. No login for your client, no portal to explain over the phone.</p>
       </div>
-      <div class="chunky-card chunky-card--sky chunky-hover">
+      <div class="mc-card mc-card--sky mc-lift">
         <p class="t-sm" style="font-weight:600">A reminder, as your client sees it</p>
         <p class="t-sm t-muted" style="margin-top:8px">"Hi Dana, invoice #0412 for $1,250 is due on Friday.
           One reminder after that, then I'll leave you be. — Mara"</p>
@@ -541,7 +541,7 @@ If a table has more than four columns and cannot be stacked, keep `.table-wrap` 
 - [ ] Every table either stacks with `data-label` or scrolls with a hint.
 - [ ] Nothing scrolls horizontally at 320, 390, 768 or 1280.
 - [ ] At 200% zoom all controls stay reachable.
-- [ ] The blob field does not sit behind a paragraph at any width.
+- [ ] The aura field does not sit behind a paragraph at any width.
 - [ ] Screenshots have been looked at for all four widths, in that order.
 
 ---
@@ -554,7 +554,7 @@ A theme variation changes the palette and sometimes the type pairing. It never c
 
 | always fixed | may vary per theme |
 |---|---|
-| 14px controls, 24px cards, 2px ink border, hard offset shadow | ground and panel tints |
+| 14px controls, 24px cards, 1px hairline border, soft layered shadow | ground and panel tints |
 | display / body pairing in principle | the two actual faces |
 | fruit palette roles (one action colour, ink for text) | which fruit is the action |
 | motion durations and curves | — |
@@ -600,8 +600,8 @@ Keep the override in one block that redefines the semantic layer only, and never
   --mc-mute:#a999b6;
   --mc-line:#3a3049;
   --mc-line-strong:#4b3f5c;
-  --mc-berry:#ffc93c;
-  --mc-on-berry:#241b2f;
+  --mc-berry:#ffc53d;
+  --mc-on-berry:#1f1633;
   --accent:var(--mc-berry);
   --accent-fg:var(--mc-on-berry);
   --link:#ffd766;
@@ -621,10 +621,10 @@ The night theme swaps the action colour to yuzu with ink text on it, because ber
 | pair | ratio | verdict |
 |---|---|---|
 | cream `#fbf3e9` on ink `#1c1726` | 14.4:1 | body text, fine |
-| ink `#241b2f` on yuzu `#ffc93c` | 10.1:1 | button text, fine |
+| ink `#1f1633` on yuzu `#ffc53d` | 10.1:1 | button text, fine |
 | `#a999b6` muted on `#1c1726` | 5.6:1 | small text, fine |
 | yuzu text on ink | 10.1:1 | links, fine |
-| berry `#c41f45` on `#1c1726` | 1.9:1 | never use for text in night theme |
+| berry `#c21a3d` on `#1c1726` | 1.9:1 | never use for text in night theme |
 | white on berry-fill in night theme | 4.7:1 but the fill is no longer used | avoid the combination entirely |
 
 The rule: in a dark theme, the action becomes a light fruit with ink on it, never a saturated mid-tone with white on it.
@@ -658,17 +658,17 @@ Respect the system preference once, on first paint, without a flash: a tiny inli
 
 | trap | what happens | fix |
 |---|---|---|
-| a hard offset shadow in ink on a dark ground | the shadow disappears and cards look flat | switch the shadow colour to the line tone, or drop the offset shadow and use a 2px border only |
+| a soft layered shadow in ink on a dark ground | the shadow disappears and cards look flat | switch the shadow colour to the line tone, or drop the soft layered shadow and use a 2px border only |
 | pastel cards in a dark theme | yellow and mint glows at full saturation | reduce their lightness, or replace with a tinted ink card |
-| the blob field in night | light blobs on near-black become headlights | drop blob opacity to about half and lower the blur |
+| the aura field in night | light auras on near-black become headlights | drop aura opacity to about half and lower the blur |
 | a white logo mark | invisible | use `currentColor` in the mark |
-| the sticker's ink border | turns cream and looks printed | fine, keep it; the sticker keeps its fruit fill |
+| the mc-chip's ink border | turns cream and looks printed | fine, keep it; the mc-chip keeps its fruit fill |
 | shadows on inputs | nearly invisible | rely on the border colour for the field state instead |
 
 ```css
-[data-theme="night"] .chunky-card{box-shadow:0 6px 0 var(--mc-line-strong)}
-[data-theme="night"] .blob{opacity:.45}
-[data-theme="night"] .marquee{background:var(--mc-yuzu);color:var(--mc-ink)}
+[data-theme="night"] .mc-card{box-shadow:0 6px 0 var(--mc-line-strong)}
+[data-theme="night"] .aura{opacity:.45}
+[data-theme="night"] .mc-ticker{background:var(--mc-yuzu);color:var(--mc-ink)}
 ```
 
 ### C5.7 A theme page, marked up once
@@ -684,22 +684,22 @@ If you ship more than one theme, build one "colours" page that shows each theme'
       ground, the ink and the action move.</p>
   </div>
   <div class="grid grid-4">
-    <article class="chunky-card chunky-hover chunky-card--yellow">
+    <article class="mc-card mc-lift mc-card--yuzu">
       <p class="t-label">cream</p>
       <p class="t-h3" style="margin-top:6px">berry action</p>
       <p class="t-sm" style="margin-top:6px">The default. Cream ground, white cards, berry for the one action.</p>
     </article>
-    <article class="chunky-card chunky-hover chunky-card--mint">
+    <article class="mc-card mc-lift mc-card--mint">
       <p class="t-label">paper</p>
       <p class="t-h3" style="margin-top:6px">matcha action</p>
       <p class="t-sm" style="margin-top:6px">Warmer ground for a stationery brand. Matcha carries the buttons.</p>
     </article>
-    <article class="chunky-card chunky-hover chunky-card--sky">
+    <article class="mc-card mc-lift mc-card--sky">
       <p class="t-label">sky</p>
       <p class="t-h3" style="margin-top:6px">tangerine action</p>
       <p class="t-sm" style="margin-top:6px">A cooler ground for a summer launch; tangerine on ink text.</p>
     </article>
-    <article class="chunky-card chunky-hover chunky-card--blush">
+    <article class="mc-card mc-lift mc-card--blush">
       <p class="t-label">night</p>
       <p class="t-h3" style="margin-top:6px">yuzu action</p>
       <p class="t-sm" style="margin-top:6px">Dark ground. Action buttons are yuzu with ink text, never berry.</p>
@@ -713,7 +713,7 @@ If you ship more than one theme, build one "colours" page that shows each theme'
 - [ ] Geometry, borders and radius never change between themes.
 - [ ] The action colour has its own `--accent-fg` pair, checked at 4.5:1.
 - [ ] Dark themes use a light action with ink text, not berry with white.
-- [ ] Hard offset shadows are restated for dark grounds.
+- [ ] Hard soft layered shadows are restated for dark grounds.
 - [ ] Blob opacity is reduced in dark themes.
 - [ ] The theme toggle announces its state with `aria-pressed`.
 - [ ] No theme is stored beyond the session unless the person asks for it.

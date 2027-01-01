@@ -1,0 +1,67 @@
+{
+ "name": "vizi",
+ "hexAllow": [
+  "#fafafa",
+  "#ffffff",
+  "#f4f4f5",
+  "#0a0a0a",
+  "#52525b",
+  "#6b6b73",
+  "#fff1ef",
+  "#ff8a73",
+  "#cd1c18",
+  "#a91512",
+  "#6a0d0e",
+  "#b31613",
+  "#15803d",
+  "#b45309",
+  "#0a0a0b",
+  "#111113",
+  "#18181b",
+  "#f5f5f6",
+  "#a1a1aa",
+  "#8f8f99",
+  "#2a1110",
+  "#ffb4a6",
+  "#ffd2c9",
+  "#4ade80",
+  "#fbbf24",
+  "#ff6b6b"
+ ],
+ "banned": [
+  {
+   "id": "white-ground",
+   "pattern": "(?<![-\\w])background(?:-color)?:\\s*#fff(?:fff)?\\b",
+   "why": "the page ground is #fafafa with #ffffff surfaces; never force a pure white page"
+  },
+  {
+   "id": "purple-slop",
+   "pattern": "#(?:7c3aed|8b5cf6|a855f7|6366f1|3b82f6|2563eb)\\b",
+   "why": "vizi has one accent ramp (chili red); no blue or purple gradients"
+  },
+  {
+   "id": "gradient-button",
+   "pattern": "\\.btn[^{]*\\{[^}]*gradient",
+   "why": "buttons are flat ink or hairline outlined, never gradient fills"
+  },
+  {
+   "id": "rounded-large",
+   "pattern": "border-radius:\\s*(?:2[4-9]|[3-9]\\d|\\d{3,})px",
+   "why": "radius is 10px controls, 16px cards; pills only for badges"
+  },
+  {
+   "id": "emoji-bullet",
+   "pattern": "(?:^|\\n)\\s*[-*]\\s*[\\u{1F300}-\\u{1FAFF}\\u{2700}-\\u{27BF}]",
+   "why": "emoji as a bullet marker; use mono pills and tick lists"
+  },
+  {
+   "id": "slogan-copy",
+   "pattern": "(?:empower your|supercharge|get started today|built for the modern|fast\\. secure\\. simple|unlock your potential)",
+   "why": "slogan copy"
+  }
+ ],
+ "requires": {
+  "reducedMotion": "prefers-reduced-motion",
+  "focusVisible": ":focus-visible"
+ }
+}

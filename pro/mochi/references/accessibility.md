@@ -4,11 +4,11 @@ Accessibility is part of the style, not a pass at the end. Every rule below is v
 
 ## 1. Style-specific notes
 
-- berry ink #c41f45 on cream is 5.53:1 and on panel #fff3e6 is 5.29:1; the fill #e11d48 carries white at 4.70:1.
-- on pastel yellow or mint, text is ink #241b2f (over 10:1), never white or grey.
-- never put white text on yuzu; use ink.
-- focus ring is 3px berry at 3px offset; on berry buttons the ring is ink.
-- hover and rotation are never required to operate anything; all controls have rest states.
+- berry text #c21a3d on cream #fffbf5 is 5.80:1; ink #1f1633 on cream is 16.68:1; muted #6f6482 on cream is 5.33:1.
+- white on the berry fill #e11d48 is 4.70:1 and passes for buttons; use 16px semibold or larger for small button labels.
+- on any tint, text is ink #1f1633 or ink-2 #5b4d70: 7 or more to 1; never white on yuzu or mint.
+- focus ring is 3px berry #c21a3d at 3px offset; on berry buttons the ring is ink.
+- warmth never depends on colour alone: pair every status tint with a word or dot.
 
 ## 2. Contrast contract
 

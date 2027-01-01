@@ -40,7 +40,7 @@ license: MIT
 
 | brief looks like | use this skill | closer alternative |
 |---|---|---|
-| developer tools, AI and infra products, dark landing pages, docs, dashboards | yes: zox | apple-ui for a light consumer product, editorial for a long-form story |
+| developer tools, AI and infra products, dark landing pages, docs, dashboards | yes: zox | apple-ui for a light consumer product, lexo for a craft-heavy dark product |
 | a brand with its own tokens and components | use this style's roles mapped onto theirs | do not paste a second token sheet |
 | an internal tool for one team | fine if density matters more than marketing | keep the existing library if one exists |
 

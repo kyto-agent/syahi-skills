@@ -2,7 +2,7 @@
 
 Terms used across the mochi skill files. One meaning per term so docs, code and review comments agree.
 
-**Style:** colour and bounce on a warm cream page, still a real product site · **Tier:** pro
+**Style:** soft, warm and alive on a cream page, still a real product site · **Tier:** pro
 
 | term | meaning |
 |---|---|
@@ -15,8 +15,8 @@ Terms used across the mochi skill files. One meaning per term so docs, code and 
 | status colour | `--ok`, `--warn`, `--danger`. Only for real status, always paired with a word or icon. |
 | signature part | A style-specific component in `components.css` that makes a page unmistakably mochi. |
 | container | The centred page width wrapper: max 70rem with 24px side padding. |
-| rhythm | Vertical spacing between sections: 112px on desktop, 64px under 640px. |
-| control height | The minimum height of buttons and inputs: 48px (44px on mobile for touch). |
+| rhythm | Vertical spacing between sections: 104px on desktop, 64px under 640px. |
+| control height | The minimum height of buttons and inputs: 44px (44px on mobile for touch). |
 | focus ring | The visible outline on `:focus-visible`: 2px solid accent with 2px offset, or this style's tokens. |
 | lift | A small upward translate and shadow increase on hover, at most 2px. |
 | state | One of the eight conditions of a component: default, hover, focus, active, disabled, loading, error, empty. |
