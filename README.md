@@ -1,14 +1,14 @@
 # syahi-skills
 
-Five complete UI style skills for AI coding agents, rebuilt from scratch in January 2027 after reading docs from 1,092 public design-skill repositories (1,939 files). Each skill is a self-contained folder: token sheet, component library, 38 reference guides, five live reference pages, 27 finished example pages, and three zero-dependency Node scripts.
+Five complete UI style skills for AI coding agents, rebuilt from scratch in January 2027 after reading docs from 1,092 public design-skill repositories (1,939 files). Each skill is a self-contained folder: token sheet, component library, 38+ reference guides, five live reference pages, 27 finished example pages, and three zero-dependency Node scripts.
 
 | skill | tier | lines | files | style in one line |
 |---|---|---|---|---|
-| `apple-ui` | free | 12,207 | 79 | calm centred product pages: soft grey ground, white surfaces, one action blue, SF-style type, wide soft shadows |
-| `zox` | free | 12,057 | 79 | near-black Vercel-like product dark: crisp white type, hairlines of light, one blue link, Geist Mono labels, terminal panels |
-| `mochi` | pro | 12,139 | 79 | cute colourful energy that stays credible: cream ground, berry and fruit accents, chunky rounded cards, bouncy springs, stickers, confetti |
-| `editorial` | pro | 12,014 | 79 | a printed magazine spread as a website: newsprint ground, Playfair Display, drop caps, rules, one crimson accent |
-| `luxe` | pro | 12,021 | 79 | an atelier page: ivory ground, Cormorant Garamond, centred symmetry, antique gold hairlines, deep green closing band |
+| `apple-ui` | free | 12,213 | 79 | calm centred product pages: soft grey ground, white surfaces, one action blue, SF-style type, wide soft shadows |
+| `zox` | free | 12,063 | 79 | near-black Vercel-like product dark: crisp white type, hairlines of light, one blue link, Geist Mono labels, terminal panels |
+| `mochi` | pro | 26,831 | 139 | cute colourful energy that stays credible: cream ground, berry and fruit accents, chunky rounded cards, bouncy springs, stickers, confetti |
+| `editorial` | pro | 26,844 | 149 | a printed magazine spread as a website: newsprint ground, Playfair Display, drop caps, rules, one crimson accent |
+| `luxe` | pro | 29,136 | 137 | an atelier page: ivory ground, Cormorant Garamond, centred symmetry, antique gold hairlines, deep green closing band |
 
 Line counts are `wc -l` across all files in the folder. Folder layout: free skills in `skills/<name>/`, pro skills in `pro/<name>/`.
 
