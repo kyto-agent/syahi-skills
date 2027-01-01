@@ -1,0 +1,68 @@
+{
+ "name": "luxe",
+ "hexAllow": [
+  "#f6f1e7",
+  "#efe7d8",
+  "#14120f",
+  "#4a463d",
+  "#6d6657",
+  "#b08d57",
+  "#7a5c31",
+  "#14342b",
+  "#c9a66b",
+  "#2f6b4f",
+  "#7d5f1a",
+  "#8a2f23"
+ ],
+ "banned": [
+  {
+   "id": "white-ground",
+   "pattern": "#fff(?:fff)?\\b|:\\s*white\\b",
+   "why": "ivory #f6f1e7 is the ground, never pure white"
+  },
+  {
+   "id": "dark-theme-invented",
+   "pattern": "prefers-color-scheme:\\s*dark|data-theme=[\"\\']dark",
+   "why": "luxe has no dark mode; the deep green band is the dark moment"
+  },
+  {
+   "id": "rounded-card",
+   "pattern": "border-radius:\\s*(?:[3-9]\\d|[1-9]\\d{2,})px",
+   "why": "radius is 2px at most on this style"
+  },
+  {
+   "id": "shadow",
+   "pattern": "box-shadow:\\s*(?!none)",
+   "why": "no shadows on panels; separation is hairlines and ivory tonal panels"
+  },
+  {
+   "id": "sans-display",
+   "pattern": "h1[^{]*\\{[^}]*font-family:[^;}]*Inter",
+   "why": "Cormorant Garamond is the display and body face"
+  },
+  {
+   "id": "gold-paint",
+   "pattern": "background(?:-color)?:\\s*(?:#b08d57|var\\(--lx-gold\\))",
+   "why": "antique gold is a hairline and ornament colour, never a fill"
+  },
+  {
+   "id": "gradient",
+   "pattern": "(?:linear|radial|conic)-gradient",
+   "why": "no gradients in luxe"
+  },
+  {
+   "id": "slogan-copy",
+   "pattern": "(?:empower your|supercharge|get started today|built for the modern|fast\\. secure\\. simple|unlock your potential)",
+   "why": "slogan copy"
+  },
+  {
+   "id": "emoji-bullet",
+   "pattern": "(?:^|\\n)\\s*[-*]\\s*[\\u{1F300}-\\u{1FAFF}\\u{2700}-\\u{27BF}]",
+   "why": "emoji as a bullet marker"
+  }
+ ],
+ "requires": {
+  "reducedMotion": "prefers-reduced-motion",
+  "focusVisible": ":focus-visible"
+ }
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio waitlist · raseed</title>
+<meta name="description" content="a product page is a stage with one object on it">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="references/tokens.css">
+<link rel="stylesheet" href="references/components.css">
+<script>
+  (function(){try{var t=localStorage.getItem('raseed-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t;}catch(e){}})();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav nav--frost">
+  <div class="nav__inner container">
+    <a class="nav__brand" href="examples/landing.html">raseed<b>.</b></a>
+    <nav class="nav__links" aria-label="Primary"><a href="examples/index.html">Product</a><a href="examples/pricing.html">Pricing</a><a href="examples/dashboard.html">Dashboard</a><a href="examples/docs.html">Docs</a></nav>
+    <div class="nav__cta"><button class="icon-btn" type="button" data-theme-toggle aria-label="Switch colour theme"><svg class="icon icon--sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button><a class="btn btn--secondary btn--sm" href="examples/signin.html">Sign in</a><a class="btn btn--primary btn--sm" href="examples/pricing.html">Start free</a></div>
+  </div>
+</header>
+<main id="main" class="container section" style="max-width:34rem">
+  <p class="t-label">Studio seats</p>
+  <h1 class="t-display" style="font-size:clamp(2.2rem,5vw,3.2rem);margin-top:10px">studio is opening in small groups.</h1>
+  <p class="t-lede" style="margin-top:12px">Five seats share one reply inbox and one ledger. Join the list and we will write when a seat opens, usually within a week.</p>
+  <form class="form card card--pad-lg" style="margin-top:22px" novalidate>
+    <div class="field"><label class="field__label" for="we">Work email</label><input class="input" id="we" type="email" autocomplete="email" placeholder="you@studio.com" required><p class="field__hint">One email when a seat opens. Nothing else.</p></div>
+    <div class="field"><label class="field__label" for="ws">How many people send invoices?</label><select class="select" id="ws"><option>Just me</option><option selected>2 to 5</option><option>6 to 20</option></select></div>
+    <button class="btn btn--primary btn--block" type="submit">Join the list</button>
+  </form>
+  <p class="t-xs t-muted" style="text-align:center;margin-top:14px">Starter is free today, with three clients and reminders included.</p>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="nav__brand" href="examples/landing.html">raseed<b>.</b></a>
+        <p class="t-sm t-muted" style="margin-top:12px;max-width:28ch">Invoicing for people who would rather not email about money. Three clients free, forever.</p>
+      </div>
+      <div><p class="footer__title">Product</p><ul class="footer__links"><li><a href="#how">How reminders work</a></li><li><a href="examples/pricing.html">Pricing</a></li><li><a href="examples/dashboard.html">Dashboard</a></li><li><a href="examples/changelog.html">Changelog</a></li></ul></div><div><p class="footer__title">Company</p><ul class="footer__links"><li><a href="examples/customers.html">Customers</a></li><li><a href="examples/docs.html">Docs</a></li><li><a href="examples/article.html">Journal</a></li><li><a href="#status">Status</a></li></ul></div><div><p class="footer__title">Support</p><ul class="footer__links"><li><a href="examples/docs.html">Help centre</a></li><li><a href="examples/settings.html">Settings</a></li><li><a href="examples/signin.html">Sign in</a></li><li><a href="examples/404.html">404 page</a></li></ul></div>
+    </div>
+    <div class="footer__legal">
+      <span>© 2027 raseed. Made for freelancers.</span>
+      <span>Terms · Privacy · Security</span>
+    </div>
+  </div>
+</footer>
+<script>
+  (function(){
+    var btn = document.querySelector('[data-reminder]');
+    if (btn) btn.addEventListener('click', function(){
+      var status = document.querySelector('[data-reminder-status]');
+      if (status) { status.innerHTML = '<i class="dot dot--ok"></i>Reminder sent just now'; }
+      btn.disabled = true; btn.textContent = 'Reminder sent';
+      var toast = document.querySelector('[data-live-toast]');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'toast'; toast.setAttribute('role', 'status'); toast.setAttribute('data-live-toast', '');
+        toast.innerHTML = '<div class="toast__body"><p class="toast__title">Reminder queued</p><p>Northline Coffee gets it at 09:40. It stops if they pay first.</p></div>';
+        document.body.appendChild(toast);
+      }
+      toast.hidden = false;
+      setTimeout(function(){ toast.hidden = true; }, 5000);
+    });
+    var toggle = document.querySelector('[data-theme-toggle]');
+    if (toggle) toggle.addEventListener('click', function(){
+      var dark = document.documentElement.dataset.theme === 'dark';
+      document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('raseed-theme', dark ? 'light' : 'dark'); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>

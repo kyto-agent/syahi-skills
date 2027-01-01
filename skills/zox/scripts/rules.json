@@ -1,0 +1,52 @@
+{
+ "name": "zox",
+ "hexAllow": [
+  "#000000",
+  "#0a0a0a",
+  "#111111",
+  "#171717",
+  "#fafafa",
+  "#a1a1aa",
+  "#8a8a93",
+  "#52a8ff",
+  "#3dd68c",
+  "#f5a623",
+  "#ff6b6b"
+ ],
+ "banned": [
+  {
+   "id": "light-ground",
+   "pattern": "#fff(?:fff)?\\b|:\\s*white\\b|#f5f5f7",
+   "why": "zox ground is near-black; white is text or a primary button fill only"
+  },
+  {
+   "id": "purple-accent",
+   "pattern": "#(?:7c3aed|8b5cf6|a855f7|6366f1|3b82f6|2563eb)\\b",
+   "why": "second blue or purple; links use #52a8ff, accent is white"
+  },
+  {
+   "id": "rounded-large",
+   "pattern": "border-radius:\\s*(?:1[3-9]\\d|[2-9]\\d{2,})px",
+   "why": "radius is 6px controls, 12px panels; pills only for badges"
+  },
+  {
+   "id": "gradient-button",
+   "pattern": "\\.btn[^{]*\\{[^}]*gradient",
+   "why": "buttons are flat white or outlined, never gradients"
+  },
+  {
+   "id": "slogan-copy",
+   "pattern": "(?:empower your|supercharge|get started today|built for the modern|fast\\. secure\\. simple|unlock your potential)",
+   "why": "slogan copy"
+  },
+  {
+   "id": "emoji-bullet",
+   "pattern": "(?:^|\\n)\\s*[-*]\\s*[\\u{1F300}-\\u{1FAFF}\\u{2700}-\\u{27BF}]",
+   "why": "emoji as a bullet marker"
+  }
+ ],
+ "requires": {
+  "reducedMotion": "prefers-reduced-motion",
+  "focusVisible": ":focus-visible"
+ }
+}

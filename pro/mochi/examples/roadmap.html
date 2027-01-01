@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roadmap · raseed</title>
+<meta name="description" content="colour and bounce on a warm cream page, still a real product site">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../references/tokens.css">
+<link rel="stylesheet" href="../references/components.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav__inner container">
+    <a class="nav__brand" href="examples/landing.html">raseed<b>.</b></a>
+    <nav class="nav__links" aria-label="Primary"><a href="examples/index.html">Product</a><a href="examples/pricing.html">Pricing</a><a href="examples/dashboard.html">Dashboard</a><a href="examples/docs.html">Docs</a></nav>
+    <div class="nav__cta"><a class="btn btn--secondary btn--sm" href="examples/signin.html">Sign in</a><a class="btn btn--primary btn--sm" href="examples/pricing.html">Start free</a></div>
+  </div>
+</header>
+<main id="main">
+<section class="section-sm container">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../examples/landing.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Roadmap</span></nav>
+  <h1 class="t-h1">roadmap</h1>
+  <p class="t-lede" style="margin-top:12px;max-width:56ch">What we are building, in the order we plan to ship it. Not a promise of dates.</p>
+</section>
+<section class="container" style="padding-bottom:48px"><div class="grid grid-3"><div><h2 class="t-h2" style="font-size:1.5rem">Now</h2><div class="card" style="margin-top:12px"><h3 class="t-h3">Late fee lines</h3><p class="t-sm t-muted" style="margin-top:6px">Add a 1.5% fee after the final reminder as a line on the invoice.</p></div><div class="card" style="margin-top:12px"><h3 class="t-h3">Faster ledger</h3><p class="t-sm t-muted" style="margin-top:6px">Load 2,000 invoices in under 200ms.</p></div><div class="card" style="margin-top:12px"><h3 class="t-h3">Replies stay threaded</h3><p class="t-sm t-muted" style="margin-top:6px">Answer on the invoice even if the subject changes.</p></div></div><div><h2 class="t-h2" style="font-size:1.5rem">Next</h2><div class="card" style="margin-top:12px"><h3 class="t-h3">Partial payments</h3><p class="t-sm t-muted" style="margin-top:6px">Record a part payment and keep reminders on the remainder.</p></div><div class="card" style="margin-top:12px"><h3 class="t-h3">Multi-currency invoices</h3><p class="t-sm t-muted" style="margin-top:6px">One invoice, one currency, clear conversion note.</p></div><div class="card" style="margin-top:12px"><h3 class="t-h3">Statement PDF</h3><p class="t-sm t-muted" style="margin-top:6px">A month of invoices in one PDF.</p></div></div><div><h2 class="t-h2" style="font-size:1.5rem">Later</h2><div class="card" style="margin-top:12px"><h3 class="t-h3">Client portal</h3><p class="t-sm t-muted" style="margin-top:6px">A read-only page per client with every open invoice.</p></div><div class="card" style="margin-top:12px"><h3 class="t-h3">Mobile app</h3><p class="t-sm t-muted" style="margin-top:6px">Send and mark paid from a phone.</p></div><div class="card" style="margin-top:12px"><h3 class="t-h3">Custom fees</h3><p class="t-sm t-muted" style="margin-top:6px">Different late fee rates per client.</p></div></div></div></section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="nav__brand" href="examples/landing.html">raseed<b>.</b></a>
+        <p class="t-sm t-muted" style="margin-top:12px;max-width:28ch">Invoicing for people who would rather not email about money. Three clients free, forever.</p>
+      </div>
+      <div><p class="footer__title">Product</p><ul class="footer__links"><li><a href="#how">How reminders work</a></li><li><a href="examples/pricing.html">Pricing</a></li><li><a href="examples/dashboard.html">Dashboard</a></li><li><a href="examples/changelog.html">Changelog</a></li></ul></div><div><p class="footer__title">Company</p><ul class="footer__links"><li><a href="examples/customers.html">Customers</a></li><li><a href="examples/docs.html">Docs</a></li><li><a href="examples/article.html">Journal</a></li><li><a href="#status">Status</a></li></ul></div><div><p class="footer__title">Support</p><ul class="footer__links"><li><a href="examples/docs.html">Help centre</a></li><li><a href="examples/settings.html">Settings</a></li><li><a href="examples/signin.html">Sign in</a></li><li><a href="examples/404.html">404 page</a></li></ul></div>
+    </div>
+    <div class="footer__legal">
+      <span>© 2027 raseed. Made for freelancers.</span>
+      <span>Terms · Privacy · Security</span>
+    </div>
+  </div>
+</footer>
+<script>
+  (function(){
+    var btn = document.querySelector('[data-reminder]');
+    if (btn) btn.addEventListener('click', function(){
+      var status = document.querySelector('[data-reminder-status]');
+      if (status) { status.innerHTML = '<i class="dot dot--ok"></i>Reminder sent just now'; }
+      btn.disabled = true; btn.textContent = 'Reminder sent';
+      var toast = document.querySelector('[data-live-toast]');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'toast'; toast.setAttribute('role', 'status'); toast.setAttribute('data-live-toast', '');
+        toast.innerHTML = '<div class="toast__body"><p class="toast__title">Reminder queued</p><p>Northline Coffee gets it at 09:40. It stops if they pay first.</p></div>';
+        document.body.appendChild(toast);
+      }
+      toast.hidden = false;
+      setTimeout(function(){ toast.hidden = true; }, 5000);
+    });
+    var toggle = document.querySelector('[data-theme-toggle]');
+    if (toggle) toggle.addEventListener('click', function(){
+      var dark = document.documentElement.dataset.theme === 'dark';
+      document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('raseed-theme', dark ? 'light' : 'dark'); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>

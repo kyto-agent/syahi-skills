@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>editorial · syahi-skills</title>
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<header class="top"><div class="in"><a class="brand" href="../../index.html">syahi skills</a><nav><a href="../../index.html#skills">all five</a><a href="../../index.html#how">how to use</a><a href="https://github.com/kyto-agent/syahi-skills">repo</a></nav></div></header>
+<main class="in">
+  <p class="crumb"><a href="../../index.html">← all skills</a></p>
+  <section class="head">
+    <div>
+      <p class="tier tier--pro">pro</p>
+      <h1>editorial</h1>
+      <p class="lede">a printed magazine spread that happens to be a website: newsprint ground, Playfair Display, drop caps, hairlines, one crimson accent.</p>
+      <p class="meta">12,014 lines · 79 files · <strong>free</strong> · token prefix <code>ed-*</code></p>
+      <div class="actions"><a class="btn primary" href="../../sites/editorial/index.html">Open live page</a><a class="btn" href="../../sites/editorial/pricing.html">Pricing page</a><a class="btn" href="../../sites/editorial/dashboard.html">Dashboard</a><a class="btn" href="../../sites/editorial/docs.html">Docs</a></div>
+    </div>
+    <div class="facts">
+      <div><b>ground</b><code>#f7f4ee</code></div>
+      <div><b>accent</b><code>#b3261e</code></div>
+      <div><b>faces</b>Playfair Display + Source Serif 4</div>
+      <div><b>use for</b>long-form writing, publications, journals, studio portfolios and magazine-like docs</div>
+    </div>
+  </section>
+  <section>
+    <h2>same page, with and without the skill</h2>
+    <p class="sub">Drag the handle. Left of it is a generic no-skill build of the same Raseed page; right of it is the editorial skill. Both are real HTML.</p>
+    <div class="slider" data-slider>
+      <iframe class="after" src="../../sites/editorial/index.html" title="editorial build"></iframe>
+      <iframe class="before" src="../../demo-slop.html" title="no-skill build"></iframe>
+      <div class="handle" aria-hidden="true"><span>↔</span></div>
+      <input type="range" min="0" max="100" value="50" aria-label="Compare before and after" data-range>
+      <span class="tag tag-l">no skill</span><span class="tag tag-r">editorial</span>
+    </div>
+    <p class="under"><a href="../../sites/editorial/index.html">open the editorial page alone →</a> · <a href="../../demo-slop.html">open the no-skill page alone →</a></p>
+  </section>
+  <section class="two">
+    <div>
+      <h2>palette</h2>
+      <div class="swatches"><span class="sw" style="background:#f7f4ee"></span><code>#f7f4ee</code><span class="sw" style="background:#efe9dd"></span><code>#efe9dd</code><span class="sw" style="background:#111111"></span><code>#111111</code><span class="sw" style="background:#b3261e"></span><code>#b3261e</code></div>
+      <h2 style="margin-top:28px">why this style</h2>
+      <p class="para">a printed magazine spread that happens to be a website. newsprint #f7f4ee and ink #111111 are the whole world; print has no dark mode. the masthead is furniture: nameplate, issue line, date and a double rule.</p>
+      <p class="para">The skill that comes with this page has 12,014 lines across 79 files: tokens, components, 38 reference docs, live pattern pages, 27 example pages, and three verify scripts.</p>
+    </div>
+    <div>
+      <h2>what's inside</h2>
+      <ul class="list">
+        <li><code>SKILL.md</code> entry point, four-line plan, load order, verify loop</li>
+        <li><code>references/tokens.css</code> raw palette, semantic aliases, scales</li>
+        <li><code>references/components.css</code> shared components + editorial signature parts</li>
+        <li><code>references/patterns.html</code> live gallery · <code>specimens.html</code> · <code>colour.html</code> · <code>states.html</code> · <code>motion.html</code></li>
+        <li>38 markdown guides: colour, type, layout, motion, a11y, voice, states, pages, components, rules, recipes, prompts, audit, handbook and more</li>
+        <li><code>examples/</code> 27 full pages incl. dashboard, invoice, emails, print sheet</li>
+        <li><code>scripts/</code> contrast.mjs, validate.mjs, scaffold.mjs</li>
+      </ul>
+      <h2 style="margin-top:28px">use it</h2>
+      <pre class="code">Drop the editorial folder into your agent's skills directory
+(e.g. ~/.claude/skills/syahi-editorial/) and ask:
+"build the pricing page in editorial style"
+
+# or check it from a terminal
+node scripts/contrast.mjs
+node scripts/validate.mjs examples/landing.html</pre>
+    </div>
+  </section>
+</main>
+<footer class="foot"><div class="in">syahi skills · rebuilt from scratch, january 2027 · <a href="https://github.com/kyto-agent/syahi-skills">github.com/kyto-agent/syahi-skills</a></div></footer>
+<script>
+  document.querySelectorAll('[data-slider]').forEach(function(box){
+    var range = box.querySelector('[data-range]');
+    function set(){
+      var v = Number(range.value);
+      box.querySelector('.before').style.clipPath = 'inset(0 ' + (100 - v) + '% 0 0)';
+      box.querySelector('.handle').style.left = v + '%';
+    }
+    range.addEventListener('input', set); set();
+  });
+</script>
+</body>
+</html>

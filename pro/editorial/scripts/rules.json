@@ -1,0 +1,66 @@
+{
+ "name": "editorial",
+ "hexAllow": [
+  "#f7f4ee",
+  "#efe9dd",
+  "#111111",
+  "#3d3a34",
+  "#66615a",
+  "#d8d0c4",
+  "#b3261e",
+  "#2f6b4f",
+  "#7d5f1a",
+  "#8c1f17"
+ ],
+ "banned": [
+  {
+   "id": "dark-theme-invented",
+   "pattern": "prefers-color-scheme:\\s*dark|data-theme=[\"\\']dark",
+   "why": "editorial has no dark mode; newsprint is the whole world"
+  },
+  {
+   "id": "rounded-card",
+   "pattern": "border-radius:\\s*(?:[3-9]\\d|[1-9]\\d{2,})px",
+   "why": "radius is 0 or 2px on this style"
+  },
+  {
+   "id": "shadow",
+   "pattern": "box-shadow:\\s*(?!none)",
+   "why": "separation is rules and tonal panels, no shadows"
+  },
+  {
+   "id": "gradient",
+   "pattern": "(?:linear|radial|conic)-gradient",
+   "why": "no gradients in editorial"
+  },
+  {
+   "id": "glass",
+   "pattern": "backdrop-filter:\\s*blur",
+   "why": "no glassmorphism in editorial"
+  },
+  {
+   "id": "pure-black",
+   "pattern": "#000(?:000)?\\b",
+   "why": "ink is #111111, not pure black"
+  },
+  {
+   "id": "justify",
+   "pattern": "text-align:\\s*justify",
+   "why": "flush left ragged right, never justified"
+  },
+  {
+   "id": "slogan-copy",
+   "pattern": "(?:empower your|supercharge|get started today|built for the modern|fast\\. secure\\. simple|unlock your potential)",
+   "why": "slogan copy"
+  },
+  {
+   "id": "emoji-bullet",
+   "pattern": "(?:^|\\n)\\s*[-*]\\s*[\\u{1F300}-\\u{1FAFF}\\u{2700}-\\u{27BF}]",
+   "why": "emoji as a bullet marker"
+  }
+ ],
+ "requires": {
+  "reducedMotion": "prefers-reduced-motion",
+  "focusVisible": ":focus-visible"
+ }
+}

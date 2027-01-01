@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team · Maison Raseed</title>
+<meta name="description" content="an atelier page, not a storefront; things are scarce, so the page waits">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap">
+<link rel="stylesheet" href="../references/tokens.css">
+<link rel="stylesheet" href="../references/components.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav__inner container">
+    <a class="nav__brand" href="examples/landing.html">Maison Raseed<b>.</b></a>
+    <nav class="nav__links" aria-label="Primary"><a href="examples/index.html">Product</a><a href="examples/pricing.html">Pricing</a><a href="examples/dashboard.html">Dashboard</a><a href="examples/docs.html">Docs</a></nav>
+    <div class="nav__cta"><a class="btn btn--secondary btn--sm" href="examples/signin.html">Sign in</a><a class="btn btn--primary btn--sm" href="examples/pricing.html">Start your first invoice</a></div>
+  </div>
+</header>
+<main id="main">
+<section class="section-sm container">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../examples/landing.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Team</span></nav>
+  <h1 class="t-h1">the team</h1>
+  <p class="t-lede" style="margin-top:12px;max-width:56ch">Three people who would rather build a small tool well than a large one badly.</p>
+</section>
+<section class="container" style="padding-bottom:32px"><div class="grid grid-3"><article class="card"><span class="avatar avatar--lg" aria-hidden="true">PF</span><h2 class="t-h3" style="margin-top:12px">Priya Fernandes</h2><p class="t-sm"><strong>Founder, product</strong></p><p class="t-sm t-muted" style="margin-top:8px">Built the first reminder script for her own invoices.</p></article><article class="card"><span class="avatar avatar--lg" aria-hidden="true">TA</span><h2 class="t-h3" style="margin-top:12px">Tomás Almeida</h2><p class="t-sm"><strong>Engineering</strong></p><p class="t-sm t-muted" style="margin-top:8px">Keeps the schedules on time and the ledger fast.</p></article><article class="card"><span class="avatar avatar--lg" aria-hidden="true">IC</span><h2 class="t-h3" style="margin-top:12px">Ines Costa</h2><p class="t-sm"><strong>Support and success</strong></p><p class="t-sm t-muted" style="margin-top:8px">Answers every email, often with a screenshot.</p></article></div></section>
+<section class="section-sm container"><div class="panel"><h2 class="t-h3">We are hiring one engineer</h2><p class="t-sm t-muted" style="margin-top:8px">Remote, anywhere between UTC-2 and UTC+3. Write to jobs@raseed.app with something you built and a sentence on why.</p></div></section>
+<section class="green-band"><div class="container" style="text-align:center">
+  <p class="luxe-label" style="color:var(--lx-gold-on-green)">Begin</p>
+  <h2 class="t-h2" style="margin-top:12px">send your first invoice</h2>
+  <p class="t-lede" style="margin:14px auto 0;max-width:38ch">Three clients free. Three reminders each. Then silence.</p>
+  <div class="ctas"><a class="btn btn--primary" href="signin.html" style="background:var(--lx-ivory);color:var(--lx-ink);border-color:var(--lx-ivory)">Start free</a></div>
+</div></section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="nav__brand" href="examples/landing.html">Maison Raseed<b>.</b></a>
+        <p class="t-sm t-muted" style="margin-top:12px;max-width:28ch">Invoicing for people who would rather not email about money. Three clients free, forever.</p>
+      </div>
+      <div><p class="footer__title">Product</p><ul class="footer__links"><li><a href="#how">How reminders work</a></li><li><a href="examples/pricing.html">Pricing</a></li><li><a href="examples/dashboard.html">Dashboard</a></li><li><a href="examples/changelog.html">Changelog</a></li></ul></div><div><p class="footer__title">Company</p><ul class="footer__links"><li><a href="examples/customers.html">Customers</a></li><li><a href="examples/docs.html">Docs</a></li><li><a href="examples/article.html">Journal</a></li><li><a href="#status">Status</a></li></ul></div><div><p class="footer__title">Support</p><ul class="footer__links"><li><a href="examples/docs.html">Help centre</a></li><li><a href="examples/settings.html">Settings</a></li><li><a href="examples/signin.html">Sign in</a></li><li><a href="examples/404.html">404 page</a></li></ul></div>
+    </div>
+    <div class="footer__legal">
+      <span>© 2027 Maison Raseed. Made for freelancers.</span>
+      <span>Terms · Privacy · Security</span>
+    </div>
+  </div>
+</footer>
+<script>
+  (function(){
+    var btn = document.querySelector('[data-reminder]');
+    if (btn) btn.addEventListener('click', function(){
+      var status = document.querySelector('[data-reminder-status]');
+      if (status) { status.innerHTML = '<i class="dot dot--ok"></i>Reminder sent just now'; }
+      btn.disabled = true; btn.textContent = 'Reminder sent';
+      var toast = document.querySelector('[data-live-toast]');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'toast'; toast.setAttribute('role', 'status'); toast.setAttribute('data-live-toast', '');
+        toast.innerHTML = '<div class="toast__body"><p class="toast__title">Reminder queued</p><p>Northline Coffee gets it at 09:40. It stops if they pay first.</p></div>';
+        document.body.appendChild(toast);
+      }
+      toast.hidden = false;
+      setTimeout(function(){ toast.hidden = true; }, 5000);
+    });
+    var toggle = document.querySelector('[data-theme-toggle]');
+    if (toggle) toggle.addEventListener('click', function(){
+      var dark = document.documentElement.dataset.theme === 'dark';
+      document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('raseed-theme', dark ? 'light' : 'dark'); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>

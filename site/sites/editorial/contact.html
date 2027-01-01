@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Raseed Ledger</title>
+<meta name="description" content="a printed magazine spread that happens to be a website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="references/tokens.css">
+<link rel="stylesheet" href="references/components.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav__inner container">
+    <a class="nav__brand" href="examples/landing.html">Raseed Ledger<b>.</b></a>
+    <nav class="nav__links" aria-label="Primary"><a href="examples/index.html">Product</a><a href="examples/pricing.html">Pricing</a><a href="examples/dashboard.html">Dashboard</a><a href="examples/docs.html">Docs</a></nav>
+    <div class="nav__cta"><a class="btn btn--secondary btn--sm" href="examples/signin.html">Sign in</a><a class="btn btn--primary btn--sm" href="examples/pricing.html">Start free</a></div>
+  </div>
+</header>
+<main id="main">
+<section class="section-sm container">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="landing.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Contact</span></nav>
+  <h1 class="t-h1">contact</h1>
+  <p class="t-lede" style="margin-top:12px;max-width:56ch">One person reads every message. No ticket numbers, no phone tree.</p>
+</section>
+<section class="container" style="padding-bottom:32px"><div class="grid grid-3"><div class="card"><p class="t-label">Email</p><p class="t-h3" style="margin-top:8px">hello@raseed.app</p><p class="t-sm t-muted" style="margin-top:8px">For product questions and billing. Replies within one working day.</p></div><div class="card"><p class="t-label">Support</p><p class="t-h3" style="margin-top:8px">help@raseed.app</p><p class="t-sm t-muted" style="margin-top:8px">Include the invoice number if your question is about one.</p></div><div class="card"><p class="t-label">Press</p><p class="t-h3" style="margin-top:8px">press@raseed.app</p><p class="t-sm t-muted" style="margin-top:8px">Logo, screenshots and founder bio on the press page.</p></div></div></section>
+<section class="section-sm container" style="max-width:40rem">
+  <div class="card card--pad-lg">
+    <h2 class="t-h3">send a message</h2>
+    <form class="form" style="margin-top:16px" novalidate>
+      <div class="field"><label class="field__label" for="cn">Your name</label><input class="input" id="cn" type="text" autocomplete="name" required></div>
+      <div class="field"><label class="field__label" for="ce">Email</label><input class="input" id="ce" type="email" autocomplete="email" required></div>
+      <div class="field"><label class="field__label" for="cs">What is this about?</label><select class="select" id="cs"><option>A question about the product</option><option>Billing</option><option>Press</option><option>Something is broken</option></select></div>
+      <div class="field"><label class="field__label" for="cm">Message</label><textarea class="textarea" id="cm" rows="5" required></textarea><p class="field__hint">Do not include card numbers or passwords.</p></div>
+      <button class="btn btn--primary" type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="nav__brand" href="examples/landing.html">Raseed Ledger<b>.</b></a>
+        <p class="t-sm t-muted" style="margin-top:12px;max-width:28ch">Invoicing for people who would rather not email about money. Three clients free, forever.</p>
+      </div>
+      <div><p class="footer__title">Product</p><ul class="footer__links"><li><a href="#how">How reminders work</a></li><li><a href="examples/pricing.html">Pricing</a></li><li><a href="examples/dashboard.html">Dashboard</a></li><li><a href="examples/changelog.html">Changelog</a></li></ul></div><div><p class="footer__title">Company</p><ul class="footer__links"><li><a href="examples/customers.html">Customers</a></li><li><a href="examples/docs.html">Docs</a></li><li><a href="examples/article.html">Journal</a></li><li><a href="#status">Status</a></li></ul></div><div><p class="footer__title">Support</p><ul class="footer__links"><li><a href="examples/docs.html">Help centre</a></li><li><a href="examples/settings.html">Settings</a></li><li><a href="examples/signin.html">Sign in</a></li><li><a href="examples/404.html">404 page</a></li></ul></div>
+    </div>
+    <div class="footer__legal">
+      <span>© 2027 Raseed Ledger. Made for freelancers.</span>
+      <span>Terms · Privacy · Security</span>
+    </div>
+  </div>
+</footer>
+<script>
+  (function(){
+    var btn = document.querySelector('[data-reminder]');
+    if (btn) btn.addEventListener('click', function(){
+      var status = document.querySelector('[data-reminder-status]');
+      if (status) { status.innerHTML = '<i class="dot dot--ok"></i>Reminder sent just now'; }
+      btn.disabled = true; btn.textContent = 'Reminder sent';
+      var toast = document.querySelector('[data-live-toast]');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'toast'; toast.setAttribute('role', 'status'); toast.setAttribute('data-live-toast', '');
+        toast.innerHTML = '<div class="toast__body"><p class="toast__title">Reminder queued</p><p>Northline Coffee gets it at 09:40. It stops if they pay first.</p></div>';
+        document.body.appendChild(toast);
+      }
+      toast.hidden = false;
+      setTimeout(function(){ toast.hidden = true; }, 5000);
+    });
+    var toggle = document.querySelector('[data-theme-toggle]');
+    if (toggle) toggle.addEventListener('click', function(){
+      var dark = document.documentElement.dataset.theme === 'dark';
+      document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('raseed-theme', dark ? 'light' : 'dark'); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>

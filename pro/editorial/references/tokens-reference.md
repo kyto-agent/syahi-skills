@@ -1,0 +1,109 @@
+# Token reference · editorial
+
+What every token in `tokens.css` means and when to reach for it. Values appear in the tables; if a value differs when you read the file, the file wins.
+
+**Style:** a printed magazine spread that happens to be a website · **Tier:** free
+
+## Layers
+
+1. **Raw palette** (`--ed-*`): hex values with names from the subject matter. Only place a colour literal lives.
+2. **Semantic aliases** (`--bg`, `--fg`, `--accent`, ...): roles that components and pages read.
+3. **Scale tokens**: type, space, radius, shadow, motion, layout, controls, z-index.
+
+## Raw colour tokens
+
+| token | light value | dark value | how to use it |
+|---|---|---|---|
+| `--ed-paper` | `#f7f4ee` | `none (single theme)` | via its semantic alias only |
+| `--ed-paper-2` | `#efe9dd` | `none (single theme)` | via its semantic alias only |
+| `--ed-ink` | `#111111` | `none (single theme)` | via its semantic alias only |
+| `--ed-ink-2` | `#3d3a34` | `none (single theme)` | via its semantic alias only |
+| `--ed-mute` | `#66615a` | `none (single theme)` | via its semantic alias only |
+| `--ed-rule` | `#d8d0c4` | `none (single theme)` | via its semantic alias only |
+| `--ed-rule-strong` | `#111111` | `none (single theme)` | via its semantic alias only |
+| `--ed-accent` | `#b3261e` | `none (single theme)` | via its semantic alias only |
+| `--ed-ok` | `#2f6b4f` | `none (single theme)` | via its semantic alias only |
+| `--ed-warn` | `#7d5f1a` | `none (single theme)` | via its semantic alias only |
+| `--ed-danger` | `#8c1f17` | `none (single theme)` | via its semantic alias only |
+
+## Semantic aliases
+
+| alias | maps to | light value | dark value | use when |
+|---|---|---|---|---|
+| `--bg` | `--ed-paper` | `#f7f4ee` | `same` | the page ground, body background |
+| `--bg-2` | `--ed-paper-2` | `#efe9dd` | `same` | quiet panels, hover rows, code blocks, table heads |
+| `--surface` | `--ed-paper-2` | `#efe9dd` | `same` | cards, dialogs, menus, toasts (raised) |
+| `--fg` | `--ed-ink` | `#111111` | `same` | headings and body text |
+| `--fg-2` | `--ed-ink-2` | `#3d3a34` | `same` | ledes, secondary paragraphs, captions with emphasis |
+| `--muted` | `--ed-mute` | `#66615a` | `same` | labels, hints, meta, timestamps |
+| `--line` | `--ed-rule` | `#d8d0c4` | `same` | hairline borders and separators |
+| `--line-2` | `--ed-rule-strong` | `#111111` | `same` | input borders, strong rules, hover borders |
+| `--accent` | `--ed-accent` | `#b3261e` | `same` | primary button fill, focus ring, active indicator |
+| `--accent-fg` | `--ed-paper` | `#f7f4ee` | `same` | text and icons on an accent fill |
+| `--link` | `--ed-accent` | `#b3261e` | `same` | inline text links |
+| `--ok` | `--ed-ok` | `#2f6b4f` | `same` | success text, dots, badges |
+| `--warn` | `--ed-warn` | `#7d5f1a` | `same` | warning text, dots, badges |
+| `--danger` | `--ed-danger` | `#8c1f17` | `same` | errors, destructive buttons, danger borders |
+
+## Type tokens
+
+| token | value | where |
+|---|---|---|
+| `--font-display` | `"Playfair Display", Georgia, "Times New Roman", serif` | hero and section display type |
+| `--font-body` | `"Source Serif 4", Charter, Georgia, "Times New Roman", serif` | paragraphs, most UI |
+| `--font-label` | `"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif` | labels, buttons, small meta |
+| `--font-mono` | `ui-monospace, SFMono-Regular, Menlo, Consolas, monospace` | code, invoice numbers, amounts |
+| `--font-serif` | `"Source Serif 4", Charter, Georgia, serif` | pullquotes where the style uses a serif |
+
+The size scale (`--fs-display`, `--fs-h1`, `--fs-h2`, `--fs-h3`, `--fs-lede`, `--fs-body`, `--fs-sm`, `--fs-xs`, `--fs-label`) is listed with clamp resolution in `typography.md`. Use the `.t-*` utilities rather than composing sizes by hand.
+
+## Space and layout tokens
+
+| token | value | use |
+|---|---|---|
+| `--container` | `75rem` | max page width |
+| `--section-y` | `96px` | vertical padding per section on desktop |
+| `--section-y-sm` | `56px` | vertical padding under 640px |
+| `--grid-gap` | `24px` | grid gutter |
+| `--nav-h` | `72px` | navigation height |
+
+## Controls, radii and elevation
+
+| token | value | use |
+|---|---|---|
+| radius (controls) | `2px` | buttons, inputs, selects |
+| radius (panels) | `2px` | cards, dialogs, menus |
+| radius (pill) | `2px` | badges and pills |
+| control height | `44px` | buttons and inputs |
+| button height | `44px` | all buttons |
+| button padding x | `20px` | horizontal padding |
+| focus width | `2px` | :focus-visible outline thickness |
+| focus offset | `2px` | space between element and ring |
+
+Shadows, backdrop and z-index are defined in section 7 and 8 of `tokens.css`. Dialogs never exceed the dialog z-index; toasts sit above dialogs; menus sit between.
+
+## Motion tokens
+
+| token | value | use |
+|---|---|---|
+| `--dur-state` | `150ms` | hover, focus, colour changes |
+| `--dur-enter` | `450ms` | dialogs, menus, toasts entering |
+| `--dur-press` | `100ms` | active press scale or offset |
+| `--ease-state` | `ease-out` | state transitions |
+| `--ease-enter` | `cubic-bezier(.22,1,.36,1)` | entering elements |
+
+## Adding a token
+
+1. Pick the raw name with the prefix `--ed-` and add it in `:root` and, where the style has a dark theme, in the dark block.
+2. Add a semantic alias in the same file if the token is a role rather than a one-off.
+3. Measure the contrast of any new text or status colour against every surface it will touch; use `scripts/contrast.mjs` as the model.
+4. Update `tokens.json`, this page and `colours.md`.
+5. Run `node scripts/contrast.mjs` and `node scripts/validate.mjs`.
+
+## Tokens you should never invent
+
+- A second accent colour for marketing banners.
+- A shadow not in the token sheet.
+- A font size between scale steps (pick the nearer step).
+- A radius value not in the sheet, including 50% on non-circular elements.
+

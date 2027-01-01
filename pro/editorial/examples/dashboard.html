@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard · Raseed Ledger</title>
+<meta name="description" content="a printed magazine spread that happens to be a website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="../references/tokens.css">
+<link rel="stylesheet" href="../references/components.css">
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="nav__inner container">
+    <a class="nav__brand" href="examples/landing.html">Raseed Ledger<b>.</b></a>
+    <nav class="nav__links" aria-label="Primary"><a href="examples/index.html">Product</a><a href="examples/pricing.html">Pricing</a><a href="examples/dashboard.html" aria-current="page">Dashboard</a><a href="examples/docs.html">Docs</a></nav>
+    <div class="nav__cta"><a class="btn btn--secondary btn--sm" href="examples/signin.html">Sign in</a><a class="btn btn--primary btn--sm" href="examples/pricing.html">Start free</a></div>
+  </div>
+</header>
+<main id="main" class="container section-sm">
+  <div style="display:flex;justify-content:space-between;gap:16px;align-items:flex-end;flex-wrap:wrap">
+    <div>
+      <p class="t-label">March 2027</p>
+      <h1 class="t-h2" style="margin-top:6px">good morning, Priya</h1>
+      <p class="t-sm t-muted" style="margin-top:6px">One invoice needs you today. The rest are on schedule.</p>
+    </div>
+    <div class="btn-row"><a class="btn btn--secondary btn--sm" href="invoice.html">View ledger</a><a class="btn btn--primary btn--sm" href="onboarding.html">New invoice</a></div>
+  </div>
+  <div class="stat-row grid grid-4" style="margin-top:24px"><div class="card"><div class="stat__value">$18,420</div><p class="stat__label">Collected in March</p><p class="t-xs t-muted" style="margin-top:4px">+12% on February</p></div><div class="card"><div class="stat__value">$1,250</div><p class="stat__label">Outstanding</p><p class="t-xs t-muted" style="margin-top:4px">one client overdue</p></div><div class="card"><div class="stat__value">3 of 3</div><p class="stat__label">Clients free</p><p class="t-xs t-muted" style="margin-top:4px">two invoices left</p></div><div class="card"><div class="stat__value">6.2</div><p class="stat__label">Avg. days to pay</p><p class="t-xs t-muted" style="margin-top:4px">down from 11.4</p></div></div>
+  <div class="grid" style="grid-template-columns:220px 1fr;gap:24px;margin-top:24px;align-items:start">
+    <aside class="panel" aria-label="Workspace">
+      <p class="t-label">Workspace</p>
+      <nav aria-label="Workspace links" style="display:grid;gap:4px;margin-top:10px">
+        <a class="menu__item" href="dashboard.html" aria-current="page">Overview</a>
+        <a class="menu__item" href="invoice.html">Invoices</a>
+        <a class="menu__item" href="customers.html">Clients</a>
+        <a class="menu__item" href="settings.html">Settings</a>
+      </nav>
+      <hr class="divider-label" style="margin:16px 0">
+      <p class="t-xs t-muted">Studio Oak paid two days early. Northline is on reminder 2 of 3.</p>
+    </aside>
+    <div style="display:grid;gap:24px">
+      <section class="container" aria-labelledby="inv-editorial">
+  <div class="card">
+    <div class="card__head">
+      <div>
+        <h2 id="inv-editorial" class="card__title">Needs attention</h2>
+        <p class="card__meta">2 overdue or due soon · sorted by due date</p>
+      </div>
+      <a class="btn btn--secondary btn--sm" href="invoice.html">Open ledger</a>
+    </div>
+    <div class="card__body">
+      <div class="toolbar" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px">
+        <label class="sr-only" for="inv-search">Search invoices</label><input class="input" id="inv-search" type="search" placeholder="Search client or number">
+        <select class="select" aria-label="Filter by status"><option>All statuses</option><option>Overdue</option><option>Paid</option><option>Draft</option></select>
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th scope="col">Client</th><th scope="col">Status</th><th scope="col" class="num">Amount</th><th scope="col" class="num">Action</th></tr></thead>
+          <tbody>
+          <tr>
+            <td><strong>Studio Oak</strong><br><span class="t-xs t-muted mono">#0412</span></td>
+            <td><span class="status status--ok"><i class="dot dot--ok"></i>Paid 2 days early</span></td>
+            <td class="num">$4,800.00</td>
+            <td class="num"><span class="t-xs t-muted">Closed</span></td>
+          </tr>
+<tr data-reminder-row>
+            <td><strong>Northline Coffee</strong><br><span class="t-xs t-muted mono">#0411</span></td>
+            <td><span class="status status--warn" data-reminder-status><i class="dot dot--warn"></i>Overdue, reminder 2 of 3</span></td>
+            <td class="num">$1,250.00</td>
+            <td class="num"><button class="btn btn--primary btn--sm" type="button" data-reminder>Send reminder</button></td>
+          </tr>
+<tr>
+            <td><strong>Mara Feld</strong><br><span class="t-xs t-muted mono">#0410</span></td>
+            <td><span class="status"><i class="dot"></i>Due in 6 days</span></td>
+            <td class="num">$3,600.00</td>
+            <td class="num"><a class="link-arrow" href="invoice.html">View <span aria-hidden="true">→</span></a></td>
+          </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+      <section class="card" aria-labelledby="act-h">
+        <div class="card__head"><h2 id="act-h" class="card__title">Recent activity</h2><span class="badge">Live</span></div>
+        <div class="card__body"><ul class="list-plain" style="list-style:none;margin:0;padding:0"><li style="display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)">
+        <span class="t-xs mono t-muted" style="min-width:44px">09:40</span>
+        <span class="status status--warn">Reminder 2 sent to Northline Coffee</span>
+      </li><li style="display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)">
+        <span class="t-xs mono t-muted" style="min-width:44px">08:12</span>
+        <span class="status status--ok">Payment received from Studio Oak, $4,800.00</span>
+      </li><li style="display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)">
+        <span class="t-xs mono t-muted" style="min-width:44px">Mar 12</span>
+        <span class="status">Invoice #0410 created for Mara Feld</span>
+      </li><li style="display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)">
+        <span class="t-xs mono t-muted" style="min-width:44px">Mar 11</span>
+        <span class="status">Invoice #0409 drafted for Hollis &amp; Grey</span>
+      </li><li style="display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)">
+        <span class="t-xs mono t-muted" style="min-width:44px">Mar 09</span>
+        <span class="status status--ok">Payment received from Juniper Press, $940.00</span>
+      </li></ul></div>
+      </section>
+      <div class="grid grid-2">
+        <div class="card"><h3 class="t-h3">Free plan usage</h3><p class="t-sm t-muted" style="margin-top:6px">3 of 3 active clients</p><div class="progress" style="margin-top:12px"><div class="progress__bar" style="width:100%"></div></div><p class="t-xs t-muted" style="margin-top:8px">Upgrade to Pro for unlimited clients and custom days.</p></div>
+        <div class="empty"><div class="empty__icon" aria-hidden="true">✓</div><h3 class="t-h3">No drafts left over</h3><p class="t-sm t-muted">Every invoice from last week has been sent.</p><a class="btn btn--secondary btn--sm" href="invoice.html">Open invoices</a></div>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="nav__brand" href="examples/landing.html">Raseed Ledger<b>.</b></a>
+        <p class="t-sm t-muted" style="margin-top:12px;max-width:28ch">Invoicing for people who would rather not email about money. Three clients free, forever.</p>
+      </div>
+      <div><p class="footer__title">Product</p><ul class="footer__links"><li><a href="#how">How reminders work</a></li><li><a href="examples/pricing.html">Pricing</a></li><li><a href="examples/dashboard.html">Dashboard</a></li><li><a href="examples/changelog.html">Changelog</a></li></ul></div><div><p class="footer__title">Company</p><ul class="footer__links"><li><a href="examples/customers.html">Customers</a></li><li><a href="examples/docs.html">Docs</a></li><li><a href="examples/article.html">Journal</a></li><li><a href="#status">Status</a></li></ul></div><div><p class="footer__title">Support</p><ul class="footer__links"><li><a href="examples/docs.html">Help centre</a></li><li><a href="examples/settings.html">Settings</a></li><li><a href="examples/signin.html">Sign in</a></li><li><a href="examples/404.html">404 page</a></li></ul></div>
+    </div>
+    <div class="footer__legal">
+      <span>© 2027 Raseed Ledger. Made for freelancers.</span>
+      <span>Terms · Privacy · Security</span>
+    </div>
+  </div>
+</footer>
+<script>
+  (function(){
+    var btn = document.querySelector('[data-reminder]');
+    if (btn) btn.addEventListener('click', function(){
+      var status = document.querySelector('[data-reminder-status]');
+      if (status) { status.innerHTML = '<i class="dot dot--ok"></i>Reminder sent just now'; }
+      btn.disabled = true; btn.textContent = 'Reminder sent';
+      var toast = document.querySelector('[data-live-toast]');
+      if (!toast) {
+        toast = document.createElement('div');
+        toast.className = 'toast'; toast.setAttribute('role', 'status'); toast.setAttribute('data-live-toast', '');
+        toast.innerHTML = '<div class="toast__body"><p class="toast__title">Reminder queued</p><p>Northline Coffee gets it at 09:40. It stops if they pay first.</p></div>';
+        document.body.appendChild(toast);
+      }
+      toast.hidden = false;
+      setTimeout(function(){ toast.hidden = true; }, 5000);
+    });
+    var toggle = document.querySelector('[data-theme-toggle]');
+    if (toggle) toggle.addEventListener('click', function(){
+      var dark = document.documentElement.dataset.theme === 'dark';
+      document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+      try { localStorage.setItem('raseed-theme', dark ? 'light' : 'dark'); } catch (e) {}
+    });
+  })();
+</script>
+</body>
+</html>

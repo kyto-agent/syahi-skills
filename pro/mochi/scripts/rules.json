@@ -1,0 +1,61 @@
+{
+ "name": "mochi",
+ "hexAllow": [
+  "#fff9f2",
+  "#fff3e6",
+  "#ffffff",
+  "#241b2f",
+  "#5b4b6b",
+  "#75637f",
+  "#f0e2d4",
+  "#e3cdb8",
+  "#c41f45",
+  "#e11d48",
+  "#ffc93c",
+  "#2fb67a",
+  "#3d8bff",
+  "#8b5cf6",
+  "#ff8a3d",
+  "#8ee0c0",
+  "#ffd6e0",
+  "#17804f",
+  "#a1550a",
+  "#c9243f"
+ ],
+ "banned": [
+  {
+   "id": "white-ground",
+   "pattern": "(?<![-\\w])background(?:-color)?:\\s*(?:#fff(?:fff)?|:\\s*white)\\b",
+   "why": "white is a card surface (#ffffff); the page ground is warm cream #fff9f2"
+  },
+  {
+   "id": "cold-gray",
+   "pattern": "#(?:f5f5f7|e5e7eb|d1d5db|6b7280|9ca3af)\\b",
+   "why": "cold grey ramp; mochi neutrals are warm ink and paper"
+  },
+  {
+   "id": "sharp-corner",
+   "pattern": "\\.(?:btn|chunky-card|card)[^{]*\\{[^}]*border-radius:\\s*(?:0|2px|4px|6px)",
+   "why": "mochi corners are chunky: 14px controls, 24px cards"
+  },
+  {
+   "id": "flat-chunky-card",
+   "pattern": "\\.chunky-card[^{]*\\{[^}]*box-shadow:\\s*none",
+   "why": "chunky cards carry the hard offset shadow"
+  },
+  {
+   "id": "emoji-bullet",
+   "pattern": "(?:^|\\n)\\s*[-*]\\s*[\\u{1F300}-\\u{1FAFF}\\u{2700}-\\u{27BF}]",
+   "why": "emoji as a bullet marker; use stickers and drawn shapes instead"
+  },
+  {
+   "id": "slogan-copy",
+   "pattern": "(?:empower your|supercharge|get started today|built for the modern|fast\\. secure\\. simple|unlock your potential)",
+   "why": "slogan copy"
+  }
+ ],
+ "requires": {
+  "reducedMotion": "prefers-reduced-motion",
+  "focusVisible": ":focus-visible"
+ }
+}
